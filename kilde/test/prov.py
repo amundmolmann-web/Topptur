@@ -1,0 +1,66 @@
+"""Alle prøvene. Bruk: python3 test/prov.py /tmp/apptest   (bygget med TEST=1). Slutter med kode 1 hvis noe er galt.
+Bilder av skjermene havner i /tmp/skjerm. Se på dem før du legger ut."""
+import sys,json,os,mimetypes
+from playwright.sync_api import sync_playwright
+APP=os.path.abspath(sys.argv[1]);HER=os.path.dirname(os.path.abspath(__file__));GR=open(HER+'/grunnlag.json').read();FEIL=[]
+def krev(navn,ok,mer=''):
+    print('ok  ' if ok else 'FEIL',navn,mer if not ok else '');ok or FEIL.append(navn)
+MOCK='''(()=>{let u='';window.TTlog=[];const L=(n,a)=>TTlog.push([n,...a]);let v={p:0,t:17,m:0,l:1};
+window.TT={les:()=>sessionStorage.getItem('fil'),lagre:t=>{sessionStorage.setItem('fil',t);return true},snakk:(i,t,r)=>{L('snakk',[t]);setTimeout(()=>fraApp('snakket',i),50)},tie:()=>L('tie',[]),lytt:()=>{setTimeout(()=>fraApp('tale','det handler om tid og penger'),60);return true},
+kopier:t=>{u=t},limInn:()=>u,claude:t=>{u=t;L('claude',[t])},lagKopi:(n,t)=>{L('kopi',[n,t]);setTimeout(()=>fraApp('kopi','ok'),30)},varsel:()=>[v.p,v.t,v.m,v.l].join('|'),settVarsel:(p,t,m)=>{v.p=p?1:0;v.t=t;v.m=m;L('varsel',[p,t,m])},provVarsel:()=>L('prov',[]),stang:()=>{},oppe:()=>L('oppe',[]),utgave:()=>2,nyKlar:()=>window.__ny||false,sjekkNa:()=>setTimeout(()=>fraApp('utgave','ingen'),30),bytt:()=>L('bytt',[]),_u:t=>u=t}})()'''
+def rute(r):
+    p=r.request.url.split('.net/')[1].split('#')[0].split('?')[0] or 'index.html';f=APP+'/'+p
+    if p=='start.json':return r.fulfill(content_type='application/json',body=GR)
+    if not os.path.exists(f):return r.fulfill(status=404)
+    r.fulfill(content_type=mimetypes.guess_type(f)[0] or 'application/octet-stream',body=open(f,'rb').read())
+os.makedirs('/tmp/skjerm',exist_ok=True)
+def ny(b,tema='light',b_=360,fil=None):
+    c=b.new_context(viewport=dict(width=b_,height=760),color_scheme=tema,device_scale_factor=2,timezone_id='Europe/Oslo',reduced_motion='reduce');c.add_init_script(MOCK);ute=[]
+    if fil:c.add_init_script("if(!sessionStorage.getItem('fil'))sessionStorage.setItem('fil',"+json.dumps(json.dumps(fil))+")")
+    c.route('**/*',lambda r:rute(r) if 'androidplatform.net' in r.request.url else (ute.append(r.request.url),r.abort()))
+    g=c.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)[:300]));g.goto('https://appassets.androidplatform.net/');g.wait_for_timeout(1200);return g,er,ute
+def spill(g,maks=400):
+    n=0
+    while n<maks and g.evaluate("!!S.okt&&S.okt.i<S.okt.ko.length"):
+        nx=g.locator('.bunn .pri:not([disabled])');q=g.locator('.svar button:not([disabled]), .bit button:not([disabled])')
+        if nx.count() and nx.first.is_visible():nx.first.click()
+        elif q.count():q.nth(n%q.count()).click()
+        else:
+            x=g.locator('#okt article button:not([disabled])')
+            if not x.count():return -1
+            x.nth(n%x.count()).click()
+        n+=1;g.wait_for_timeout(20)
+    return n if n<maks else -1
+with sync_playwright() as p:
+    b=p.chromium.launch();alle=json.load(open(APP+'/stoff.json'))['pakker'];sist=max(x['nr'] for x in alle)
+    for tema in('light','dark'):
+        g,er,ute=ny(b,tema)
+        krev(tema+': appen starter',g.evaluate("TTlog.some(x=>x[0]==='oppe')") and 'Fagene dine' in g.inner_text('body'))
+        krev(tema+': alle pakker tatt inn',g.evaluate("S.valg.stoffnr?.n")==sist)
+        g.evaluate("document.querySelector('#toast').hidden=true");g.screenshot(path=f'/tmp/skjerm/hjem-{tema}.png')
+        br=g.evaluate("""async()=>{const br=[],V=[...new Set(alleV().filter(x=>!x.a).map(x=>x.v))];for(const v of V){ga(v);await new Promise(r=>setTimeout(r,12));if(document.documentElement.scrollWidth>innerWidth)br.push(v);if(!document.querySelector('#app').innerText.trim())br.push('tom '+v)}return[V.length,br]}""")
+        krev(f'{tema}: {br[0]} visninger får plass på 360 px',not br[1],str(br[1]))
+        for v in('klar','plan','utgave','fag-bok'):g.evaluate("v=>ga(v)",v);g.wait_for_timeout(150);g.screenshot(path=f'/tmp/skjerm/{v}-{tema}.png')
+        for n in(3,10,20):
+            g.evaluate("n=>{S.min=n;ga('hjem')}",n);g.wait_for_timeout(80);krev(f'{tema}: høyst tre nye temaer i en tur på {n}',g.evaluate("n=>lagKo(n).filter(x=>x.varm).length",n)<=3)
+            g.locator('.pri.stort').first.click();g.wait_for_timeout(150)
+            if n==10:g.screenshot(path=f'/tmp/skjerm/okt-{tema}.png')
+            krev(f'{tema}: en tur på {n} kan fullføres',spill(g)>0);g.wait_for_timeout(200);g.screenshot(path=f'/tmp/skjerm/slutt-{n}-{tema}.png')
+        krev(tema+': ingen feil i koden',not er,str(er));krev(tema+': ingenting hentes utenfra',not ute,str(ute[:3]))
+        g.reload();g.wait_for_timeout(900);krev(tema+': framgang huskes etter omstart',g.evaluate("Object.values(S.kort).some(k=>k.sist)"));g.context.close()
+    g,er,_=ny(b)
+    r=g.evaluate("""()=>{const ut=[];let n=0;for(const i in GEN)for(let j=0;j<250;j++){const x=GEN[i].lag();for(const s of x.st){if(s.o)continue;n++;if(!isFinite(s.v))ut.push(i+' uendelig');if(s.f&&!/[a-zæøå]{3}/i.test(s.f)&&!regnUt(String(s.f)).some(u=>nar(u,s.v,s)))ut.push(i+': '+s.f+' er ikke '+s.v)}}return[n,[...new Set(ut)].slice(0,8)]}""")
+    krev(f'{r[0]} regnestykker stemmer',not r[1],str(r[1]))
+    r=g.evaluate("""()=>{const f=[];for(const[i,k]of Object.entries(S.kort)){const q=[...(k.q||[]),...(k.dypt?.q?[k.dypt.q]:[])];if(!k.tittel||!k.hva||!k.eks||!k.hvorfor||q.length<2)f.push(i+' mangler felt');for(const x of q){if(!x.s||x.o.length<2||new Set(x.o.map(a=>a.t)).size!==x.o.length)f.push(i+' svar er like eller mangler: '+x.s);if(x.o.some(a=>!a.h))f.push(i+' mangler forklaring: '+x.s)}if((k.lett||[]).length&&!(k.lett.some(x=>x.sant)&&k.lett.some(x=>!x.sant)))f.push(i+' sant/usant er skjevt');for(const h of k.hull||[])if(h.s.split('___').length!==2||new Set([h.r,...h.f]).size!==h.f.length+1)f.push(i+' hull er galt');if(!S.fag[k.fag])f.push(i+' ukjent fag')}for(const[i,o]of Object.entries(S.oppg))if(!o.s||!o.losning||(o.punkter||[]).length<3||!S.fag[o.fag])f.push(i+' oppgave er ufullstendig');return f}""")
+    krev('alle temaer og oppgaver er hele',not r,str(r[:8]));g.context.close()
+    # en som har brukt appen lenge, må beholde alt når nytt stoff kommer
+    d=json.loads(GR);t=[i for i in d['kort']][:6]
+    for i in t:d['kort'][i].update(niva=4,sist='2026-12-20',neste='2027-02-01',riktig=7)
+    d['fag']['bok'].update(eksamen='2027-05-20',navn='Mitt eget navn');d['logg']={'2026-12-20':{'steg':9}};d['valg']={'avtale':{'n':'har spist middag'}}
+    for x in alle:
+        for i,k in list(x.get('kort',{}).items())[:3]:
+            if k.get('fag') and k.get('q'):d['kort'][i]={**k,'niva':3,'sist':'2026-12-21','neste':'2027-01-20'};t.append(i)
+    g,er,_=ny(b,fil=d);e=g.evaluate("()=>JSON.parse(sessionStorage.getItem('fil'))")
+    krev('øvingen overlever nytt stoff',all(e['kort'][i]['niva']==d['kort'][i]['niva'] and e['kort'][i]['sist']==d['kort'][i]['sist'] for i in set(t)) and e['fag']['bok']['eksamen']=='2027-05-20' and e['logg']==d['logg'] and e['valg']['avtale']==d['valg']['avtale'] and not er,str(er))
+    b.close()
+print('\n'+('ALT ER I ORDEN' if not FEIL else 'STOPP: '+'; '.join(FEIL)));sys.exit(1 if FEIL else 0)

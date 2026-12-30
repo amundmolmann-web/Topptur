@@ -1,3 +1,5 @@
+"""Gjør et stoffark (samme format som bok.txt) om til en pakke.
+Bruk: python3 fag/les.py fag/nytt.txt bok 200 pakker/2.json 2     (ark, fag, første rekkefølgetall, utfil, pakkenummer)"""
 import re,json,sys
 def svar(t):
     s,*o=[x.strip() for x in t.split('||')]
@@ -8,10 +10,10 @@ def svar(t):
     assert len(ut)==3 and all(a['h'] for a in ut),t[:80]
     assert len({a['t'] for a in ut})==3
     return {'s':s,'o':ut}
-def les(fag):
+def les(sti,fag,nr0=100):
     K={}
-    for i,b in enumerate(re.split(r'\n(?=# )',open(f'/home/claude/stoff/{fag}.txt').read().strip())):
-        L=b.split('\n');id_,kap,tit=L[0][2:].split('|');k=dict(tittel=tit,fag=fag,kap=kap,niva=0,nr=100+i,q=[],lett=[],hull=[],alder={})
+    for i,b in enumerate(re.split(r'\n(?=# )',open(sti).read().strip())):
+        L=b.split('\n');id_,kap,tit=L[0][2:].split('|');k=dict(tittel=tit,fag=fag,kap=kap,niva=0,nr=nr0+i,q=[],lett=[],hull=[],alder={})
         d={}
         for l in L[1:]:
             if not l.strip():continue
@@ -39,14 +41,5 @@ def les(fag):
         assert len(d)==6 and len(d['tegn'])>=2,(id_,d.keys());assert len(k['q'])==3 and len(k['lett'])==2 and len(k['hull'])==2 and len(k['alder'])==2 and 3<=len(k['kjede'])<=5,id_
         K[id_]=k
     return K
-A={}
-for f in 'bok org sok str'.split():A.update(les(f))
 if __name__=='__main__':
-    print(len(A));l=n=0;lang=[]
-    for i,k in A.items():
-        for q in k['q']+[k['dypt']['q']]:
-            L=[len(o['t']) for o in q['o']];n+=1
-            if L[0]==max(L) and L[0]>1.25*sorted(L)[-2]:l+=1;lang.append((i,L,q['o'][0]['t']))
-    print('riktig klart lengst',l,'av',n)
-    for x in lang:print(x)
-    print('m>8 ord',[ (i,k['m']) for i,k in A.items() if len(k['m'].split())>8]);print('tittel lang',[k['tittel'] for k in A.values() if len(k['tittel'])>38])
+    _,ark,fag,nr0,ut,nr=sys.argv;K=les(ark,fag,int(nr0));json.dump({'nr':int(nr),'kort':K},open(ut,'w'),ensure_ascii=False,indent=1);print(len(K),'temaer i',ut)

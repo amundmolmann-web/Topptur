@@ -1,5 +1,7 @@
-import json,glob,shutil,os,re
-s=open('/home/claude/topptur/index.html').read()
+"""Bygger innholdet i appen. Bruk: UT=/tmp/app python3 bygg_app.py  (TEST=1 gir testene tilgang til indre deler)"""
+import json,glob,shutil,os,re,sys,hashlib
+H=os.path.dirname(os.path.abspath(__file__));os.chdir(H)
+s=open('topptur-kilde.html').read()
 def r(a,b,n=1):
     global s;assert s.count(a)==n,(s.count(a),a[:90]);s=s.replace(a,b)
 r('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Familjen+Grotesk:wght@600;700&display=swap">','<link rel="stylesheet" href="f/skrift.css">')
@@ -19,30 +21,12 @@ k=open('skall.js').read()
 r("const boot=d=>",k+"\nconst boot=d=>")
 if os.environ.get('TEST'):
     s=s.replace('const boot=d=>','Object.assign(window,{lagKo,GEN,regnUt,SIDE,sporsmal,nar,exRiktig,krav,S,ga,A,tegn,lagre,kortl,alleV});\nconst boot=d=>')
-ut=os.environ.get('UT','assets');os.makedirs(ut+'/f',exist_ok=True);os.makedirs(ut+'/lib',exist_ok=True)
+ut=os.environ.get('UT') or sys.exit('Sett UT til mappen appen skal bygges i');shutil.rmtree(ut,ignore_errors=True);os.makedirs(ut)
 open(ut+'/index.html','w').write(s)
-N='/home/claude/npmhent/node_modules/'
-for f in ['pdf.min.js','pdf.worker.min.js']:shutil.copy(N+'pdfjs-dist/build/'+f,ut+'/lib/')
-shutil.copy(N+'jszip/dist/jszip.min.js',ut+'/lib/')
-css=''
-for fam,p,v in [('Atkinson Hyperlegible','atkinson-hyperlegible',(400,700)),('Familjen Grotesk','familjen-grotesk',(600,700))]:
-    for w in v:
-        for sub in ('latin-ext','latin'):
-            n=f'{p}-{sub}-{w}-normal.woff2';shutil.copy(f'{N}@fontsource/{p}/files/{n}',ut+'/f/')
-            css+=f'@font-face{{font-family:"{fam}";font-weight:{w};font-display:block;src:url({n}) format("woff2");unicode-range:{"U+0100-02BA,U+1E00-1E9F" if sub=="latin-ext" else "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215"}}}\n'
-open(ut+'/f/skrift.css','w').write(css)
-d={c:{} for c in 'fag kort logg tanker valg oppg'.split()}
-F=sorted(glob.glob('/tmp/claude-tool-results/*/*blob-17986629*.txt'))
-for f,c in zip(F,['fag','kort','logg','valg','oppg'],strict=True):
-    for l in open(f):
-        if l.strip():
-            x=json.loads(l);d[c][x['id']]=x['data']
-print({c:len(v) for c,v in d.items()})
-json.dump(d,open(ut+'/start.json','w'),ensure_ascii=False)
-
-import hashlib
+shutil.copytree('fast/lib',ut+'/lib');shutil.copytree('fast/f',ut+'/f');shutil.copy('nytt.json',ut+'/nytt.json')
+P=sorted((json.load(open(f)) for f in glob.glob('pakker/*.json')),key=lambda x:x['nr']);assert len({x['nr'] for x in P})==len(P),'to pakker med samme nr'
+json.dump({'pakker':P},open(ut+'/stoff.json','w'),ensure_ascii=False,separators=(',',':'))
 VERSJON=int(open('versjon').read());SKALL=int(open('skallversjon').read())
-shutil.copy('stoff.json',ut+'/stoff.json')
-F=[os.path.relpath(os.path.join(a,f),ut) for a,_,fs in os.walk(ut) for f in fs]
-F=sorted(f for f in F if f not in('start.json','versjon.txt'))
+F=sorted(os.path.relpath(os.path.join(a,f),ut) for a,_,fs in os.walk(ut) for f in fs)
 open(ut+'/versjon.txt','w').write(f'v {VERSJON}\nskall {SKALL}\n'+''.join(f'fil {hashlib.sha256(open(os.path.join(ut,f),"rb").read()).hexdigest()} {f}\n' for f in F))
+print('bygget versjon',VERSJON,'med',len(F),'filer')
