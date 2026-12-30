@@ -391,7 +391,7 @@ function visHjem(){const fs=fagl();
   <section class="band st" style="padding-top:0;gap:14px"><details class="ekst"><summary><span>Mer i appen</span></summary><div class="fliser">${MERV().map(x=>`<button data-a="ga" data-v="${x.v}">${ikonB(x.ik)}<b>${x.n}</b></button>`).join('')}</div></details></section>
   ${n?`<section class="band" style="padding-top:0"><div class="hint" style="white-space:normal"><b>Dette hjelper deg videre</b><span>${esc(n.t)}</span><div><button class="sek" data-a="${n.f?'stoff-til':'ga'}" ${n.f?`data-f="${esc(n.f)}"`:`data-v="${esc(n.v)}"`}>${n.k}</button></div></div></section>`:''}
   ${pcTilstand==='available'||pcTilstand==='installed'&&pc.install.open?`<section class="band rad" style="padding-top:0"><button class="sek" data-a="pc">${pcTilstand==='installed'?'Åpne PC-appen':'Installer på PC-en'}</button></section>`:''}
-  ${db?'':'<p class="band sm mut">${window.TT?'Fremgangen lagres på denne telefonen.':'Fremgangen lagres bare i denne nettleseren akkurat nå.'}</p>'}`;
+  ${db?'':`<p class="band sm mut">${window.TT?'Fremgangen lagres på denne telefonen.':'Fremgangen lagres bare i denne nettleseren akkurat nå.'}</p>`}`;
   const hoyder=Object.fromEntries(fs.map(f=>[f.id,score(f)])),fra=S.vist||{};S.vist=hoyder;if(rolig()||!fs.some(f=>Math.abs((fra[f.id]||0)-hoyder[f.id])>.001))return tegnFjell();
   let t0;const steg=t=>{if(!$('#fjell'))return;t0??=t;const p=Math.min(1,(t-t0)/1000),e=1-(1-p)**3;tegnFjell(p<1?f=>(fra[f.id]||0)+(hoyder[f.id]-(fra[f.id]||0))*e:score);if(p<1)requestAnimationFrame(steg)};tegnFjell(f=>fra[f.id]||0);requestAnimationFrame(steg)}
 function visPlan(){const fs=fagl(),plan=S.valg.plan,z=+S.valg.vis?.zoom||0,tanker=Object.entries(S.tanker);
