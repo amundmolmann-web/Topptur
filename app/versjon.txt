@@ -1,4 +1,4 @@
-v 2
+v 3
 skall 2
 fil 47874c3b91047e45116d78c7d66400a058c00911157a41c500534a190753f53e f/atkinson-hyperlegible-latin-400-normal.woff2
 fil beefa9e2827a001e5fb3d913e23a067c15b04d99dc088f1459bc376764c3cab4 f/atkinson-hyperlegible-latin-700-normal.woff2
@@ -9,7 +9,7 @@ fil f7d69816669f97e9246bd8bcbe44da77cfc2c735071864e0fc06c63aa6f87a9b f/familjen-
 fil aeeb90b7a7bf8a392cb023e471adbf092316d45d14eef95b9b82a3241ae1eeab f/familjen-grotesk-latin-ext-600-normal.woff2
 fil 7b4260c13fe940d55ee6da69c2daad71209be00ee6e384f2431da06b7221b865 f/familjen-grotesk-latin-ext-700-normal.woff2
 fil 33ce196da512dff913695f404b9cf30c2dd0ad349dfda5c115bbfaf9f11a3827 f/skrift.css
-fil ff1abc70b8c0657a74496805c71c7db9c4617193b432b662825eb38a60d6344f index.html
+fil 7d000a3526b317faaac51ab61bfad6b23b96854412e4be39aff49dc4eae8d14e index.html
 fil acc7e41455a80765b5fd9c7ee1b8078a6d160bbbca455aeae854de65c947d59e lib/jszip.min.js
 fil 5b5799e6f8c680663207ac5b42ee14eed2a406fa7af48f50c154f0c0b1566946 lib/pdf.min.js
 fil feabdf309770ed24bba31a5467836cdc8cf639c705af27d52b585b041bb8527b lib/pdf.worker.min.js
