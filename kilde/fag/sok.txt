@@ -1,0 +1,599 @@
+# s01|Del 1: Vekstmodellen|Fra kapital til produksjon
+M: Mer utstyr per arbeider gir mer
+K: Hvorfor produserer du mer med gravemaskin enn med spade?
+H: Produksjonsfunksjonen viser hvor mye hver arbeider lager med ulike mengder utstyr. Mer utstyr gir mer, men hver ny maskin hjelper litt mindre.
+E: Med spade graver du 1 grøft. Med én gravemaskin 10. Med to gravemaskiner blir det ikke 20, for du kan bare kjøre én om gangen.
+V: Den første maskinen løser det største problemet. Neste maskin har færre å gjøre for.
+N: Kurven stiger, men flater ut.
+5: Med én øse får du suppe. Med ti øser får du ikke ti ganger så mye, for du har bare to hender.
+1: Én blyant hjelper deg masse. To hjelper litt. Blyant nummer ti ligger bare i pennalet.
+L+: En arbeider med maskin lager mer enn en uten. :: Utstyr gjør arbeidet lettere.
+L-: Dobbelt så mange maskiner gir alltid dobbelt så mye. :: Uten flere folk øker det mindre.
+U: Kapital per arbeider skrives med liten ___.|k|y|s
+U: Kurven flater ut på grunn av ___ utbytte.|avtagende|økende|fast
+J: Arbeideren får en maskin > Produksjonen øker mye > Arbeideren får enda en > Produksjonen øker bare litt
+Q: Hva viser produksjonsfunksjonen? || Produksjon per arbeider ved ulik mengde utstyr ~ Den kobler k og y. || Hvor mye hver arbeider tjener i året ~ Lønn er noe annet. || Hvor mange som er i arbeid i landet ~ Det er sysselsetting.
+Q: Hvorfor flater kurven ut? || Hver ny maskin har mindre å gjøre for ~ Antall arbeidere er det samme. || Maskinene blir dårligere for hvert år ~ Det er slitasje, ikke avtagende utbytte. || Arbeiderne blir latere med mer utstyr ~ Modellen sier ikke noe om det.
+Q: Land A har lite utstyr. Land B har mye. Begge får like mange nye maskiner per arbeider. Hvem får størst økning? || Land A ~ Der kurven er bratt, hjelper en ny maskin mest. || Land B ~ Der er kurven nesten flat. || Like mye ~ Det ville krevd en rett linje.
+F: Forklar hvorfor kurven i produksjonsfunksjonen flater ut. || Avtagende utbytte av kapital | Antall arbeidere er fast mens utstyret øker
+O: y er produksjon per arbeider. k er kapital per arbeider. Teknologi (A) løfter hele kurven.
+D: Y = A·K^α·L^(1−α), og per arbeider: y = A·k^α
+T: α er kapitalens andel, ofte rundt 1/3. | A er teknologi og hvor godt ting blir brukt. | Siden α er under 1, flater kurven ut.
+G: Modellen slår sammen alt utstyr til ett tall. En datamaskin og en traktor er ganske ulike.
+X: «Produktfunksjonen har konstant skalautbytte, men avtagende grenseutbytte av kapital.»
+S: α er 0,5 og A er 1. k øker fra 100 til 400. Hva skjer med y? || Den dobles, fra 10 til 20 ~ Roten av 100 er 10, og av 400 er 20. || Den firedobles, fra 100 til 400 ~ Da glemte du avtagende utbytte. || Den øker med 300 ~ Det er økningen i k.
+
+# s02|Del 1: Vekstmodellen|Det som spiser av kapitalen
+M: Slitasje og flere folk
+K: Hvorfor må et land investere bare for å stå stille?
+H: Utstyr blir slitt, og nye arbeidere trenger også utstyr. Et land må investere nok til begge deler bare for at hver arbeider skal ha like mye som før.
+E: Ti arbeidere har ti maskiner. Én blir ødelagt, og én ny arbeider kommer. Da trengs to nye maskiner for å ha én hver.
+V: Slitasje tar bort utstyr. Flere folk deler det som er igjen på flere.
+N: Badekar med hull: du må fylle på for å holde nivået.
+5: Dere er fire barn og har fire baller. Én ball sprekker, og et nytt barn kommer. Nå mangler to baller.
+1: Du har 10 blyanter. Én knekker hver uke. Du må kjøpe én hver uke bare for å ha 10.
+L+: Maskiner blir slitt over tid. :: Derfor må de byttes.
+L-: Flere arbeidere gir automatisk mer utstyr til hver. :: Uten nytt utstyr må flere dele.
+U: Investeringen som holder k uendret, er den ___ investeringen.|nødvendige|største|første
+U: Flere arbeidere gjør at utstyret må ___ på flere.|deles|selges|låses
+J: Utstyr blir slitt > Nye arbeidere kommer > Utstyret må deles på flere > Hver arbeider får mindre
+Q: Hva må investeringene dekke for at k skal være lik? || Slitasje og utstyr til nye arbeidere ~ Da har hver arbeider like mye som før. || Bare lønna til nye arbeidere ~ Lønn er ikke utstyr. || Bare det som ble solgt i fjor ~ Salget sier ikke noe om k.
+Q: Hvorfor gir rask folkevekst lavere k? || Utstyret deles på flere ~ Alt annet likt. || Folk ødelegger mer utstyr da ~ Slitasjen er en egen ting. || Staten må ta høyere skatt da ~ Det er ikke med i modellen.
+Q: k er 50. Slitasjen er 6 % og folkeveksten 2 %. Hvor mye må investeres per arbeider? || 4 ~ 0,08 × 50. || 3 ~ Du glemte de nye arbeiderne. || 1 ~ Du tok bare med folkeveksten.
+F: Forklar de to grunnene til at et land må investere for å stå stille. || Utstyr slites | Nye arbeidere trenger utstyr
+O: δ (delta) er andelen av kapitalen som slites hvert år. n er folkeveksten.
+D: Nødvendig investering per arbeider = (n + δ) × k
+T: Linja er rett: dobbelt så mye k krever dobbelt så mye. | Med teknisk framgang g blir det (n + g + δ)·k per effektiv arbeider. | Faktisk investering er s·y.
+G: Folkevekst kan også gi flere ideer og yngre arbeidskraft. Det er ikke med her.
+X: «Kapitalintensiteten øker når s·f(k) er større enn (n + δ)·k.»
+S: s = 0,2, y = 30, k = 60, n = 0,02 og δ = 0,06. Hva skjer med k? || Den øker, for 6 er større enn 4,8 ~ 0,2 × 30 = 6 og 0,08 × 60 = 4,8. || Den faller, for 6 er mindre enn 60 ~ Du må sammenligne med (n + δ)·k. || Den er uendret, for tallene er like ~ 6 og 4,8 er ikke like.
+
+# s03|Del 1: Vekstmodellen|Hvilepunktet i Solow-modellen
+M: Når inn og ut er like store
+K: Kan et land vokse for alltid bare ved å bygge mer?
+H: Etter en stund er det landet investerer, akkurat nok til å dekke slitasje og nye arbeidere. Da slutter utstyret per arbeider å øke. Det punktet kalles steady state.
+E: Badekaret fylles med ti liter i minuttet. Hullet slipper ut mer jo fullere det er. Til slutt renner like mye ut som inn. Vannet står stille.
+V: Hver ny maskin gir mindre og mindre, men slitasjen øker like mye hver gang. Til slutt møtes de.
+N: Vann inn = vann ut.
+5: Du fyller en bøtte med hull. Til slutt renner det like mye ut som inn. Da blir den ikke fullere.
+1: Jo flere leker du har, jo flere går i stykker. Til slutt får du like mange nye som det ryker gamle.
+L+: Når like mye kommer inn som går ut, er nivået likt. :: Slik er steady state.
+L-: I steady state blir det ikke investert noe. :: Det investeres, men bare nok til å holde nivået.
+U: I steady state er k ___.|uendret|null|størst mulig
+U: Investering = slitasje og nye ___.|arbeidere|skatter|lån
+J: Landet har lite utstyr > Nye maskiner gir mye > Slitasjen øker med utstyret > Til slutt møtes de
+Q: Hva er steady state? || Der utstyr per arbeider slutter å endre seg ~ Investeringen dekker akkurat tapet. || Der landet slutter å produsere varer ~ Det produseres for fullt. || Der alle land er blitt like rike ~ Land kan ha ulike hvilepunkt.
+Q: Hvorfor vil k øke hvis den er under hvilepunktet? || Investeringen er større enn det som trengs ~ Overskuddet blir til mer utstyr. || Slitasjen er alltid null når k er lav ~ Den er lav, men ikke null. || Folk jobber alltid mer når k er lav ~ Det er ikke med i modellen.
+Q: Landet er i steady state. Så ødelegger en flom halve utstyret. Hva skjer? || Landet vokser raskt en stund, og nærmer seg samme punkt ~ Sparingen og slitasjen er som før. || Landet blir stående på det nye, lave nivået for alltid ~ Investeringen er nå større enn slitasjen. || Landet får et høyere hvilepunkt enn det hadde før ~ Hvilepunktet er det samme.
+F: Forklar steady state med badekaret. || Vann inn er investering | Vann ut er slitasje og nye arbeidere, og de blir like store
+O: Steady state betyr stabil tilstand. Overgangsvekst er veksten på vei mot den.
+D: s·f(k*) = (n + δ)·k*
+T: k* er kapital per arbeider i hvilepunktet. | Med y = A·k^α er k* = (s·A / (n + δ))^(1/(1−α)). | I steady state vokser y bare med teknologien.
+G: Modellen forklarer ikke hvor teknologien kommer fra. Den bare antar at den vokser.
+X: «I steady state er veksten i produksjon per arbeider lik veksttakten i teknologien.»
+S: y = √k, s = 0,3, n + δ = 0,1. Hva er k*? || 9 ~ 0,3·√k = 0,1·k gir √k = 3. || 3 ~ Det er √k, altså y*. || 0,3 ~ Det er spareraten.
+
+# s04|Del 1: Vekstmodellen|Å spare mer
+M: Høyere nivå, ikke evig vekst
+K: Blir et land rikere for alltid av å spare mer?
+H: Sparer et land mer, kan det bygge mer utstyr. Da blir det rikere, men veksten stopper når landet når et nytt og høyere hvilepunkt.
+E: Du øker krana i badekaret. Vannet stiger en stund, og stopper så på et høyere nivå. Det fortsetter ikke å stige.
+V: Mer sparing gir flere maskiner, men flere maskiner gir også mer slitasje. Til slutt møtes de igjen.
+N: Mer sparing: ett trappetrinn opp, ikke en rulletrapp.
+5: Heller du mer vann i bøtta med hull, stiger det litt. Så stopper det igjen.
+1: Sparer du 20 kr i uka i stedet for 10, får du flere leker. Men flere leker går også i stykker.
+L+: Høyere sparing gir mer utstyr på lang sikt. :: Hvilepunktet flytter seg opp.
+L-: Høyere sparing gir raskere vekst for alltid. :: Bare en stund, på vei til nytt nivå.
+U: Sparing endrer ___ på lang sikt, ikke veksttakten.|nivået|landet|klimaet
+U: Varig vekst per person krever bedre ___.|teknologi|vær|sparing
+J: Landet sparer mer > Det bygges mer utstyr > Slitasjen øker også > Landet stopper på et høyere nivå
+Q: Hva skjer på lang sikt når spareraten øker? || Høyere nivå, men samme vekst ~ Veksten er høyere bare i overgangen. || Høyere vekst for alltid framover ~ Avtagende utbytte stopper det. || Ingenting i det hele tatt endres ~ Nivået blir høyere.
+Q: Hvorfor stopper veksten igjen? || Slitasjen tar igjen den ekstra investeringen ~ Mer utstyr gir mer slitasje. || Folk går lei av å spare penger ~ Spareraten er fortsatt høy. || Staten setter opp skatten da ~ Det er ikke med her.
+Q: y = √k og n + δ = 0,1. Spareraten øker fra 0,2 til 0,4. Hva skjer med y i steady state? || Den dobles, fra 2 til 4 ~ √k* = s / 0,1. || Den firedobles, fra 4 til 16 ~ Det er k som firedobles. || Den er uendret på 2 ~ Høyere sparing løfter nivået.
+F: Forklar forskjellen på nivåeffekt og veksteffekt. || Nivå: landet blir rikere en gang | Vekst: landet blir stadig rikere, og det krever teknologi
+O: Nivåeffekt er et engangsløft. Veksteffekt er at farten endres varig.
+D: Høyere s → høyere k* og y*, men uendret vekst i steady state
+T: Spare-kurven s·f(k) flyttes opp. | Skjæringspunktet flyttes mot høyre. | I overgangen er veksten midlertidig høyere.
+G: I andre modeller, som AK, kan sparing gi varig høyere vekst. Svaret avhenger av om utbyttet er avtagende.
+X: «Økt sparerate gir en nivåeffekt, men ingen varig veksteffekt i Solow-modellen.»
+S: Et land øker spareraten kraftig. Hva skjer med forbruket med en gang? || Det faller, for mer av inntekten spares ~ Først senere kan det bli høyere. || Det øker, for landet er blitt rikere ~ Rikdommen kommer etter hvert. || Det er uendret i hele overgangen ~ Det faller først og stiger så.
+
+# s05|Del 1: Vekstmodellen|Den gylne regelen
+M: Sparing som gir mest forbruk
+K: Kan man spare for mye?
+H: Ja. Sparer du ingenting, har du ikke utstyr. Sparer du alt, har du ingenting å leve av. Den gylne regelen gir størst mulig forbruk på lang sikt.
+E: En bonde kan spise kornet eller så det. Spiser han alt, får han ingen avling. Sår han alt, sulter han.
+V: Ekstra utstyr gir mer produksjon, men krever også mer vedlikehold. Når vedlikeholdet koster mer enn utstyret gir, er det for mye.
+N: Ikke for lite, ikke for mye.
+5: Spiser du alle frøene, vokser det ikke nye. Planter du alle, blir du sulten.
+1: Sparer du alle lommepengene, får du aldri is. Bruker du alle, får du aldri sykkel. Noe midt imellom er best.
+L+: Å spare for mye kan gi mindre å bruke. :: Alt går til vedlikehold.
+L-: Høyest mulig sparing gir alltid mest forbruk. :: Sparer du alt, er forbruket null.
+U: Den gylne regelen gir størst mulig ___.|forbruk|sparing|slitasje
+U: Er det for mye kapital, bør landet spare ___.|mindre|mer|alt
+J: Landet sparer mer > Det får mer utstyr > Utstyret må vedlikeholdes > Til slutt er det ikke verdt det
+Q: Hva gjør den gylne regelen størst? || Forbruk per person på lang sikt ~ Det er det folk lever av. || Produksjon per person på lang sikt ~ Den er størst når du sparer alt. || Sparing per person på lang sikt ~ Sparing er et middel, ikke målet.
+Q: Hvorfor er mest mulig produksjon ikke målet? || Alt kan gå med til å vedlikeholde utstyret ~ Da er det lite igjen til folk. || Mye produksjon er alltid skadelig ~ Det avhenger av hva den brukes til. || Produksjon kan ikke måles i kroner ~ Det kan den.
+Q: En ekstra maskin gir 5 mer i året, men koster 8 i slitasje og utstyr til nye arbeidere. Hva betyr det? || Landet har for mye kapital ~ Mindre sparing gir mer forbruk. || Landet har for lite kapital ~ Da ville maskinen gitt mer enn den koster. || Landet er akkurat i det gylne punktet ~ Da ville tallene vært like.
+F: Forklar hvorfor et land kan spare for mye. || Mer utstyr krever mer vedlikehold | Målet er forbruk, ikke produksjon
+O: Grenseproduktet av kapital (MPK) er hvor mye ekstra én enhet mer kapital gir.
+D: MPK = n + δ (med teknisk framgang: n + g + δ). Med y = A·k^α gir det s = α
+T: Er MPK større enn n + δ, er det for lite kapital. | Er MPK mindre, er det for mye. | Forbruket er avstanden mellom f(k) og (n + δ)·k.
+G: Regelen ser bare på det lange løp. Å spare mer nå går ut over dem som lever i dag.
+X: «Den gylne regel maksimerer konsum per innbygger i steady state, der MPK er lik n + δ.»
+S: α er 1/3, og landet sparer 25 %. Hva er situasjonen sammenlignet med den gylne regelen? || Det sparer for lite ~ Gylden sparerate er α, altså 33 %. || Det sparer for mye ~ 25 % er under 33 %. || Det sparer akkurat passe ~ Da måtte s vært 33 %.
+
+# s06|Del 1: Vekstmodellen|Å ta igjen de rike
+M: Fattige land kan vokse raskere
+K: Hvorfor kan noen fattige land vokse så fort?
+H: Der det er lite utstyr, gir hver ny maskin mye. Derfor kan et fattig land vokse raskere enn et rikt, hvis landene ellers er like. Det kalles konvergens.
+E: Første traktor på gården dobler avlingen. Traktor nummer ti betyr nesten ingenting.
+V: Avtagende utbytte betyr at de som er lengst fra hvilepunktet, får mest ut av å investere.
+N: Den som er langt bak, kan løpe i sporet til den foran.
+5: Den som ikke kan sykle, lærer mye på én dag. Den som er kjempeflink, lærer bare litt.
+1: Går du fra 2 til 4 riktige, er det dobbelt så mange. Går du fra 18 til 20, er det bare litt mer.
+L+: Et land med få maskiner får mye ut av hver nye. :: Avtagende utbytte.
+L-: Alle fattige land tar igjen de rike av seg selv. :: Bare hvis sparing, styresett og teknologi ligner.
+U: At fattige land tar igjen rike, heter ___.|konvergens|inflasjon|diskontering
+U: Land går mot ___ hvilepunkt hvis de er ulike.|hvert sitt|samme|ingen
+J: Landet har lite utstyr > Nye maskiner gir mye > Landet vokser raskt > Avstanden til de rike minker
+Q: Hva er konvergens? || At land lenger bak vokser raskere og nærmer seg ~ Avtagende utbytte forklarer det. || At alle land får like mange innbyggere ~ Det handler om inntekt per person. || At rike land slutter å vokse helt ~ De vokser, men saktere.
+Q: Hvorfor har mange fattige land ikke tatt igjen de rike? || De har lavere sparing, dårligere styresett eller teknologi ~ Da er hvilepunktet også lavere. || De har for mye utstyr per arbeider allerede ~ De har for lite. || De ligger for langt unna til å handle ~ Avstand kan bety noe, men er ikke hovedsvaret.
+Q: To land har samme sparing, folkevekst og teknologi. Land A er halvparten så rikt. Hva sier Solow? || A vokser raskere, og de blir like rike til slutt ~ De har samme hvilepunkt. || B vokser raskest, fordi det er rikest ~ B er nærmere hvilepunktet. || De vokser like fort hele veien ~ Veksten avhenger av avstanden til hvilepunktet.
+F: Forklar forskjellen på absolutt og betinget konvergens. || Absolutt: alle land nærmer seg hverandre | Betinget: bare land med like forhold gjør det
+O: Betinget konvergens er at land går mot sitt eget hvilepunkt. Land med samme forhold møtes.
+D: Vekst er høyere jo lenger k er under landets eget k*
+T: Absolutt konvergens finner vi mellom like land, som rike land i OECD. | For hele verden er støtten svakere. | Betinget konvergens har bedre støtte i data.
+G: Teknologi sprer seg ikke gratis. Den krever skole, institusjoner og penger, og det forklarer mye av forskjellen.
+X: «Solow-modellen predikerer betinget, ikke absolutt, konvergens.»
+S: Et land er fattig, men vokser sakte og er i steady state. Hva forklarer det best? || Hvilepunktet er lavt, for eksempel på grunn av lav sparing eller svake institusjoner ~ Avstanden til eget k* er null. || Det har for høyt avtagende utbytte sammenlignet med andre land ~ Utbyttet følger av k, ikke av landet. || Det er på vei opp mot samme hvilepunkt som de rike landene ~ Da ville det vokst raskt.
+
+# s07|Del 2: Teknologi og kunnskap|Vekstregnskap
+M: Hva kom veksten fra?
+K: Hvor mye av veksten er flere maskiner, og hvor mye er bedre ideer?
+H: Et vekstregnskap deler veksten i tre: mer kapital, mer arbeid og resten. Resten kalles produktivitet: å få mer ut av det samme.
+E: Produksjonen vokser 3 %. Flere maskiner forklarer 1 %, og flere folk 1 %. Den siste prosenten er bedre måter å gjøre ting på.
+V: Kapital og arbeid kan vi telle. Vokser produksjonen mer enn det, må noe annet ha blitt bedre.
+N: Trekk fra det du kan telle. Se hva som er igjen.
+5: Du bygger et høyere tårn. Fikk du flere klosser, eller ble du flinkere? Kanskje litt av begge.
+1: Dere baker 10 kaker mer. 4 fordi ovnen er større, 3 fordi dere er flere. 3 fordi dere jobber smartere.
+L+: Man kan produsere mer uten mer utstyr, ved å jobbe smartere. :: Det er produktivitet.
+L-: All vekst kommer av flere arbeidere. :: Utstyr og ideer betyr også mye.
+U: Det som er igjen, kalles Solow-___.|residualen|renta|linja
+U: Å få mer ut av det samme heter ___.|produktivitet|slitasje|sparing
+J: Mål veksten i produksjonen > Trekk fra bidraget fra kapital > Trekk fra bidraget fra arbeid > Resten er produktivitet
+Q: Hva er Solow-residualen? || Veksten som kapital og arbeid ikke forklarer ~ Ofte tolket som teknologi. || Pengene landet har igjen etter skatt ~ Det er noe helt annet. || Forskjellen mellom rike og fattige land ~ Den gjelder vekst i ett land.
+Q: Hvorfor er residualen et mål på det vi ikke vet? || Alt vi ikke har målt, havner der ~ Også målefeil og gode tider. || Den blir regnet ut av tilfeldige tall ~ Den regnes ut av ekte tall. || Ingen har prøvd å forklare den ~ Mange har prøvd.
+Q: Vekst 4 %. Kapital vokser 6 % med andel 1/3. Arbeid vokser 1,5 % med andel 2/3. Hva er residualen? || 1 % ~ 4 − 2 − 1. || −3,5 % ~ Du må gange med andelene først. || 3 % ~ Du trakk bare fra arbeid.
+F: Forklar hvordan et vekstregnskap virker, og hva resten betyr. || Trekk fra bidrag fra kapital og arbeid | Resten er produktivitet, men også målefeil
+O: TFP (total factor productivity) er total faktorproduktivitet. Det er A i produksjonsfunksjonen.
+D: Vekst i Y = α·vekst i K + (1 − α)·vekst i L + vekst i A
+T: α er kapitalens andel av inntekten. | Vekst i A er det som er igjen. | Per arbeider: vekst i y = α·vekst i k + vekst i A.
+G: Regnskapet viser ikke årsak. Bedre teknologi kan også være grunnen til at noen investerer.
+X: «Solow-residualen er ikke nødvendigvis teknologi, men et mål på vår uvitenhet.»
+S: Per arbeider: y vokser 3 %, k vokser 6 % og α er 1/3. Hvor mye av veksten er produktivitet? || En tredel, 1 av 3 prosentpoeng ~ 3 − 6/3 = 1. || To tredeler, 2 av 3 prosentpoeng ~ Det er bidraget fra kapital. || Ingenting, for k vokser raskere enn y ~ Bidraget fra k er bare 2.
+
+# s08|Del 2: Teknologi og kunnskap|AK-modellen
+M: Vekst uten bremser
+K: Hva om en ny maskin aldri hjelper mindre?
+H: I AK-modellen gir hver ny enhet kapital like mye som den forrige. Da stopper ikke veksten, og mer sparing gir raskere vekst for alltid.
+E: Regn kunnskap som kapital. Lærer du noe, blir det lettere å lære det neste. Da avtar ikke nytten.
+V: Uten avtagende utbytte tar aldri slitasjen igjen investeringen. Da er det ikke noe hvilepunkt.
+N: Rett linje, ikke bøyd kurve.
+5: Kan du lese, kan du lære alt mulig annet. Jo mer du kan, jo lettere blir det.
+1: Hver ny maskin gir ti kaker, også den hundrede. Da kan du bare fortsette å vokse.
+L+: I AK-modellen gir hver ny enhet like mye som før. :: Derfor er linja rett.
+L-: I AK-modellen stopper veksten i et hvilepunkt. :: Det er i Solow-modellen.
+U: I AK-modellen er utbyttet ___.|konstant|avtagende|null
+U: Mer sparing gir varig høyere ___.|vekst|slitasje|skatt
+J: Landet sparer mer > Det får mer kapital > Hver enhet gir like mye > Veksten fortsetter
+Q: Hva skiller AK fra Solow? || AK har ikke avtagende utbytte ~ Derfor kan veksten fortsette. || AK har ikke noen form for sparing ~ Sparing er viktig i AK. || AK gjelder bare for fattige land ~ Den er en generell modell.
+Q: Hvorfor kan utbyttet være konstant? || K kan også være kunnskap, som andre får nytte av ~ Kunnskap smitter over. || Maskiner blir aldri slitt i modellen ~ Slitasje er med. || Arbeiderne får mer lønn hvert år ~ Lønn er ikke grunnen.
+Q: s = 0,3, A = 0,2 og δ = 0,04. Folketallet er fast. Hva er veksten? || 2 % ~ 0,3 × 0,2 − 0,04 = 0,02. || 6 % ~ Du glemte slitasjen. || 26 % ~ Du ganget ikke, men la sammen og trakk fra.
+F: Forklar hvorfor sparing virker ulikt i Solow og AK. || Solow: avtagende utbytte gir bare høyere nivå | AK: konstant utbytte gir varig høyere vekst
+O: Endogen vekst er vekst som blir forklart inne i modellen, i stedet for å komme utenfra.
+D: Y = A·K gir vekst = s·A − δ (− n per person)
+T: A er produksjon per enhet kapital. | s·A er investering per enhet kapital. | Er s·A større enn δ, vokser økonomien for alltid.
+G: Modellen sier at land ikke nærmer seg hverandre, og at mer sparing alltid gir mer vekst. Data støtter det bare delvis.
+X: «I AK-modellen har politikk som øker spareraten, en varig veksteffekt.»
+S: Hva sier AK-modellen om konvergens? || Den gir ingen konvergens ~ Like land vokser like fort uansett nivå. || Den gir raskere konvergens enn Solow ~ Uten avtagende utbytte er det ingenting som drar dem sammen. || Den gir betinget konvergens ~ Det er Solow.
+
+# s09|Del 2: Teknologi og kunnskap|Hvorfor ideer er spesielle
+M: Alle kan bruke samme idé
+K: Hva skjer hvis du deler en idé med hundre venner?
+H: En ting kan bare brukes av én om gangen. En idé kan brukes av alle samtidig. Derfor kan ideer gi vekst som ikke stopper.
+E: Deler du en sandwich med noen, får du mindre. Deler du oppskriften, har begge den.
+V: En idé må bare finnes opp én gang. Så kan tusenvis bruke den uten at den blir brukt opp.
+N: Sandwich eller oppskrift?
+5: Gir du bort eplet ditt, er det borte. Lærer du bort en sang, kan dere begge synge.
+1: En lærer kan lære bort gangetabellen til 30 elever samtidig. Den blir ikke mindre av det.
+L+: En oppskrift kan brukes av mange samtidig. :: Den blir ikke brukt opp.
+L-: Når noen bruker en idé, blir det mindre igjen til andre. :: Det gjelder ting, ikke ideer.
+U: At mange kan bruke noe samtidig, kalles ikke-___.|rivaliserende|lønnsomt|lovlig
+U: Et patent gir enerett for en ___.|periode|venn|by
+J: Noen finner opp en idé > Mange kan bruke den > Produksjonen øker overalt > Det blir råd til å lete etter flere ideer
+Q: Hva betyr ikke-rivaliserende? || At én sin bruk ikke hindrer en annen ~ Alle kan bruke ideen samtidig. || At ingen bedrifter konkurrerer om det ~ Ordet handler om bruk, ikke konkurranse. || At det alltid er gratis å bruke det ~ Et patent kan gjøre det dyrt.
+Q: Hvorfor finnes det patenter? || Ellers kan andre kopiere, og færre vil bruke penger på forskning ~ De som finner opp, må få noe igjen. || For at ideer skal bli brukt av flest mulig med en gang ~ Patent begrenser bruken en stund. || For at staten skal eie alle oppfinnelser ~ Oppfinneren eier patentet.
+Q: Det koster 1 milliard å finne opp en medisin, og 10 kr å lage en pille. Hva er problemet hvis alle kan kopiere? || Prisen faller mot 10 kr, og ingen får igjen milliarden ~ Da blir færre medisiner funnet opp. || Prisen øker mot 1 milliard kroner for hver pille ~ Kopiering senker prisen. || Ingen vil kjøpe medisinen når den er billig ~ Flere vil kjøpe.
+F: Forklar hvorfor ideer kan gi vekst uten at utbyttet avtar. || Ideer kan brukes av alle samtidig | De blir ikke brukt opp
+O: Paul Romer viste hvordan ideer driver vekst. Ekskluderbar betyr at du kan hindre andre i å bruke noe.
+D: Vekst i ideer avhenger av antall forskere × hvor produktive de er
+T: Ideer er ikke-rivaliserende, men kan være delvis ekskluderbare. | Eksterne virkninger gjør at markedet forsker for lite. | Staten kan støtte forskning eller gi patent.
+G: Nye ideer kan bli vanskeligere å finne. Da trengs stadig flere forskere bare for å holde farten.
+X: «Kunnskapens ikke-rivaliserende natur gir økende skalautbytte og er grunnlaget for endogen vekst.»
+S: Hva er avveiningen med patenter? || Mer forskning nå, men dyrere og mindre bruk mens patentet varer ~ Insentiv mot spredning. || Mer forskning nå, men ingen ulemper for noen som helst ~ Høyere pris er en ulempe. || Mindre forskning nå, men lavere priser for alle senere ~ Patent gir mer forskning.
+
+# s10|Del 3: Natur og ressurser|Allmenningens tragedie
+M: Når alle eier, passer ingen på
+K: Hvorfor blir det tomt for fisk selv om alle vil ha fisk?
+H: Når alle kan ta av noe felles, tar hver enkelt for mye. Gevinsten er din, men tapet deles av alle.
+E: Ti fiskere deler en innsjø. Tar du én fisk ekstra, får du hele fisken. At det blir færre neste år, deles på ti.
+V: Holder du igjen alene, tar bare noen andre fisken. Derfor er det fornuftig for hver, men dumt for alle.
+N: Min gevinst, vårt tap.
+5: Det står en stor bolle godteri til alle. Er du redd for at andre tar alt, tar du masse med en gang.
+1: Klassen deler en pakke kjeks. Alle tar litt for mye, og de siste får ingenting.
+L+: Fisk i havet kan bli borte hvis alle fanger for mye. :: Da rekker den ikke å få unger.
+L-: Folk som overfisker, er alltid dumme. :: Hver enkelt gjør det som lønner seg for seg.
+U: Hver får hele gevinsten, men bare en del av ___.|tapet|fisken|lønna
+U: En grense for hvor mye som kan fiskes, er en ___.|kvote|rente|patent
+J: Alle kan fiske fritt > Hver fisker tar litt ekstra > Det blir færre fisk igjen > Alle får mindre neste år
+Q: Hva er allmenningens tragedie? || Felles ressurser blir brukt for mye ~ Hver enkelt bærer bare litt av tapet. || Felles ressurser blir aldri brukt ~ Det er omvendt. || Private eiere ødelegger alltid naturen ~ Problemet er at ingen eier.
+Q: Hvorfor hjelper det lite å holde igjen alene? || Andre tar det du lar være igjen ~ Alle må holde seg til regelen. || Fisken forsvinner uansett om noen fisker ~ Fisken kan komme tilbake. || Det er forbudt å fiske lite ~ Det er det ikke.
+Q: Bestanden vokser med 100 tonn i året. Det fiskes 130 tonn. Hva skjer? || Bestanden minker med 30 tonn ~ Mer blir tatt enn det som vokser til. || Bestanden øker med 100 tonn ~ Du glemte fangsten. || Bestanden holder seg helt lik ~ Da måtte fangsten vært 100.
+F: Forklar hvorfor felles ressurser lett blir ødelagt, og en løsning. || Gevinsten er privat, tapet deles | Kvoter, avgift, eierskap eller felles regler
+O: Åpen tilgang betyr at alle kan ta. Elinor Ostrom viste at lokale fellesskap ofte klarer å lage gode regler selv.
+D: Åpen tilgang: innsatsen øker til fortjenesten er null. Beste innsats: størst samlet fortjeneste
+T: Bærekraftig fangst = så mye som bestanden vokser. | MSY er den største fangsten som kan holde fram. | Lønnsom fangst har ofte større bestand enn MSY.
+G: «Tragedien» skjer ikke alltid. Der folk kjenner hverandre og kan passe på reglene, går det ofte bra.
+X: «Problemet er ikke felles eierskap i seg selv, men åpen tilgang uten regler.»
+S: Hvorfor kan en liten bestand være et dårlig sted å fiske bærekraftig? || Få fisk gir få unger, så tilveksten er liten ~ Tilveksten er størst ved middels bestand. || Få fisk gir flest unger, så det blir for mye fisk ~ Det er omvendt. || Fangsten er alltid lik uansett hvor mange fisk det er ~ Tilveksten avhenger av bestanden.
+
+# s11|Del 3: Natur og ressurser|Hotellings regel
+M: Vente må lønne seg like godt
+K: Skal du pumpe oljen opp i dag eller vente?
+H: Olje i bakken er som penger på konto. Du venter bare hvis verdien øker minst like mye som renta. Derfor vil fortjenesten per fat stige med renta over tid.
+E: Du tjener 100 kr på et fat i dag. Renta er 5 %. Venter du et år, må du tjene minst 105 kr.
+V: Er det mer verdt å selge nå, pumper alle nå. Da faller prisen i dag, og den stiger senere. Det jevner seg ut.
+N: Oljen må «gi renter» i bakken.
+5: Får du to sjokolader i morgen i stedet for én i dag, venter du kanskje. Får du bare én, tar du den nå.
+1: Du kan selge kortet ditt for 100 kr i dag. Banken gir 5 kr i året. Da venter du bare hvis kortet blir verdt mer enn 105.
+L+: Olje du ikke pumper opp, kan selges senere. :: Den ligger der.
+L-: Det er alltid best å pumpe opp alt i dag. :: Prisen kan bli høyere senere.
+U: Fortjenesten per fat øker i takt med ___.|renta|slitasjen|folketallet
+U: Olje er en ___ ressurs.|ikke-fornybar|fornybar|evig
+J: Renta øker > Penger nå blir mer verdt > Eieren pumper mer i dag > Det blir mindre igjen til senere
+Q: Hva sier Hotellings regel? || Fortjenesten per enhet stiger med renta ~ Da er det like lønnsomt å selge nå og senere. || Prisen på olje er alltid den samme ~ Den vil stige når oljen blir knapp. || All olje bør selges så fort som mulig ~ Det er bare lurt når renta er høy.
+Q: Hvorfor pumpes det raskere når renta er høy? || Penger i banken vokser mer enn oljen i bakken ~ Da er det bedre å selge nå. || Pumpene går raskere med høy rente ~ Renta endrer valget, ikke maskinene. || Folk bruker mer bensin da ~ Det er ikke det regelen handler om.
+Q: Fortjenesten er 200 kr per fat, og renta er 4 %. Hva må den være om ett år for at du skal være likeglad? || 208 kr ~ 200 × 1,04. || 204 kr ~ Du la til 4 kr i stedet for 4 %. || 192 kr ~ Den må øke, ikke falle.
+F: Forklar hvorfor en oljeeier bryr seg om renta. || Olje i bakken er en plassering | Den må gi like mye som penger i banken
+O: Ressursrente er fortjenesten etter alle vanlige kostnader. Knapphet gjør at det siste fatet har egen verdi.
+D: (P − MC) i år t = (P − MC) i år 0 × (1 + r)^t
+T: P − MC er fortjenesten på siste fat. | r er renta. | Høyere r gir raskere uttak.
+G: Prisen på olje har svingt mye og ikke fulgt regelen. Nye funn, ny teknologi og politikk endrer bildet.
+X: «Hotellings regel sier at ressursrenten skal vokse med renten langs den optimale uttaksbanen.»
+S: Pris 500, kostnad 200, rente 10 %. Kostnaden er fast. Hva er prisen neste år etter regelen? || 530 ~ (500 − 200) × 1,1 + 200. || 550 ~ Du lot hele prisen vokse. Bare fortjenesten gjør det. || 330 ~ Det er fortjenesten. Legg til kostnaden.
+
+# s12|Del 3: Natur og ressurser|Å arve natur eller maskiner
+M: Kan vi erstatte naturen?
+K: Er det greit å bruke opp oljen hvis vi bygger skoler?
+H: Svak bærekraft sier ja, så lenge det vi etterlater, har minst like stor verdi. Sterk bærekraft sier at noe natur ikke kan erstattes.
+E: Oljen blir til et fond. Det kan være like mye verdt. Men blir en fuglart borte, kan ikke et fond lage den igjen.
+V: Noen ting kan byttes mot penger. Andre ting finnes bare én gang. Uenigheten handler om hvor grensa går.
+N: Svak: bytte er lov. Sterk: noe er uerstattelig.
+5: Mister du en tier, kan du få en ny. Mister du bamsen din, hjelper det ikke med en ny.
+1: Hogger du et tre og planter et nytt, går det bra. Hogger du en skog som er tusen år, kan du ikke lage den igjen.
+L+: Penger fra olje kan spares til dem som kommer etter. :: Da får de noe igjen.
+L-: Alt i naturen kan kjøpes tilbake senere. :: En utryddet art er borte for alltid.
+U: At natur kan byttes i annen kapital, er ___ bærekraft.|svak|sterk|falsk
+U: Å investere inntekten fra ressurser heter ___ regel.|Hartwicks|Hotellings|Ricardos
+J: Landet henter opp olje > Pengene settes i et fond > Fondet vokser > Barna arver fondet i stedet for oljen
+Q: Hva mener svak bærekraft? || Samlet kapital må ikke falle ~ Naturkapital kan erstattes. || All natur må bevares nøyaktig som før ~ Det er sterkere enn sterk bærekraft. || Bærekraft er lite viktig for økonomien ~ «Svak» handler om kravet, ikke om viktighet.
+Q: Hvorfor godtar ikke alle at natur byttes mot penger? || Noe natur kan ikke lages på nytt ~ Som en art eller et stabilt klima. || Natur har alltid lavere verdi enn penger ~ Da ville bytte vært lett. || Penger kan ikke spares lenge nok ~ Det kan de.
+Q: Et land henter opp olje for 100 milliarder og bruker alt på fest. Hva sier Hartwicks regel? || Inntekten burde vært investert ~ Ellers får de neste mindre. || Det er greit, for oljen var jo gratis ~ Den var en del av formuen. || Oljen burde aldri vært hentet opp ~ Regelen sier bare at inntekten må investeres.
+F: Forklar forskjellen på svak og sterk bærekraft. || Svak: natur kan erstattes av annen kapital | Sterk: noe natur er uerstattelig
+O: Naturkapital er skog, fisk, olje, rent vann og stabilt klima. Ekte sparing (genuine savings) trekker fra bruk av natur.
+D: Ekte sparing = sparing − slitasje på utstyr − tap av naturkapital + utdanning
+T: Negativ ekte sparing: landet lever over evne. | Hartwick: invester hele ressursrenten i annen kapital. | Det norske oljefondet ligner denne tanken.
+G: Det er vanskelig å sette pris på natur. Små feil i prisen kan gjøre at noe ødelagt ser lønnsomt ut.
+X: «Hartwicks regel sikrer bærekraft bare i svak forstand, fordi den forutsetter substituerbarhet.»
+S: Sparing 20 % av BNP, slitasje 12 %, tap av natur 11 %, utdanning 2 %. Hva er ekte sparing? || −1 %, så landet lever over evne ~ 20 − 12 − 11 + 2. || 8 %, så landet er på god vei ~ Du glemte naturen og utdanningen. || 45 %, så landet sparer veldig mye ~ Slitasje og tap skal trekkes fra.
+
+# s13|Del 3: Natur og ressurser|Ressursforbannelsen
+M: Rik på olje, fattig på vekst
+K: Hvordan kan olje gjøre et land fattigere?
+H: Noen land med mye olje eller gull vokser saktere enn andre. Pengene kan gi krangel, korrupsjon og svakere industri.
+E: Norge satte oljepengene i et fond. I noen andre land havnet pengene hos noen få, og resten av næringslivet forsvant.
+V: Lette penger gjør det mindre viktig å bygge annet næringsliv. Høy lønn i oljen trekker folk bort fra fabrikkene.
+N: Det er ikke oljen, men styringen.
+5: Får du masse godteri hver dag, lærer du kanskje ikke å lage mat.
+1: Vinner klassen 10 000 kr, kan dere lage noe fint. Eller dere kan krangle hele året om hvem som skal ha dem.
+L+: Hvordan pengene styres, betyr mye. :: Noen land med olje har klart seg godt.
+L-: Alle land med olje blir fattige. :: Norge er et eksempel på det motsatte.
+U: At olje svekker annen industri, heter ___ syke.|hollandsk|norsk|spansk
+U: Gode ___ kan hindre forbannelsen.|institusjoner|værforhold|priser
+J: Landet finner olje > Lønn og valuta stiger > Annen industri blir for dyr > Landet er sårbart når oljen tar slutt
+Q: Hva er ressursforbannelsen? || At ressursrike land ofte vokser saktere ~ Særlig der styringen er svak. || At olje alltid blir billigere over tid ~ Prisen svinger. || At land uten olje aldri kan bli rike ~ Mange rike land har ikke olje.
+Q: Hvorfor rammes annen eksport? || Valutaen og lønna stiger, så varene blir dyrere ute ~ Det kalles hollandsk syke. || Det blir forbudt å eksportere annet enn olje ~ Det er ikke forbudt. || Oljen bruker opp plassen på alle skipene ~ Det er ikke grunnen.
+Q: Et land finner gass. Hva er det beste rådet? || Spar inntekten i et fond med klare regler ~ Da skånes industrien, og flere generasjoner får del. || Bruk alt med en gang på lavere skatt ~ Det presser opp lønn og priser. || Steng all annen industri og sats på gass ~ Da står landet uten noe når gassen er tom.
+F: Forklar to grunner til at naturressurser kan gi lavere vekst. || Annen industri svekkes når lønn og valuta stiger | Dårlig styring og korrupsjon
+O: Rent-seeking er å bruke krefter på å få tak i penger i stedet for å skape verdi.
+D: Ressursinntekt → høyere valuta og lønn → svakere konkurranseutsatt sektor → lavere læring og vekst
+T: Handlingsregelen: Norge bruker bare forventet realavkastning av fondet over tid, anslått til 3 %. | Et fond i utlandet demper presset hjemme. | Institusjonene avgjør mye.
+G: Sammenhengen er omstridt. Kanskje er det svake institusjoner som gir lav vekst, og ikke ressursene selv.
+X: «Ressursrikdom er verken nødvendig eller tilstrekkelig for lav vekst; institusjonene avgjør utfallet.»
+S: Fondet er 20 000 milliarder, og regelen sier 3 %. Hvor mye kan brukes i et normalår? || 600 milliarder ~ 0,03 × 20 000. || 3 milliarder ~ 3 er prosenten, ikke beløpet. || 6 000 milliarder ~ Det er 30 %.
+
+# s14|Del 4: Klima og miljø|Avgift eller kvote
+M: Styr prisen eller mengden
+K: Hva er den billigste måten å kutte utslipp på?
+H: En avgift setter pris på utslipp. Et kvotesystem setter et tak på mengden og lar bedrifter kjøpe og selge kvoter. Begge gjør at kutt skjer der det er billigst.
+E: Fabrikk A kan kutte et tonn for 200 kr. Fabrikk B for 900 kr. Med en avgift på 500 kr kutter A, mens B betaler.
+V: Alle betaler samme pris for utslipp. Da kutter de som kan gjøre det billig, og de andre betaler i stedet.
+N: Avgift: kjent pris. Kvote: kjent mengde.
+5: Må du betale én krone hver gang du roper, roper du mindre. Den som synes det er lett å være stille, slutter først.
+1: Klassen skal bruke mindre papir. Hvert ark koster 1 kr. Noen skriver på begge sider. Andre betaler.
+L+: Når noe koster mer, bruker folk ofte mindre av det. :: Derfor virker en avgift.
+L-: Alle fabrikker bør kutte nøyaktig like mye. :: Det er billigere at de med lave kostnader kutter mest.
+U: En avgift på skade kalles en ___-avgift.|Pigou|Solow|Ostrom
+U: Med kvoter er ___ bestemt på forhånd.|mengden|prisen|lønna
+J: Utslipp får en pris > Bedriften sammenligner pris og kostnad ved kutt > Den kutter hvis det er billigst > Utslippene faller
+Q: Hva er forskjellen? || Avgift bestemmer prisen, kvote bestemmer mengden ~ Det andre følger av markedet. || Avgift er for små, kvote er for store bedrifter ~ Begge kan brukes på alle. || Avgift virker, kvote virker ikke ~ Begge kan virke.
+Q: Hvorfor blir kuttene billigst når alle møter samme pris? || De som kan kutte billig, kutter mest ~ Kostnaden ved siste kutt blir lik for alle. || Da slipper alle å kutte noe som helst ~ Noen kutter. || Da betaler staten for alle kuttene ~ Bedriftene betaler.
+Q: Avgiften er 600 kr per tonn. Bedriften kan kutte 10 tonn for 400 kr per tonn og 10 tonn til for 800 kr. Hva gjør den? || Kutter 10 tonn og betaler avgift for resten ~ 400 er under 600, og 800 er over. || Kutter 20 tonn og slipper avgift på dem ~ De siste koster mer enn avgiften. || Kutter ingenting og betaler for alt ~ De første er billigere å kutte.
+F: Forklar hvorfor en lik pris på utslipp gir billigst kutt. || De med lave kostnader kutter mest | De andre betaler, så målet nås til lavest kostnad
+O: Marginal rensekostnad er hva det koster å kutte ett tonn til. EU ETS er EUs kvotesystem, og Norge er med.
+D: Beste avgift = skaden fra ett tonn til. Bedriften kutter til marginal rensekostnad = avgiften
+T: Kostnadseffektivt: lik marginal rensekostnad for alle. | Usikre kostnader: avgift gir kjent pris, kvote gir kjent mengde. | Inntekten kan brukes til å senke andre skatter.
+G: Avgift kan ramme dem med lav inntekt hardest. Og kutter bare ett land, kan bedrifter flytte. Det heter karbonlekkasje.
+X: «Både avgift og omsettelige kvoter er kostnadseffektive, fordi marginale rensekostnader utjevnes.»
+S: A kutter for 200 kr, B for 700 kr per tonn. Begge må kutte 10 tonn. Hva spares hvis A kutter alle 20? || 5 000 kr ~ B slipper 7 000, A betaler 2 000 mer. || 2 000 kr ~ Det er det A betaler ekstra. || 9 000 kr ~ Det er kostnaden når begge kutter 10.
+
+# s15|Del 4: Klima og miljø|Kan partene ordne opp selv?
+M: Forhandling når noen eier retten
+K: Hva om fabrikken og naboen bare blir enige?
+H: Coase viste at to parter kan forhandle seg fram til en god løsning på forurensning. Det krever at det er klart hvem som har retten, og at det er billig å forhandle.
+E: Bråket plager naboen for 5 000 kr. En støyvegg koster 3 000 kr. Da lønner det seg for begge at den blir bygd.
+V: Så lenge løsningen er verdt mer enn den koster, finnes det en avtale som gjør begge fornøyde.
+N: Klar rett + billig prat = avtale.
+5: Broren din trommer. Du gir ham en kjeks for å slutte. Begge er fornøyde.
+1: Naboen vil sove, du vil spille. Dere avtaler at du spiller før klokka ni. Ingen trengte politi.
+L+: To naboer kan ofte bli enige uten hjelp. :: Det er få som må snakke sammen.
+L-: Forhandling løser klimaproblemet lett. :: Milliarder av folk kan ikke forhandle direkte.
+U: Løsningen krever klare ___.|eiendomsretter|avgifter|patenter
+U: Kostnaden ved å bli enige heter ___kostnad.|transaksjons|rente|alternativ
+J: Det er klart hvem som har retten > Partene snakker sammen > De finner en avtale begge tjener på > Skaden blir passe stor
+Q: Hva er hovedpoenget til Coase? || Klare rettigheter kan gi en god løsning uten avgift ~ Hvis det er billig å forhandle. || Staten må alltid sette en avgift på utslipp ~ Det er en annen løsning. || Forurensning er ikke noe problem ~ Han så på hvordan det kan løses.
+Q: Hvorfor virker det dårlig på klima? || Altfor mange er involvert, også folk som ikke er født ~ Å forhandle blir umulig dyrt. || Klima har ingen verdi for noen ~ Det har stor verdi. || Det er ulovlig å forhandle om utslipp ~ Land gjør det hele tiden.
+Q: Skaden er 8 000 kr. Å fjerne den koster 10 000 kr. Partene kan forhandle. Hva skjer? || Skaden blir værende, men det kan bli betalt erstatning ~ Å fjerne den koster mer enn den er verdt. || Skaden blir fjernet, for forurensning er galt ~ Det ville kostet 2 000 kr mer enn det ga. || Ingen klarer å bli enige om noe ~ De kan bli enige om erstatning.
+F: Forklar når Coase-løsningen virker, og når den ikke gjør det. || Virker: få parter og klare rettigheter | Virker ikke: mange parter og dyrt å forhandle
+O: Transaksjonskostnader er tid og penger som går med til å finne hverandre, forhandle og passe på avtalen.
+D: Lave transaksjonskostnader + klare rettigheter → effektivt utfall uansett hvem som har retten
+T: Hvem som har retten, avgjør hvem som betaler. | Det avgjør ikke hvor mye forurensning det blir i teorien. | Med store formuesforskjeller kan det likevel ha betydning.
+G: I virkeligheten vet ikke partene alltid hva skaden er verdt, og den ene kan være mye sterkere enn den andre.
+X: «Fordelingen av rettigheter påvirker hvem som betaler, men ikke det effektive utslippsnivået.»
+S: Fabrikken får retten til å slippe ut i stedet for naboen. Skaden er 5 000 og rensing 3 000. Hva endres? || Hvem som betaler, ikke om det renses ~ Naboen betaler nå fabrikken for å rense. || Om det renses, men ikke hvem som betaler ~ Rensing lønner seg uansett. || Ingenting endres i det hele tatt ~ Pengene går motsatt vei.
+
+# s16|Del 4: Klima og miljø|Blir rike land renere?
+M: Først verre, så kanskje bedre
+K: Må et land forurense for å bli rikt?
+H: Miljø-Kuznets-kurven sier at forurensning først øker når et land blir rikere, og så faller. Det stemmer for noen typer forurensning, men dårligere for CO₂.
+E: Byer i rike land har fått renere luft de siste tiårene. Men utslippene av CO₂ per person er fortsatt høye i mange rike land.
+V: Når folk får det bedre, vil de ha ren luft og har råd til rensing. Lokal forurensning merkes hjemme. CO₂ rammer hele verden.
+N: En bakke: opp, så ned. Men ikke for alt.
+5: Når du leker, blir det rot. Når du er ferdig, har du tid til å rydde. Men ikke alt rot blir ryddet.
+1: Et land bygger fabrikker, og lufta blir skitten. Senere har det råd til filtre, og lufta blir bedre.
+L+: Folk som får det bedre, kan ønske seg renere luft. :: Da kan politikerne kreve rensing.
+L-: Vekst løser alle miljøproblemer av seg selv. :: CO₂ og tap av natur følger ikke kurven godt.
+U: Kurven har form som en omvendt ___.|U|S|L
+U: Kurven passer dårlig for ___.|CO₂|svovel|støv
+J: Landet bygger industri > Lufta blir skitten > Folk får bedre råd > De krever rensing
+Q: Hva sier kurven? || Forurensning øker først og faller så med inntekten ~ En omvendt U. || Forurensning faller hele tiden med inntekten ~ Den stiger først. || Forurensning har ingen sammenheng med inntekten ~ Kurven sier at den har det.
+Q: Hvorfor passer den bedre for svovel enn for CO₂? || Svovel merkes lokalt og kan renses ~ Da får landet selv gevinsten. || Svovel er dyrere å slippe ut i lufta ~ Prisen er ikke forklaringen. || CO₂ finnes bare i fattige land ~ Rike land slipper ut mye.
+Q: Et land kutter utslipp hjemme, men importerer stål som før ble laget i landet. Hva bør du sjekke? || Om utslippet bare er flyttet til et annet land ~ Se på det som forbrukes, ikke bare det som lages. || Om stålet er blitt tyngre enn før ~ Vekten forklarer ikke noe. || Om landet er blitt fattigere av det ~ Det er et annet spørsmål.
+F: Forklar hvorfor kurven ikke er et argument for å vente med miljøpolitikk. || Kurven gjelder ikke for alt, som CO₂ | Nedgangen kommer ofte av politikk, ikke av seg selv
+O: Frikobling er at økonomien vokser uten at utslippene gjør det. Relativ: utslipp vokser saktere. Absolutt: utslipp faller.
+D: Utslipp = folketall × BNP per person × energi per BNP × utslipp per energi
+T: Formelen kalles Kaya-identiteten. | Skala: mer produksjon øker utslipp. | Teknikk og sammensetning kan senke dem.
+G: Kurven er et mønster i data, ikke en naturlov. Noen skader kan ikke rettes opp senere.
+X: «Miljø-Kuznets-kurven har støtte for enkelte lokale utslipp, men svak støtte for klimagasser.»
+S: BNP per person vokser 2 %, folketallet 1 %. Utslipp per krone faller 2 %. Hva skjer med utslippene, omtrent? || De øker 1 % ~ 2 + 1 − 2. || De faller 2 % ~ Du glemte veksten. || De er uendret ~ Da måtte utslipp per krone falt 3 %.
+
+# s17|Del 4: Klima og miljø|Diskontering av framtida
+M: Hvor mye teller framtida i dag?
+K: Hva er en skade om hundre år verdt i dag?
+H: Diskonteringsrenta bestemmer hvor mye framtida teller nå. Lav rente gjør at framtida teller mye. Høy rente gjør at den nesten forsvinner.
+E: En skade på 1000 kr om 100 år er verdt 370 kr i dag med 1 % rente, men bare 8 kr med 5 %.
+V: Renta virker hvert eneste år. Over hundre år blir små forskjeller enorme.
+N: Renta er en lommelykt: lav rente lyser langt.
+5: Får du en is i dag eller om hundre år? Om hundre år er så lenge at du nesten ikke bryr deg. Men noen andre er barn da.
+1: 100 kr om ett år er nesten 100 kr. 100 kr om hundre år føles som nesten ingenting. Men de som lever da, bryr seg.
+L+: Lav rente gjør framtidige skader viktigere i dag. :: De krymper mindre.
+L-: Renta betyr lite når det er lenge til. :: Da betyr den mest.
+U: Høy rente gjør at framtida teller ___.|mindre|mer|like mye
+U: Jo lenger fram, jo ___ betyr renta.|mer|mindre|sjeldnere
+J: Du velger høy rente > Framtidige skader krymper mye > Klimatiltak ser dyre ut > Lite blir gjort nå
+Q: Hva gjør en lav diskonteringsrente? || Gir framtida større vekt ~ Skader langt fram teller mer. || Gjør klimaskadene mindre ~ Skadene er de samme. Vekten endres. || Gir banken mer i inntekter ~ Det er ikke det renta brukes til her.
+Q: Hvorfor er renta også et spørsmål om etikk? || Du bestemmer hvor mye barnebarna teller ~ Det finnes ikke ett teknisk svar. || Banker må følge egne etiske regler ~ Det er noe annet. || Det er ulovlig å bruke høy rente ~ Det er det ikke.
+Q: Et tiltak koster 100 i dag og hindrer skade på 1000 om 100 år. Nåverdien er 370 ved 1 % og 8 ved 5 %. Hva er riktig? || Lønnsomt ved 1 %, ikke ved 5 % ~ Valget av rente avgjør. || Lønnsomt ved begge, for 1000 er mer enn 100 ~ Du må regne om til i dag. || Ulønnsomt ved begge, for det er lenge til ~ 370 er mer enn 100.
+F: Forklar hvorfor økonomer er uenige om hvor mye vi bør gjøre med klima nå. || De bruker ulik diskonteringsrente | Renta avhenger av etikk og tro på framtidig vekst
+O: Tidspreferanse (ρ) er hvor mye mindre framtida teller bare fordi den er framtid. η (eta) sier hvor mye mindre en ekstra krone betyr når du er rikere.
+D: r = ρ + η·g
+T: ρ: ren tidspreferanse. | g: hvor mye rikere folk blir hvert år. | Stern brukte lav ρ, og Nordhaus en høyere rente ut fra markedet.
+G: Er framtida svært usikker, taler det for lavere rente langt fram. Sjansen for katastrofe passer dårlig i regnestykket.
+X: «Uenigheten mellom Stern og Nordhaus handler i stor grad om diskonteringsrenten, ikke om klimavitenskapen.»
+S: ρ = 0,5 %, η = 2 og g = 1,5 %. Hva er renta? || 3,5 % ~ 0,5 + 2 × 1,5. || 4 % ~ Du la sammen alle tallene. || 1,5 % ~ Det er bare veksten.
+
+# s18|Del 5: Stat, fordeling og samfunn|Når gjelda vokser av seg selv
+M: Rente mot vekst
+K: Kan et land leve med gjeld for alltid?
+H: Se på gjeld sammenlignet med hvor mye landet lager (BNP). Er renta lavere enn veksten, kan andelen falle av seg selv. Er renta høyere, vokser den.
+E: Du skylder 100 kr og tjener 100 kr. Gjelda vokser til 103 kr, men lønna til 105 kr. Da er gjelda blitt lettere å bære.
+V: Renta gjør gjelda større. Vekst gjør landet større. Det som vokser raskest, avgjør.
+N: Kappløp: renta mot veksten.
+5: Sekken din blir litt tyngre hver dag. Men blir du sterkere enda fortere, føles den lettere.
+1: Du skylder 50 kr og får 100 kr i lommepenger. Får du 200 kr i lommepenger neste år, er gjelda mindre å bry seg om.
+L+: Samme gjeld er lettere å bære når du tjener mer. :: Derfor ser vi på andelen.
+L-: Et land må alltid betale tilbake all gjeld for å klare seg. :: Det holder at andelen ikke løper løpsk.
+U: Gjeld måles ofte som andel av ___.|BNP|folketallet|lønna
+U: Er renta høyere enn veksten, må staten ha ___ før renter.|overskudd|underskudd|kvoter
+J: Renta er høyere enn veksten > Gjelda vokser raskere enn landet > Mer av skatten går til renter > Mindre er igjen til skole og helse
+Q: Hva avgjør om gjeldsandelen vokser? || Forskjellen på rente og vekst, og underskuddet før renter ~ Begge må med. || Hvor mange banker landet har ~ Det er ikke avgjørende. || Bare hvor stor gjelda er i kroner ~ Du må se den mot BNP.
+Q: Hvorfor er BNP-vekst bra for gjelda? || Landet blir større sammenlignet med gjelda ~ Andelen faller. || Banken sletter gjeld når landet vokser ~ Gjelda er der fortsatt. || Renta blir alltid null ved høy vekst ~ Den kan være høy.
+Q: Gjelda er 100 % av BNP. Renta er 4 % og veksten 2 %. Hva må budsjettet før renter være for at andelen skal være lik? || Overskudd på 2 % av BNP ~ (4 − 2) × 100 %. || Underskudd på 2 % av BNP ~ Da vokser andelen. || Balanse, altså null ~ Da øker andelen med omtrent 2.
+F: Forklar når et land kan ha underskudd uten at gjeldsandelen vokser. || Når veksten er høyere enn renta | Og underskuddet før renter er lite nok
+O: Primærbalansen er statens inntekter minus utgifter uten renter. Gjeldsgraden er gjeld delt på BNP.
+D: Endring i gjeldsgrad ≈ (r − g)·b − primæroverskudd
+T: b er gjeld delt på BNP. | r og g må begge være nominelle eller begge reelle. | Er g større enn r, trekker første ledd andelen ned.
+G: Renta kan stige brått hvis folk mister tilliten. Da kan en gjeld som så trygg ut, plutselig bli farlig.
+X: «Gjeldsgraden stabiliseres når primæroverskuddet er lik (r − g) ganger gjeldsgraden.»
+S: b = 80 %, r = 3 %, g = 5 %, og primærunderskuddet er 1 % av BNP. Hva skjer omtrent med andelen? || Den faller med 0,6 prosentpoeng ~ (3 − 5) × 0,8 = −1,6. Så +1. || Den øker med 1 prosentpoeng ~ Du glemte at veksten hjelper. || Den øker med 2,6 prosentpoeng ~ Fortegnet på (r − g) er snudd.
+
+# s19|Del 5: Stat, fordeling og samfunn|Å måle ulikhet
+M: Gini går fra 0 til 1
+K: Hvordan setter du et tall på urettferdighet?
+H: Gini-tallet måler hvor ulikt inntekten er fordelt. 0 betyr at alle har like mye. 1 betyr at én har alt.
+E: Ti venner deler ti pizzastykker. Får alle ett hver, er Gini 0. Får én alle ti, er den nesten 1.
+V: Snittet skjuler forskjeller. To land kan ha samme snittinntekt, men veldig ulik fordeling.
+N: 0 er likt. 1 er én mot alle.
+5: Alle får én bolle: likt. Én får alle bollene: veldig ulikt.
+1: Fem barn har til sammen 100 kr. 20 kr hver er helt likt. Har én 80 og resten 5 hver, er det ulikt.
+L+: To land kan ha samme snitt, men ulik fordeling. :: Snittet sier ikke hvem som får.
+L-: Høy Gini betyr at alle er fattige. :: Det betyr at fordelingen er ulik.
+U: Er alle helt like, er Gini lik ___.|0|1|100
+U: Kurven som viser fordelingen, heter ___-kurven.|Lorenz|Solow|Laffer
+J: Still folk opp fra lavest til høyest inntekt > Regn ut hvor stor del hver gruppe får > Tegn kurven > Avstanden fra lik fordeling gir Gini
+Q: Hva måler Gini? || Hvor ulikt noe er fordelt ~ Oftest inntekt eller formue. || Hvor rikt et land er i snitt ~ Det er BNP per person. || Hvor mange som er fattige ~ Det trenger andre mål.
+Q: Hvorfor bør du se på Gini både før og etter skatt? || Da ser du hvor mye staten jevner ut ~ Forskjellen er omfordelingen. || Da får du et høyere tall å vise ~ Målet er ikke et høyt tall. || Etter skatt er alltid Gini lik null ~ Det er den ikke.
+Q: Gini er 0,45 før skatt og 0,27 etter. Hva forteller det? || Skatt og støtte gjør fordelingen jevnere ~ Tallet falt. || Skatt og støtte gjør fordelingen mer ulik ~ Da ville tallet økt. || Landet er blitt fattigere av skatten ~ Gini sier ikke det.
+F: Forklar hva Gini måler, og én ting tallet ikke viser. || Hvor ulikt inntekt er fordelt, fra 0 til 1 | Viser ikke hvor i fordelingen forskjellen er
+O: Lorenz-kurven viser hvor stor del av inntekten de fattigste x prosentene har.
+D: Gini = arealet mellom linja for full likhet og Lorenz-kurven, delt på hele arealet under linja
+T: Full likhet: kurven ligger på linja, og Gini er 0. | To ulike fordelinger kan ha samme Gini. | Formue er nesten alltid mer ulikt fordelt enn inntekt.
+G: Tallet tar ikke hensyn til gratis skole og helse, eller at unge og gamle ofte har lavere inntekt.
+X: «Gini-koeffisienten er et samlemål og skjuler hvor i fordelingen endringen har skjedd.»
+S: Alle inntekter i landet dobles. Hva skjer med Gini? || Den er uendret ~ Andelene er de samme. || Den dobles ~ Gini måler andeler, ikke kroner. || Den halveres ~ Forholdet mellom folk er likt.
+
+# s20|Del 5: Stat, fordeling og samfunn|Lønn eller formue
+M: Hvem får kaka: arbeid eller kapital
+K: Tjener du mest på å jobbe eller på å eie?
+H: Inntekten i et land deles mellom dem som jobber, og dem som eier. Vokser formue raskere enn økonomien, kan forskjellene øke.
+E: Du får 3 % mer i lønn. Naboen eier ti leiligheter som øker 6 %. Etter noen år er forskjellen mye større.
+V: Formue er mer samlet hos få enn lønn. Vokser den raskest, får de som har mest fra før, enda mer.
+N: r mot g: eierne mot økonomien.
+5: Du plukker bær. Den som eier hagen, får bær uten å plukke.
+1: Du tjener 10 kr for hver time. Den som eier kiosken, tjener også når han sover.
+L+: Formue er ofte mer ulikt fordelt enn lønn. :: Mange eier lite.
+L-: All inntekt i et land er lønn. :: Noe går til dem som eier.
+U: Den delen som går til arbeid, heter ___.|lønnsandelen|renta|kvoten
+U: Er avkastningen høyere enn veksten, kan ulikheten ___.|øke|forsvinne|stå stille
+J: Formue gir høy avkastning > Eierne sparer mye av den > Formuen vokser raskere enn lønna > Forskjellene øker
+Q: Hva betyr r > g? || Avkastning på formue er høyere enn veksten i økonomien ~ Det er Pikettys poeng. || Renta er lavere enn prisstigningen i landet ~ Det handler ikke om priser. || Rike land vokser raskere enn fattige ~ Det er noe annet.
+Q: Hvorfor er det ikke sikkert at ulikheten øker selv om r > g? || Formue kan bli brukt opp, delt på arvinger eller skattlagt ~ Da vokser den ikke fullt ut. || r > g er bare mulig i teorien ~ Det har vært vanlig i historien. || Lønn stiger alltid like fort som formue ~ Det gjør den ikke alltid.
+Q: Formuen er 100 og vokser 5 %. Lønna er 100 og vokser 2 %. Hva er de etter ti år, omtrent? || 163 og 122 ~ 1,05¹⁰ og 1,02¹⁰. || 150 og 120 ~ Du glemte renters rente. || 105 og 102 ~ Det er etter ett år.
+F: Forklar hvordan avkastning på formue kan øke ulikheten. || Formue er samlet hos få | Vokser den raskere enn lønna, øker avstanden
+O: Faktorfordeling er delingen mellom arbeid og kapital. I Cobb-Douglas er kapitalens andel lik α.
+D: Kapitalandel = r × (K / Y)
+T: K/Y er formue delt på årlig inntekt. | Øker K/Y mens r er fast, øker kapitalandelen. | Faller r nok, kan andelen likevel være lik.
+G: Mye av økningen i formue er boligpriser. Forskere er uenige om hvor viktig r − g er for ulikhet.
+X: «r > g er verken nødvendig eller tilstrekkelig for økt ulikhet, men øker faren for at formue hoper seg opp.»
+S: K/Y er 5 og r er 6 %. Hvor stor del av inntekten går til kapital? || 30 % ~ 0,06 × 5. || 6 % ~ Det er bare avkastningen. || 83 % ~ Du delte 5 på 6.
+
+# s21|Del 5: Stat, fordeling og samfunn|Spillereglene i et land
+M: Gode regler gir vekst
+K: Hvorfor er nabolandet rikt når naturen er lik?
+H: Institusjoner er reglene i samfunnet: lover, domstoler, valg og hvordan de følges. Trygge regler gjør at folk tør å investere.
+E: Du vil bygge en butikk. Kan noen med makt bare ta den fra deg, lar du være. Er du trygg på at den er din, bygger du.
+V: Å investere betyr å bruke penger nå for å få igjen senere. Det gjør du bare når du stoler på at du får beholde det.
+N: Ingen spiller hvis reglene endres underveis.
+5: Tar noen alltid tårnet ditt, slutter du å bygge.
+1: I et spill der en kan jukse uten straff, gidder ingen å spille. Med dommer spiller alle.
+L+: Folk investerer mer når de stoler på loven. :: De får beholde det de bygger.
+L-: Naturressurser er nok for å bli et rikt land. :: Styringen betyr ofte mer.
+U: Reglene i samfunnet kalles ___.|institusjoner|ressurser|residualer
+U: Å bruke stillingen til egen fordel er ___.|korrupsjon|diskontering|vekst
+J: Loven beskytter det du eier > Du tør å investere > Bedrifter vokser > Landet blir rikere
+Q: Hva er institusjoner her? || Regler og hvordan de blir fulgt ~ For eksempel domstoler og eiendomsrett. || Store bygninger der staten jobber ~ Det er kontorer. || Banker som låner ut til bedrifter ~ De er bedrifter som følger reglene.
+Q: Hvorfor er det vanskelig å vite om gode institusjoner gir vekst? || Rike land har også råd til bedre institusjoner ~ Årsaken kan gå begge veier. || Ingen har tall for hvor rike land er ~ Det finnes tall. || Alle land har helt like institusjoner ~ De er svært ulike.
+Q: Nord- og Sør-Korea var ganske like før 1945. I dag er Sør mye rikere. Hva brukes det som eksempel på? || At institusjoner betyr mye ~ Natur og kultur var like. || At naturressurser betyr mye ~ De forklarer ikke forskjellen. || At klimaet i sør er bedre ~ Forskjellen i klima er liten.
+F: Forklar hvordan trygg eiendomsrett kan gi økonomisk vekst. || Folk tør å investere når de får beholde gevinsten | Investering gir mer utstyr og høyere produksjon
+O: Inkluderende institusjoner lar mange delta. Ekstraktive lar noen få hente ut verdien. Begrepene er fra Acemoglu og Robinson.
+D: Institusjoner → insentiver → investering i kapital, utdanning og teknologi → vekst
+T: Eiendomsrett: får du beholde det du bygger? | Rettsstat: gjelder loven for alle? | Maktfordeling: kan ledere stanses?
+G: Noen land har vokst raskt med lite demokrati, som Kina. Det er omstridt om det kan fortsette over lang tid.
+X: «Institusjoner er en grunnleggende årsak til vekst, mens kapital og teknologi er nærliggende årsaker.»
+S: Hva menes med at kapital er en «nærliggende» årsak til vekst? || Du må fortsatt forklare hvorfor noen land har mer av den ~ Institusjoner kan være den dypere grunnen. || Den ligger geografisk nær der veksten skjer ~ Ordet handler om årsak, ikke sted. || Den virker bare på kort sikt i alle modeller ~ Det er ikke det som menes.
+
+# s22|Del 5: Stat, fordeling og samfunn|Det vi betaler for sammen
+M: Veier, lys og forsvar
+K: Hvorfor betaler ingen for gatelyset selv?
+H: Et kollektivt gode kan brukes av alle samtidig, og ingen kan stenges ute. Da vil mange bruke det uten å betale. Derfor betaler vi ofte over skatten.
+E: Et gatelys lyser for alle som går forbi. Du kan ikke slå det av for den som ikke betalte.
+V: Når du får det gratis uansett, er det fristende å la andre betale. Tenker alle slik, blir lyset aldri satt opp.
+N: Ingen kan stenges ute, ingen bruker det opp.
+5: Når pappa setter på musikk i stua, hører alle. Du kan ikke stoppe én fra å høre.
+1: Fyrverkeriet i byen kan alle se. Hvem vil kjøpe billett når du kan se det fra vinduet?
+L+: Et gatelys kan hjelpe mange samtidig. :: Det blir ikke brukt opp.
+L-: Markedet lager alltid nok av kollektive goder. :: Mange vil la andre betale.
+U: En som bruker noe uten å betale, er en ___.|gratispassasjer|investor|leverandør
+U: Veier, strøm og nett kalles ___.|infrastruktur|inflasjon|innovasjon
+J: Alle får nytte av godet > Ingen kan stenges ute > Mange lar andre betale > Staten må betale over skatten
+Q: Hva kjennetegner et rent kollektivt gode? || Alle kan bruke det, og ingen kan stenges ute ~ Begge må være oppfylt. || Det blir eid og drevet av staten ~ Eieren avgjør ikke. || Det er helt gratis å lage det ~ Det koster, men betales felles.
+Q: Hvorfor kan infrastruktur øke veksten? || Bedrifter kan frakte og samarbeide billigere ~ Mange får nytte av samme vei. || Folk får ferie når det bygges veier ~ Det gjør de ikke. || Den trenger aldri vedlikehold ~ Den slites som annet utstyr.
+Q: En bro koster 500 millioner. Den sparer folk for 30 millioner i året for alltid. Renta er 4 %. Bør den bygges? || Ja, for nytten er verdt 750 millioner ~ 30 / 0,04. || Nei, for 30 er mye mindre enn 500 ~ Nytten kommer hvert år. || Nei, for det tar 17 år å spare det inn ~ Broen varer lenger enn det.
+F: Forklar hvorfor markedet lager for lite av kollektive goder. || Ingen kan stenges ute | Mange vil være gratispassasjerer
+O: Ikke-rivaliserende: din bruk hindrer ikke min. Ikke-ekskluderbar: du kan ikke stenges ute.
+D: Bygg hvis summen av alles betalingsvilje er større enn kostnaden. Evig nytte i nåverdi = årlig nytte / r
+T: Bompenger gjør veien ekskluderbar. | Kø gjør den rivaliserende. | Skatt har også en kostnad, som bør regnes med.
+G: Store byggeprosjekter blir ofte dyrere enn planlagt. En vei der ingen kjører, gir ikke vekst.
+X: «For et kollektivt gode summeres betalingsviljen over personer, og ikke over mengde.»
+S: Tre naboer vil gi 400, 300 og 200 kr for et gatelys. Det koster 800 kr. Hva er riktig? || Det bør settes opp, for summen er 900 kr ~ Alle bruker det samme lyset. || Det bør ikke settes opp, for ingen vil gi 800 kr ~ Du skal legge sammen. || Det bør bare settes opp hos ham som gir 400 kr ~ Alle får nytte uansett.
+
+# s23|Del 5: Stat, fordeling og samfunn|Kjønn og utvikling
+M: Når alle får bruke evnene sine
+K: Hva taper et land når jenter ikke får gå på skole?
+H: Når kvinner får skole, jobb og samme rettigheter, får landet flere folk med kunnskap i arbeid. Det kan gi både vekst og bedre liv.
+E: Et land har 100 flinke elever, 50 jenter og 50 gutter. Får bare guttene bli leger, mister landet halvparten av legene.
+V: Evner er fordelt på alle. Stenger du halvparten ute, bruker du bare halve laget.
+N: Et lag med halve laget på benken.
+5: Får bare halve laget spille, blir det vanskelig å vinne.
+1: Klassen skal løse en stor oppgave. Får bare halvparten svare, går dere glipp av gode ideer.
+L+: Mer skole til jenter kan gi bedre helse i familien. :: Det er en av de tydeligste sammenhengene i forskningen.
+L-: Likestilling handler bare om rettferdighet. :: Det påvirker også økonomien.
+U: Andelen kvinner som jobber, kalles ___.|yrkesdeltakelse|avkastning|sparerate
+U: Mye arbeid i hjemmet er ikke med i ___.|BNP|loven|livet
+J: Jenter får skole > Flere får bedre jobb > Familien får høyere inntekt > Barna får bedre helse og skole
+Q: Hvordan kan likestilling gi vekst? || Flere får brukt evnene sine i arbeid ~ Landet får mer kunnskap i bruk. || Lønna til alle blir helt lik ~ Det er ikke en vekstmekanisme i seg selv. || Staten sparer alle utgifter til skole ~ Mer skole koster.
+Q: Hvorfor kan BNP gi et skjevt bilde her? || Ubetalt arbeid hjemme er ikke med ~ Mye av det gjøres av kvinner. || BNP blir bare regnet ut for menn ~ Det gjelder all betalt produksjon. || Kvinner jobber aldri i bedrifter ~ Det gjør de.
+Q: En forelder går fra å passe egne barn til å jobbe i barnehage. Hva skjer med BNP? || Det øker, for arbeidet blir betalt ~ Selve omsorgen fantes også før. || Det faller, for hjemmearbeidet blir borte ~ Det var aldri med. || Ingenting, for arbeidet er det samme ~ BNP teller bare betalt arbeid.
+F: Forklar to måter likestilling kan påvirke økonomisk utvikling på. || Mer kunnskap og arbeidskraft i bruk | Bedre helse og utdanning for barna
+O: FNs bærekraftsmål nummer 5 er likestilling. Diskriminering kan gjøre at folk havner i feil jobb. Det heter feilallokering.
+D: Likere muligheter → bedre bruk av talent → høyere produktivitet og humankapital
+T: Fødselstall faller ofte når utdanning øker. | Det kan gi høyere kapital per person. | Barnehager og foreldrepermisjon gjør det lettere å kombinere jobb og barn.
+G: Årsaken går begge veier: Vekst kan gi mer likestilling, og likestilling kan gi vekst. Og rettigheter er viktige også uten at de er lønnsomme.
+X: «Likestilling har både en egenverdi og en instrumentell verdi for økonomisk utvikling.»
+S: Hva er en instrumentell grunn til likestilling? || At det kan gi høyere produktivitet ~ Det er et middel til noe annet. || At alle mennesker er like mye verdt ~ Det er egenverdi. || At det står i menneskerettighetene ~ Det er et rettighetsargument.
+
+# s24|Del 5: Stat, fordeling og samfunn|Hva BNP ikke forteller
+M: Mer penger er ikke alt
+K: Kan BNP øke mens livet blir dårligere?
+H: BNP er verdien av alt som blir laget og solgt i et land på ett år. Det måler ikke helse, natur, fritid eller fordeling.
+E: Et oljeutslipp må ryddes opp. Folk får betalt for å rydde, så BNP øker. Men ingen har fått det bedre.
+V: BNP teller betalt arbeid. Det skiller ikke mellom noe vi vil ha, og noe vi må reparere.
+N: Fart er ikke det samme som retning.
+5: Du kan ha mange leker og likevel være lei deg.
+1: To familier tjener like mye. Den ene har tid sammen og ren luft. Den andre har ikke. Pengene viser ikke forskjellen.
+L+: BNP sier ikke noe om hvordan pengene er fordelt. :: Du trenger andre tall til det.
+L-: Høyere BNP betyr alltid at naturen har det bra. :: BNP trekker ikke fra skade på naturen.
+U: BNP per person er et ___.|gjennomsnitt|minstekrav|lån
+U: HDI måler inntekt, helse og ___.|utdanning|vær|sport
+J: En skog blir hogd > Tømmeret blir solgt > BNP øker > Tapet av skogen blir ikke regnet med
+Q: Hva måler BNP? || Verdien av det som blir laget i landet på ett år ~ Det som blir kjøpt og solgt. || Hvor lykkelige folk i landet er i snitt ~ Det måles på andre måter. || Hvor mye penger staten har spart opp ~ Det er formue.
+Q: Hvorfor bruker vi BNP likevel? || Det finnes for alle land og henger sammen med mye annet ~ Som helse og utdanning. || Det finnes ingen andre tall som kan brukes ~ Det finnes flere. || Det er det eneste målet som er helt nøyaktig ~ Det har også feil.
+Q: Land A har høyere BNP per person enn B, men lavere levealder og dårligere skole. Hvilket mål får det fram? || HDI ~ Det tar med helse og utdanning. || Gini ~ Det måler bare fordeling. || BNP-vekst ~ Det sier hvor fort BNP øker.
+F: Forklar to ting BNP ikke får med, med eksempler. || Skade på natur | Fordeling, ubetalt arbeid eller fritid
+O: Bruttonasjonalprodukt er det fulle navnet. Reelt BNP er korrigert for prisstigning. HDI er FNs mål for menneskelig utvikling.
+D: BNP = forbruk + investering + offentlige utgifter + eksport − import
+T: Netto: trekk fra slitasje på utstyr. | Grønt BNP: trekk også fra tap av natur. | Kjøpekraft (PPP) gjør land lettere å sammenligne.
+G: Å slå mange ting sammen til ett tall krever at noen bestemmer hva som teller mest. Det gjelder også HDI.
+X: «BNP er et mål på økonomisk aktivitet, ikke på velferd eller bærekraft.»
+S: Nominelt BNP øker 6 %, prisene 4 % og folketallet 1 %. Hva er omtrent veksten per person, reelt? || 1 % ~ 6 − 4 − 1. || 2 % ~ Du glemte at det er blitt flere folk. || 6 % ~ Det er den nominelle veksten.

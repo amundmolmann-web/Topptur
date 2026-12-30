@@ -42,7 +42,8 @@ const minnH=()=>S.valg.varselspurt||vs().p?'':`<section class="band" style="padd
 /* Nytt fagstoff følger med oppgraderinger. Det du har øvd på, røres ikke. */
 const FREMG=['niva','sist','neste','riktig'];
 async function nyttStoff(){try{const p=await(await fetch('stoff.json')).json(),fra=+S.valg.stoffnr?.n||0,l=(p.pakker||[]).filter(x=>x.nr>fra).sort((a,b)=>a.nr-b.nr);if(!l.length)return 0;let n=0;
-  for(const x of l)for(const c of['fag','kort','oppg'])for(const[i,o]of Object.entries(x[c]||{})){const g=S[c][i];if(!g&&c==='kort')n++;S[c][i]=g?{...g,...Object.fromEntries(Object.entries(o).filter(([k])=>!FREMG.includes(k)))}:o}
+  for(const x of l)for(const[f,m]of Object.entries(x.kap||{}))if(S.fag[f]&&!(+S.fag[f].kapTot>0))S.fag[f]={...S.fag[f],kapTot:m};
+  for(const x of l)for(const c of['fag','kort','oppg'])for(const[i,o]of Object.entries(x[c]||{})){const g=S[c][i];if(!g&&(c==='fag'||!S.fag[o.fag]))continue;if(!g&&c==='kort')n++;S[c][i]=g?{...g,...Object.fromEntries(Object.entries(o).filter(([k])=>!FREMG.includes(k)))}:o}
   S.valg.stoffnr={n:l.at(-1).nr};lagreTlf();return n}catch{return 0}}
 const GH='https://github.com/amundmolmann-web/Topptur/raw/main/Topptur.apk';
 SIDE.utgave=()=>side(null,'Oppgraderinger',`<p>Topptur ser etter nye versjoner når du åpner appen og er på nett. Øvingen din blir liggende på telefonen.</p><p class="mut">Du har versjon ${APK.utgave?.()??1}.</p>${S.nyapk?`<p class="hint">Denne gangen må du installere appen på nytt, oppå den du har.</p><div><a class="pri" style="display:inline-block;text-decoration:none" href="${GH}">Last ned ny app</a></div>`:APK.nyKlar?.()?'<div><button class="pri" data-a="utg-bytt">Bytt til ny versjon</button></div>':'<div><button class="sek" data-a="utg-sjekk">Sjekk nå</button></div>'}`);

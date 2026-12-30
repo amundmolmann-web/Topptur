@@ -1,0 +1,424 @@
+# o01|Del 1: Organisasjonen|Fire måter å se en organisasjon på
+M: Maskin, familie, system, kultur
+K: Er en bedrift mest som en maskin eller en familie?
+H: Det finnes ulike syn på hva en organisasjon er. Synet bestemmer hva du tror god kommunikasjon er.
+E: Ser sjefen på bedriften som en maskin, sender hun ordrer. Ser hun den som en familie, spør hun hvordan folk har det.
+V: Vi ser det vi leter etter. Et maskinsyn ser regler. Et kultursyn ser historier og vaner.
+N: Maskin = ordre. Familie = relasjoner. System = samspill. Kultur = mening.
+5: Noen klasser går på rekke og gjør som læreren sier. Andre sitter i ring og prater. Begge er en klasse.
+1: Et fotballag kan ses som en maskin med faste plasser, eller som venner som spiller for hverandre. Du snakker ulikt til dem.
+L+: En leder kan både gi beskjeder og lytte. :: God ledelse trenger ofte begge.
+L-: Alle ledere tenker likt om kommunikasjon. :: Synet på organisasjonen varierer.
+U: I maskinsynet går beskjeder mest ___.|nedover|i ring|ut til kunder
+U: Kultursynet ser på felles ___.|mening|maskiner|budsjett
+J: Lederen har et syn på bedriften > Synet styrer hvordan hun snakker > Folk svarer på måten > Klimaet i bedriften blir formet
+Q: Hva kjennetegner maskinsynet? || Klare regler og ordre ovenfra ~ Det handler om orden og effektivitet. || Felles historier og verdier ~ Det er kultursynet. || Trivsel og gode relasjoner ~ Det er relasjonssynet.
+Q: Hvorfor er det nyttig å kunne flere syn? || Du ser flere sider av samme problem ~ Ett syn alene skjuler noe. || Du slipper å velge en løsning ~ Du må fortsatt velge. || Du kan bevise at ett er riktig ~ Alle belyser noe og overser noe.
+Q: En bedrift har klare regler, men ingen tør å si fra om feil. Hvilket syn hjelper best? || Relasjonssynet, for det ser på tillit ~ Reglene er klare. Tilliten mangler. || Maskinsynet, for det trengs flere regler ~ Regler løser ikke frykt. || Ingen, for reglene er gode nok ~ Problemet er ikke reglene.
+F: Velg to syn på organisasjonen og forklar hva hvert av dem sier om god kommunikasjon. || Maskin: klare ordre ovenfra | Relasjon, system eller kultur: dialog, samspill eller mening
+O: Klassisk teori (Taylor, Weber, Fayol) er maskinsynet. Human relations (Mayo) la vekt på det sosiale. Systemteori ser deler som påvirker hverandre.
+D: Klassisk → human relations → human resources → system → kultur
+T: Human resources: folk vil bidra med ideer, ikke bare trives. | System: organisasjonen er åpen og må få tilbakemelding fra omgivelsene. | Kultur: organisasjonen blir til gjennom det folk sier og gjør.
+G: Synene er forenklinger. I praksis finnes flere på samme arbeidsplass, også i samme leder.
+X: «Ulike organisasjonsteoretiske perspektiver gir ulike forståelser av hva effektiv kommunikasjon er.»
+S: Hva er forskjellen på human relations og human resources? || Relations vil at folk skal trives, resources vil bruke ideene deres ~ Det siste regner ansatte som en ressurs for beslutninger. || Relations er for ledere, resources er for ansatte ~ Begge handler om de ansatte. || De er to navn på samme teori ~ De ligner, men synet på deltakelse er ulikt.
+
+# o02|Del 1: Organisasjonen|Struktur
+M: Hvem svarer til hvem
+K: Hvorfor tar det så lang tid å få svar i noen bedrifter?
+H: Strukturen viser hvem som bestemmer og hvem som gjør hva. Den lager veier som beskjeder må gå.
+E: I en bedrift med seks nivåer må et forslag gjennom fem sjefer. I en flat bedrift går du rett bort og spør.
+V: Hvert ledd bruker tid, og hvert ledd kan endre beskjeden litt. Flere ledd gir mer venting og mer støy.
+N: Tenk på strukturen som veikartet for beskjeder.
+5: Skal du spørre mamma, som spør pappa, som spør bestemor, tar det lang tid. Spør du bestemor selv, går det fort.
+1: I hviskeleken blir beskjeden mer feil jo flere som sitter i ringen. Slik er det med mange sjefer også.
+L+: En beskjed gjennom mange ledd kan bli endret. :: Hver person tolker litt.
+L-: Et organisasjonskart viser alle samtaler i bedriften. :: Mye prat går på tvers av kartet.
+U: Mange nivåer gir en ___ struktur.|høy|flat|rund
+U: Når beslutninger tas nær kunden, er de ___.|desentralisert|sentralisert|skjult
+J: Bedriften får mange nivåer > Beskjeder må gjennom flere ledd > Hvert ledd endrer litt > Beskjeden kommer sent og er endret
+Q: Hva er en flat struktur? || Få nivåer mellom topp og bunn ~ Beskjeder går kortere vei. || Alle tjener akkurat like mye ~ Lønn er noe annet. || Bedriften har bare én etasje ~ Det handler om nivåer av ledelse.
+Q: Hvorfor velger noen likevel mange nivåer? || Det gir klar kontroll og klart ansvar ~ Det er nyttig der feil er farlig. || Det gir de raskeste beslutningene ~ Det er omvendt. || Det gir mest uformell prat ~ Uformell prat finnes i alle strukturer.
+Q: Kundeservice må spørre hovedkontoret om alt, og kundene venter i dager. Hva hjelper mest? || La kundeservice bestemme i små saker ~ Det kalles å desentralisere. || Legge til et ledd som kontrollerer svarene ~ Det gir lengre ventetid. || Be kundene om å skrive kortere ~ Det endrer ikke veien svaret må gå.
+F: Forklar hvordan struktur påvirker kommunikasjon. || Flere nivåer gir flere ledd og mer støy | Flat struktur gir kortere vei, men kan gi uklart ansvar
+O: Sentralisering er at toppen bestemmer. Kontrollspenn er hvor mange én leder har ansvar for.
+D: Struktur = arbeidsdeling + koordinering + myndighet
+T: Vertikal kommunikasjon går opp og ned. | Horisontal går mellom like nivåer. | Matrise: du har to sjefer, og trenger mye avklaring.
+G: En flat struktur kan skjule hvem som egentlig bestemmer. Uformell makt tar over når kartet er uklart.
+X: «Strukturen legger føringer for informasjonsflyten, men den uformelle organisasjonen kan supplere eller motvirke den.»
+S: Hvilken utfordring er mest typisk i en matriseorganisasjon? || Motstridende beskjeder fra to ledere ~ Du har både fagsjef og prosjektleder. || For få personer å samarbeide med ~ Det er heller mange. || Ingen kontakt på tvers av avdelinger ~ Matrisen er laget for kontakt på tvers.
+
+# o03|Del 1: Organisasjonen|Kultur på arbeidsplassen
+M: Slik gjør vi det her
+K: Hvorfor føles to jobber så ulike?
+H: Kultur er vaner, verdier og det folk tar for gitt. Den viser seg i hva folk sier, og i hva de lar være å si.
+E: På ett kontor ler alle av feil og lærer av dem. På et annet blir det stille når noen feiler.
+V: Nye folk ser hva som blir belønnet og straffet. De gjør det samme for å passe inn, og slik lever kulturen videre.
+N: Isfjellet: du ser toppen, men det meste ligger under vann.
+5: Hjemme hos deg tar alle av skoene. Hos en venn gjør de ikke det. Ingen sier det. Man bare vet det.
+1: På ett lag heier alle når noen bommer. På et annet sukker de. Du lærer fort hva som er vanlig.
+L+: Nye på jobb lærer kulturen ved å se på andre. :: De ser hva som er vanlig.
+L-: Kulturen er det som står på plakaten på veggen. :: Det er bare det bedriften sier. Det folk gjør, teller mest.
+U: Det vi tar for gitt, er den ___ delen av kulturen.|dypeste|dyreste|nyeste
+U: Kultur kan beskrives som «slik gjør vi det ___».|her|alltid|billigst
+J: Noen gjør noe på jobben > Det blir belønnet eller straffet > Andre ser det og gjør likt > Det blir en vane alle tar for gitt
+Q: Hva er organisasjonskultur? || Felles vaner, verdier og antakelser ~ Mye av det er usynlig. || Reglene i personalhåndboka ~ De er formelle og kan være ulike kulturen. || Aktiviteter som fest og lunsj ~ De er bare en synlig bit.
+Q: Hvorfor er kultur vanskelig å endre? || Det viktigste tas for gitt og blir ikke snakket om ~ Du kan ikke endre det du ikke ser. || Det krever at alle får nye arbeidsavtaler ~ Avtaler endrer ikke vaner. || Det er forbudt å be folk endre seg ~ Det er lov, men tar tid.
+Q: Plakaten sier «vi er åpne», men den som sier fra, blir kuttet ut. Hva er kulturen? || Lukket, for det folk opplever, teller ~ Handling slår ord. || Åpen, for det står skrevet ned ~ Verdien er bare uttalt. || Den finnes ikke, for folk er uenige ~ Alle arbeidsplasser har en kultur.
+F: Forklar forskjellen på uttalte verdier og kultur i praksis. || Uttalte verdier er det bedriften sier | Kultur i praksis er det folk gjør og tar for gitt
+O: Schein deler kultur i tre lag: det du kan se (artefakter), det bedriften sier (uttalte verdier) og det alle tar for gitt (grunnleggende antakelser).
+D: Artefakter → uttalte verdier → grunnleggende antakelser
+T: Artefakter er lette å se, men vanskelige å tolke. | Avstand mellom uttalte verdier og handling svekker tillit. | Antakelsene styrer mest, og endres saktest.
+G: Store bedrifter har ofte flere kulturer samtidig. Å snakke om «kulturen» kan skjule uenighet og makt.
+X: «Når uttalte verdier og faktisk praksis spriker, er det praksis som former de ansattes virkelighetsforståelse.»
+S: Hva er en grunnleggende antakelse? || At ingen spør sjefen, og ingen har tenkt over det ~ Det tas for gitt og er usynlig for dem selv. || At bedriften skriver at den er modig ~ Det er en uttalt verdi. || At kontoret har åpne rom og fargede stoler ~ Det er artefakter.
+
+# o04|Del 1: Organisasjonen|Nettverk
+M: Hvem som snakker med hvem
+K: Hvem vet alltid nyheten først?
+H: Et nettverk er kontaktene mellom folk. Noen er i midten og knytter grupper sammen. De har mye å si for hva som blir spredt.
+E: Resepsjonisten snakker med alle avdelinger. Vil du nå ut med en nyhet, er hun viktigere enn mange sjefer.
+V: Beskjeder følger folk som stoler på hverandre. Den som kjenner to grupper, er broen mellom dem.
+N: Finn broen mellom øyene.
+5: To grupper leker hver for seg. Du kjenner begge. Da kan du si fra til alle om en ny lek.
+1: Klassen har to vennegjenger. Bare Sara er med i begge. Sier du noe til Sara, vet alle det snart.
+L+: Folk uten lederstilling kan ha stor innflytelse. :: Kontakter gir makt.
+L-: Nyheter går bare fra sjefen og ned. :: De går også mellom kolleger.
+U: En som knytter to grupper sammen, er en ___.|bro|vegg|kopi
+U: Folk du kjenner litt, kalles ___ bånd.|svake|sterke|gamle
+J: To grupper har lite kontakt > Én person kjenner begge > Personen deler det hun hører > Nyheten når begge grupper
+Q: Hva er en bro i et nettverk? || En som binder sammen grupper ~ Uten broen er gruppene skilt. || Den øverste lederen i bedriften ~ Stilling og nettverk er ikke det samme. || Et møterom på tvers av avdelinger ~ En bro er her en person.
+Q: Hvorfor gir folk du kjenner litt, ofte ny informasjon? || De omgås andre enn du gjør ~ Nære venner vet mye av det samme som deg. || De er mer ærlige enn venner ~ Det er ikke det som er poenget. || De snakker oftere med deg ~ De snakker sjeldnere med deg.
+Q: Personen som bandt sammen salg og produksjon, slutter. Hva skjer trolig? || Avdelingene mister kontakt og gjør flere feil ~ Broen er borte. || Ingenting, for kartet er det samme ~ Kartet viser ikke de uformelle båndene. || Bedriften kommuniserer bedre med færre folk ~ Kontakten mellom gruppene blir svakere.
+F: Forklar hvorfor uformelle nettverk er viktige for en leder. || Informasjon følger tillit, ikke bare kartet | Broer knytter grupper sammen
+O: Sosial kapital er verdien av kontaktene dine. Granovetter kalte det «styrken i svake bånd».
+D: Sterke bånd gir støtte og tillit. Svake bånd gir ny informasjon
+T: Strukturelle hull er tomrom mellom grupper. | Den som fyller hullet, får oversikt og innflytelse. | Tette nettverk deler raskt, men kan bli lukkede.
+G: Nettverk kan stenge folk ute. De som ikke er med i praten, får ikke informasjonen.
+X: «Svake bånd fungerer som broer mellom grupper og gir tilgang på ny informasjon.»
+S: Hva er en ulempe ved et veldig tett nettverk? || Alle deler samme informasjon og tenker likt ~ Det kommer lite nytt inn. || Ingen stoler på hverandre i det ~ Tette nettverk har ofte høy tillit. || Informasjonen sprer seg for tregt ~ Den sprer seg raskt innenfor.
+
+# o05|Del 2: Ledelse og makt|Fem kilder til makt
+M: Hvorfor folk gjør som du sier
+K: Hvorfor hører du på noen og ikke på andre?
+H: Makt er å kunne påvirke andre. Den kan komme fra stilling, belønning, straff, kunnskap eller fra at folk liker deg.
+E: Du hører på sjefen fordi hun er sjef. Du hører på Per fordi han kan datasystemet. Du hører på Kari fordi du ser opp til henne.
+V: Folk følger av ulike grunner. Gjør de det av frykt, slutter de når du snur ryggen til. Gjør de det av respekt, fortsetter de.
+N: Stilling, gulrot, pisk, hode, hjerte.
+5: Du hører på læreren fordi hun er lærer. Du hører på storebror fordi han er kul.
+1: Treneren kan ta deg av laget. Lagets beste spiller kan ikke det, men du hører på henne likevel fordi hun er flink.
+L+: Du kan ha makt uten å være sjef. :: Kunnskap og respekt gir også makt.
+L-: Straff er den beste måten å få folk engasjerte på. :: Det gir lydighet, men sjelden engasjement.
+U: Makt fordi du kan mye, heter ___.|ekspertmakt|tvangsmakt|legitim makt
+U: Makt fordi folk ser opp til deg, heter ___.|referansemakt|belønningsmakt|tvangsmakt
+J: Lederen truer med straff > Folk gjør som de får beskjed om > De skjuler feil > Lederen vet mindre
+Q: Hva er legitim makt? || Makt som følger med stillingen ~ Folk godtar at sjefen kan bestemme. || Makt fordi du kan å straffe ~ Det er tvangsmakt. || Makt fordi du er godt likt ~ Det er referansemakt.
+Q: Hvorfor varer ekspertmakt ofte lenger enn tvang? || Folk følger fordi de stoler på deg ~ De gjør det også når du ikke ser på. || Eksperter kan ikke miste jobben ~ Det kan de. || Eksperter gir høyere lønn ~ Det er belønningsmakt.
+Q: En ny leder får folk til å jobbe, men bare når hun er til stede. Hva bygger makten trolig på? || Tvang eller belønning ~ Effekten forsvinner når kontrollen gjør det. || Kunnskap og respekt ~ Da ville de fortsatt også alene. || Svake bånd i nettverket ~ Det forklarer ikke hvorfor de stopper.
+F: Forklar to maktkilder, og hvordan hver av dem virker på folk over tid. || Tvang og belønning virker mens du kontrollerer | Kunnskap og respekt virker også uten kontroll
+O: French og Raven beskrev fem maktkilder: legitim, belønning, tvang, ekspert og referanse. Informasjonsmakt kom til senere.
+D: Posisjonsmakt = legitim + belønning + tvang. Personlig makt = ekspert + referanse
+T: Posisjonsmakt følger stillingen. | Personlig makt følger personen. | Den som styrer hva som blir sagt på møtet, har også makt.
+G: Makt er ikke bare noe en person har. Den blir til i forholdet mellom folk, og virker bare når andre godtar den.
+X: «Personlig makt gir oftere indre motivasjon og varig oppslutning enn makt som bygger på posisjon alene.»
+S: En sekretær bestemmer hvilke saker sjefen får se. Hvilken makt er det? || Informasjonsmakt ~ Hun styrer hva andre får vite. || Legitim makt over sjefen ~ Stillingen gir henne ikke rett til å bestemme over sjefen. || Referansemakt ~ Det handler ikke om beundring.
+
+# o06|Del 2: Ledelse og makt|Ledelse som skaper mening
+M: Lederen hjelper folk å forstå
+K: Hva trenger folk mest når alt er uklart?
+H: Når noe nytt skjer, prøver folk å forstå hva det betyr. En god leder hjelper dem med en forklaring som gir mening.
+E: Bedriften bytter system. Sier ikke lederen hvorfor, tror folk at noen skal miste jobben. Forklarer hun grunnen, blir de roligere.
+V: Hjernen liker ikke hull. Mangler vi en forklaring, lager vi en selv, og den er ofte verre enn sannheten.
+N: Tomrom fylles alltid av noe.
+5: Hører du en lyd om natta, tror du kanskje det er et spøkelse. Sier pappa at det er vinden, blir du rolig.
+1: Læreren går ut uten å si noe. Alle begynner å gjette. Hadde hun sagt «jeg skal hente bøker», var alt greit.
+L+: Folk vil vite hvorfor noe endres. :: Grunnen gjør det lettere å godta.
+L-: Sier ikke lederen noe, tenker ingen på saken. :: Da gjetter folk i stedet.
+U: Å prøve å forstå hva noe betyr, heter ___.|meningsskaping|makt|støy
+U: Mangler folk en forklaring, lager de en ___.|selv|billig|rapport
+J: Noe uventet skjer > Folk lurer på hva det betyr > Lederen gir en forklaring > Folk vet hva de skal gjøre
+Q: Hva er meningsskaping? || Å tolke hva som skjer og hva det betyr ~ Vi gjør det hele tiden, mest når noe er nytt. || Å lage et slagord for bedriften ~ Et slagord er noe annet. || Å samle inn flest mulig tall ~ Tall må også tolkes.
+Q: Hvorfor er taushet fra ledelsen risikabelt? || Folk fyller tomrommet med rykter ~ Ryktene er ofte verre enn sannheten. || Folk glemmer da hvem som er sjef ~ Det er ikke hovedproblemet. || Folk slutter helt å snakke sammen ~ De snakker heller mer.
+Q: Ledelsen vet ikke alt om en omorganisering ennå. Hva bør den si? || Hva den vet, hva den ikke vet, og når det kommer mer ~ Det gir folk noe å holde seg til. || Ingenting før hver eneste detalj er helt klar ~ Da tar ryktene over. || At alt kommer til å gå helt fint for alle ~ Et løfte som ikke holder, ødelegger tillit.
+F: Forklar hvorfor en leder bør si noe også når ikke alt er klart. || Folk lager egne forklaringer når de mangler en | Ærlighet om det uklare bygger tillit
+O: Weick kalte det sensemaking. Når en leder prøver å påvirke andres forståelse, kalles det sensegiving. Å ramme inn (framing) er å velge hva som får oppmerksomhet.
+D: Hendelse → tolkning → handling → ny tolkning
+T: Vi forstår ofte ting etterpå, ikke underveis. | Mening blir til i samtaler med andre. | Handlingen vår endrer også situasjonen.
+G: En leders forklaring er ikke nøytral. Den kan også brukes til å skjule noe, og ansatte kan ha en annen og like riktig forståelse.
+X: «Lederkommunikasjon handler ikke bare om å overføre informasjon, men om å påvirke hvordan virkeligheten forstås.»
+S: Hva skiller sensegiving fra vanlig informasjon? || Målet er å påvirke tolkningen ~ Ikke bare å gi fakta. || Den skal alltid være skriftlig ~ Formen er ikke poenget. || Den går bare til dem utenfor ~ Den brukes mest innad.
+
+# o07|Del 2: Ledelse og makt|Endring og motstand
+M: Motstand er informasjon
+K: Hvorfor sier folk nei til gode ideer?
+H: Folk sier ofte nei til endring fordi de er redde for å miste noe. Kommunikasjon kan vise hvorfor det trengs, og gi folk en rolle.
+E: Kassa på butikken blir automatisk. De ansatte er redde for jobben. Får de vite hva de skal gjøre i stedet, blir det lettere.
+V: Endring betyr usikkerhet. Når folk får forklaring og kan påvirke, får de tilbake noe av kontrollen.
+N: Hvorfor, hva, hvordan, og hva betyr det for meg?
+5: Du skal flytte seng. Du vil ikke. Får du velge hvor bamsen skal ligge, går det bedre.
+1: Klassen får ny plass i rommet. Noen klager. Får de vite hvorfor, og være med å velge, klager færre.
+L+: Folk godtar endring lettere når de får være med. :: Da får de litt kontroll.
+L-: Motstand betyr alltid at folk er late. :: De kan se en risiko du ikke har sett.
+U: Først må folk forstå ___ endringen trengs.|hvorfor|hvem|hvor mye
+U: Motstand kan være nyttig ___.|informasjon|straff|støy
+J: Ledelsen vil endre noe > Folk er redde for å miste noe > Ledelsen forklarer og lytter > Folk blir med
+Q: Hva er en vanlig grunn til motstand? || Frykt for å miste noe ~ Det kan være jobb, trygghet eller status. || Folk liker aldri noe nytt ~ Folk velger nye ting hele tiden. || Folk har for mye fritid ~ Det er ikke en grunn.
+Q: Hvorfor er det lurt å lytte til dem som er imot? || De kan se problemer ledelsen har oversett ~ De kjenner arbeidet. || Da slipper ledelsen å endre noe ~ Målet er en bedre endring. || Da blir de fornøyde med hva som helst ~ Falsk lytting merkes fort.
+Q: Endringen er kunngjort på e-post, og ingen bruker det nye systemet. Hva er det beste neste steget? || Møte folk, høre hva som stopper dem, og hjelpe ~ Du trenger å vite årsaken. || Sende samme e-post en gang til med store bokstaver ~ Mer av det samme løser ikke problemet. || Gi opp systemet med en gang ~ Du vet ikke hva som er galt ennå.
+F: Forklar hvordan god kommunikasjon kan gjøre en endring lettere. || Forklare hvorfor endringen trengs | Lytte til bekymringer og la folk være med
+O: Kotter har åtte steg for endring. Lewin har tre: tine opp, endre og fryse igjen.
+D: Kotter: haster → team → visjon → del visjonen → fjern hindre → små seire → fortsett → gjør det til vane
+T: Tine opp: vis hvorfor det gamle ikke holder. | Små seire viser at det virker. | Uten siste steg går folk tilbake til gamle vaner.
+G: Stegmodeller gjør endring ryddigere enn den er. I virkeligheten går stegene om hverandre, og mye starter nedenfra.
+X: «Motstand bør forstås som tilbakemelding, ikke bare som et hinder som skal fjernes.»
+S: Hvorfor er små seire viktige i Kotters modell? || De viser at endringen virker og holder motet oppe ~ Folk trenger bevis underveis. || De gjør at de siste stegene kan hoppes over ~ Da faller folk tilbake. || De gjør at ledelsen slipper å ha en visjon ~ Visjonen kommer før.
+
+# o08|Del 3: Mellom mennesker|Å lytte aktivt
+M: Vis at du har forstått
+K: Hører du etter, eller venter du på tur til å snakke?
+H: Aktiv lytting er å gi full oppmerksomhet, stille spørsmål og si med egne ord hva du har forstått.
+E: En kollega sier «jeg rekker ikke dette». Du svarer «så det er tiden som er problemet, ikke oppgaven?» Da vet begge om du forstod.
+V: Du tror ofte at du har forstått, uten å ha gjort det. Når du gjentar med egne ord, blir misforståelsen synlig med en gang.
+N: To ører, én munn.
+5: Når du forteller om dagen din, ser mamma på deg og spør. Da vet du at hun hører etter.
+1: Vennen din sier at han er lei. Du sier «er du lei av skolen, eller lei deg?» Nå vet du hva han mente.
+L+: Å stille spørsmål viser at du følger med. :: Det hjelper deg også å forstå.
+L-: Å lytte betyr å gi råd så fort som mulig. :: Først må du forstå hva saken er.
+U: Å si noe tilbake med egne ord heter å ___.|parafrasere|avbryte|kritisere
+U: Spørsmål som starter med «hva» eller «hvordan», er ___.|åpne|lukkede|farlige
+J: Du hører hva den andre sier > Du sier det med egne ord > Den andre retter deg > Dere forstår det samme
+Q: Hva er aktiv lytting? || Å sjekke at du har forstått ~ Du bruker spørsmål og egne ord. || Å nikke hele tiden ~ Du kan nikke uten å høre etter. || Å være helt stille til slutt ~ Du må også vise hva du har forstått.
+Q: Hvorfor er det nyttig å gjenta med egne ord? || Misforståelser kommer fram med en gang ~ Den andre kan rette deg. || Samtalen blir ferdig mye raskere ~ Den kan ta litt lenger tid. || Den andre slipper å si noe mer ~ Du vil at den andre skal si mer.
+Q: En ansatt sier: «Møtene våre er bortkastet.» Hva er det beste svaret? || «Hva ved møtene er det som ikke virker for deg?» ~ Et åpent spørsmål gir deg grunnen. || «Du må lære deg å være mer positiv til møter.» ~ Da stopper samtalen. || «Er du enig i at møter er viktige for oss?» ~ Det er et lukket spørsmål som leder.
+F: Forklar hvordan aktiv lytting hindrer misforståelser. || Du sier med egne ord hva du har forstått | Den andre får sjansen til å rette
+O: Parafrasere er å gjenta meningen med egne ord. Empati er å forstå hvordan noe oppleves for den andre.
+D: Høre → forstå → tolke → svare → sjekke
+T: Åpne spørsmål gir lange svar. Lukkede gir ja eller nei. | Pauser gir den andre tid til å tenke. | Lytting er tilbakemeldingen i kommunikasjonsmodellen.
+G: Lytting tar tid, og teknikk uten ekte interesse merkes fort. Noen ganger trengs en rask beskjed i stedet.
+X: «Aktiv lytting gjør kommunikasjonen toveis og reduserer avstanden mellom sendt og mottatt mening.»
+S: Hva er forskjellen på å høre og å lytte? || Lytting krever oppmerksomhet og tolkning ~ Å høre skjer av seg selv. || Høring er skriftlig, lytting er muntlig ~ Begge gjelder lyd. || Det er ingen forskjell i praksis ~ Du kan høre uten å få med deg meningen.
+
+# o09|Del 3: Mellom mennesker|Kroppsspråk og stemme
+M: Det du sier uten ord
+K: Hvorfor tror du ikke på «jeg er ikke sur»?
+H: Ansikt, stemme, avstand og blikk sender også beskjeder. Passer de ikke med ordene, tror folk ofte mest på det de ser og hører.
+E: Sjefen sier «jeg har god tid» mens hun ser på klokka. Du skjønner at hun ikke har det.
+V: Ord er lette å velge. Kroppsspråk er vanskeligere å styre, så vi regner det som mer ærlig.
+N: Kroppen snakker også.
+5: Sier noen «bra» med sur stemme, vet du at det ikke var bra.
+1: Vennen din sier «det går fint», men ser ned i bakken. Du skjønner at noe er galt.
+L+: Tonefallet kan endre betydningen av en setning. :: Samme ord kan være vennlige eller sure.
+L-: Kroppsspråk betyr det samme i alle land. :: Blikk og avstand tolkes ulikt.
+U: Kommunikasjon uten ord heter ___.|ikke-verbal|digital|formell
+U: Spriker ord og kropp, tror vi mest på ___.|kroppen|ordene|e-posten
+J: Lederen sier at alt er bra > Ansiktet ser bekymret ut > Folk merker at det ikke passer > De stoler mindre på ordene
+Q: Hva er ikke-verbal kommunikasjon? || Mimikk, stemme, blikk og avstand ~ Alt som sier noe uten selve ordene. || Alt som er skrevet i stedet for sagt ~ Skrift er også ord. || Pauser når ingen har noe å si ~ Pauser er bare en liten del.
+Q: Hvorfor blir e-post lettere misforstått enn en samtale? || Tonefall og ansikt er borte ~ Leseren må gjette stemningen. || E-post har alltid flere skrivefeil ~ Det er ikke hovedgrunnen. || Folk leser aldri e-post de får ~ De leser, men tolker selv.
+Q: Du skal gi en ansatt en alvorlig beskjed. Hva velger du? || Et møte ansikt til ansikt ~ Dere kan se og høre hvordan det blir tatt imot. || En melding med et smilefjes til slutt ~ Den virker lett useriøs. || En e-post til hele avdelingen ~ Det er en privat sak.
+F: Forklar hva som skjer når ord og kroppsspråk ikke passer sammen. || Mottakeren merker avstanden | De stoler ofte mest på kroppsspråket
+O: Paraspråk er stemmen rundt ordene: tempo, volum og tone. Kongruens er at ord og kropp sier det samme.
+D: Budskap = ord + stemme + kropp + situasjon
+T: Kongruens gir troverdighet. | Inkongruens skaper tvil. | Konteksten avgjør hvordan et tegn skal tolkes.
+G: Påstanden om at 93 % av kommunikasjon er uten ord, er misbrukt. Den bygger på forsøk om følelser, ikke på vanlige beskjeder.
+X: «Manglende samsvar mellom verbal og ikke-verbal kommunikasjon svekker avsenderens troverdighet.»
+S: Hvorfor bør du ikke skrive «93 % av kommunikasjon er kroppsspråk»? || Tallet gjelder bare et smalt forsøk om følelser ~ Mehrabian advarte selv mot å bruke det generelt. || Det riktige tallet er 55 % for alle samtaler ~ Det kommer fra samme forsøk og er like misbrukt. || Fordi kroppsspråk ikke betyr noe ~ Det betyr mye, men kan ikke måles slik.
+
+# o10|Del 3: Mellom mennesker|Tilbakemelding og blindsoner
+M: Se det andre ser
+K: Hva vet andre om deg som du ikke vet selv?
+H: Alle har sider andre ser, men som de ikke ser selv. Tilbakemelding gjør blindsonen mindre. Den virker best når den handler om noe konkret.
+E: «Du er slurvete» hjelper ikke. «To av tallene i rapporten manglet, og kunden ringte» kan du gjøre noe med.
+V: Du kan endre en handling, men ikke hvem du er. Konkret tilbakemelding viser hva som skjedde og hva det førte til.
+N: Situasjon, handling, virkning.
+5: Du har sjokolade på nesa. Du ser det ikke selv. En venn sier fra, og du tørker det bort.
+1: Vennen din sier «du avbrøt meg to ganger i dag». Det visste du ikke. Nå kan du passe på.
+L+: Konkret tilbakemelding er lettere å bruke. :: Du vet hva du skal gjøre annerledes.
+L-: Tilbakemelding bør handle om personligheten. :: Den bør handle om det personen gjorde.
+U: Det andre ser, men ikke du, er ___.|blindsonen|fasaden|arenaen
+U: God tilbakemelding handler om ___.|handling|personlighet|rykter
+J: Du gjør noe du ikke merker > En kollega sier det konkret > Du ser virkningen > Du kan gjøre det annerledes
+Q: Hva er blindsonen? || Det andre ser, men du ikke ser ~ Tilbakemelding gjør den mindre. || Det du vet, men skjuler ~ Det kalles fasaden. || Det ingen vet om deg ~ Det er det ukjente.
+Q: Hvorfor bør du beskrive handlingen, ikke personen? || En handling kan endres ~ Og den andre går sjeldnere i forsvar. || Det er lettere å få rett da ~ Målet er ikke å vinne. || Personen glemmer det raskere ~ Målet er at det skal huskes og brukes.
+Q: Hvilken tilbakemelding er best? || «I møtet i går kom du ti minutter sent, og vi måtte starte på nytt.» ~ Den sier når, hva og virkningen. || «Du kommer alltid sent og bryr deg tydeligvis ikke om oss andre.» ~ Den gjetter på grunner og angriper personen. || «Noen har klaget på at noen ofte kommer litt for sent til ting.» ~ Den er uklar, og ingen vet hvem den gjelder.
+F: Forklar hvordan du gir en tilbakemelding som den andre kan bruke. || Beskriv situasjonen og handlingen konkret | Si hvilken virkning det hadde
+O: Johari-vinduet har fire ruter: åpen, blind, skjult og ukjent. Navnet kommer fra Joseph Luft og Harry Ingham.
+D: Åpent felt øker når du deler mer og får mer tilbakemelding
+T: Åpent: begge vet. | Blindt: bare andre vet. | Skjult: bare du vet. | Ukjent: ingen vet.
+G: Å dele mer er ikke alltid klokt. Maktforskjell gjør at ansatte kan ha gode grunner til å holde noe for seg selv.
+X: «Tilbakemelding reduserer blindsonen, mens selvavdekking reduserer det skjulte feltet.»
+S: En leder forteller åpent om en feil hun gjorde. Hvilken rute blir mindre? || Den skjulte ~ Hun deler noe bare hun visste. || Den blinde ~ Den krever at andre sier fra til henne. || Den åpne ~ Den blir større.
+
+# o11|Del 3: Mellom mennesker|Fem måter å møte en konflikt
+M: Hvor mye vil du, og hvor mye gir du?
+K: Skal du kjempe, gi deg eller finne på noe nytt?
+H: Du kan konkurrere, gi etter, unngå, møtes på midten eller samarbeide. Hva som er best, avhenger av saken og forholdet.
+E: To vil ha samme appelsin. Deler de den, får begge halvparten. Spør de hvorfor, viser det seg at en vil ha saften og en vil ha skallet.
+V: Bak det folk krever, ligger det en grunn. Kjenner du grunnen, finnes det ofte en løsning som gir begge mer.
+N: Spør «hvorfor vil du ha den?»
+5: Begge vil ha den røde lekebilen. Dere kan slåss, bytte på, eller finne en lek der begge bruker den.
+1: Du vil spille, broren din vil se film. Dere kan ta halve tiden hver. Eller finne ut at begge egentlig vil være sammen.
+L+: Noen konflikter er for små til å bruke tid på. :: Da kan det være lurt å la dem ligge.
+L-: Samarbeid er alltid best. :: Det tar tid. I en nødssituasjon må noen bestemme.
+U: Å møtes på midten heter ___.|kompromiss|samarbeid|unngåelse
+U: Samarbeid ser etter ___ som ligger bak kravet.|behovet|feilen|prisen
+J: To folk vil ha ulike ting > De spør hvorfor > De finner behovene bak > De lager en løsning som hjelper begge
+Q: Hva er forskjellen på kompromiss og samarbeid? || I kompromiss gir begge opp noe ~ I samarbeid leter dere etter en løsning som gir begge det de trenger. || I kompromiss vinner den sterkeste ~ Det er konkurranse. || I kompromiss snakker ingen om saken ~ Det er unngåelse.
+Q: Hvorfor er unngåelse ofte dumt i viktige saker? || Problemet vokser mens ingen snakker om det ~ Det forsvinner sjelden av seg selv. || Den andre får alltid viljen sin da ~ Det er å gi etter. || Det tar mer tid enn å samarbeide ~ Det går fort, men løser ikke noe.
+Q: Brannalarmen går, og to ledere er uenige om hvem som skal ut først. Hva passer? || Den som har ansvaret, bestemmer raskt ~ Det haster, så konkurrerende stil er riktig. || De bør bruke tid på å finne en god løsning for begge ~ Det er ikke tid. || De bør la være å ta det opp ~ Noen må bestemme nå.
+F: Forklar når samarbeid er bedre enn kompromiss, og når det ikke er det. || Bedre når saken er viktig og det er tid | Dårligere når det haster eller saken er liten
+O: Thomas og Kilmann delte stilene etter to spørsmål: hvor mye du står på ditt, og hvor mye du hjelper den andre.
+D: Høy selvhevdelse + høy samarbeidsvilje = samarbeid. Lav + lav = unngåelse
+T: Høy + lav = konkurranse. | Lav + høy = gi etter. | Middels + middels = kompromiss.
+G: Modellen ser på personens stil. Den sier lite om makt. Den svake parten har ikke alltid et ekte valg.
+X: «Valg av konflikthåndteringsstil bør avhenge av sakens viktighet, tidspress og betydningen av relasjonen.»
+S: Saken er liten for deg, men viktig for den andre, og forholdet betyr mye. Hvilken stil passer? || Gi etter ~ Du mister lite og styrker forholdet. || Konkurrere ~ Du risikerer forholdet for en liten sak. || Unngå ~ Da får ikke den andre løst noe som er viktig.
+
+# o12|Del 4: Grupper og læring|Når gruppa tenker for likt
+M: Enighet kan gi dårlige valg
+K: Hvorfor kan flinke folk velge noe dumt sammen?
+H: Gruppetenkning er når folk ønsker å være enige mer enn de ønsker å tenke kritisk. Da blir ikke tvilen sagt høyt.
+E: Fem venner drar på en tur ingen egentlig ville på. Alle trodde at de andre ville.
+V: Det er ubehagelig å være den som sier imot. Når alle tier, ser det ut som alle er enige.
+N: Stillhet er ikke det samme som enighet.
+5: Alle sier at de liker suppa. Du liker den ikke, men sier ingenting. Kanskje de andre også later som.
+1: Gruppa velger et dårlig tema. Tre tenkte «dette er dumt», men ingen sa det.
+L+: En gruppe blir bedre når noen tør å si imot. :: Da blir feil oppdaget.
+L-: Er alle enige, må valget være riktig. :: Kanskje noen bare tier.
+U: Når enighet blir viktigere enn kritikk, er det ___.|gruppetenkning|mangfold|læring
+U: En som får i oppgave å si imot, er ___ advokat.|djevelens|lederens|gruppas
+J: Alle vil være enige > Noen tviler, men sier ingenting > Gruppa tror at alle er enige > Valget blir dårlig
+Q: Hva er gruppetenkning? || At ønsket om enighet hindrer kritikk ~ Tvil blir ikke sagt høyt. || At mange tenker bedre enn én ~ Det kan de, men ikke når de tier. || At gruppa har en felles plan ~ En plan er ikke et problem.
+Q: Hvorfor bør lederen vente med å si sin mening? || Ellers sier folk det lederen vil høre ~ Da kommer ikke tvilen fram. || Ellers blir møtet alt for kort ~ Lengden er ikke poenget. || Lederen har som regel minst greie på det ~ Det vet vi ikke.
+Q: Gruppa di er blitt enig etter to minutter om en stor sak. Hva gjør du? || Ber alle skrive ned én svakhet hver ~ Da kommer tvilen fram trygt. || Går videre, for enighet er et godt tegn ~ Rask enighet kan skjule tvil. || Lar lederen avgjøre saken alene ~ Da mister dere det gruppa vet.
+F: Forklar hva gruppetenkning er, og to ting en leder kan gjøre for å hindre det. || Ønsket om enighet hindrer kritikk | Be noen si imot, eller la lederen snakke sist
+O: Irving Janis beskrev gruppetenkning. Sosial loffing er noe annet: at noen gjør mindre når andre også har ansvaret.
+D: Sterkt samhold + press + lite kritikk utenfra → færre alternativer → dårligere beslutning
+T: Tegn: felles tro på at gruppa ikke kan ta feil. | Tegn: press på den som tviler. | Tiltak: djevelens advokat, eksperter utenfra, små undergrupper.
+G: Samhold er ikke dårlig i seg selv. Trygge grupper kan også være mer uenige, fordi folk tør.
+X: «Gruppetenkning reduserer kvaliteten på beslutninger fordi alternativer og risiko ikke blir vurdert.»
+S: Hva er forskjellen på gruppetenkning og sosial loffing? || Den ene handler om å tie, den andre om å gjøre mindre ~ Kritikk mot innsats. || Den ene gjelder ledere, den andre gjelder ansatte ~ Begge gjelder hele gruppa. || De er to navn på det samme problemet ~ Årsak og virkning er ulike.
+
+# o13|Del 4: Grupper og læring|Trygghet til å si fra
+M: Lov å spørre og ta feil
+K: Tør du å si «dette skjønner jeg ikke» på jobb?
+H: Psykologisk trygghet er at folk tør å spørre, si imot og innrømme feil uten å være redde for å bli ledd av eller straffet.
+E: En sykepleier ser at legen har skrevet feil dose. På en trygg avdeling sier hun fra. På en utrygg avdeling tier hun.
+V: Blir folk straffet for å si fra, slutter de. Da får ikke ledelsen vite om feil før det er for sent.
+N: Ingen dumme spørsmål.
+5: Du søler melk. Blir mamma sint, gjemmer du det neste gang. Hjelper hun deg, sier du fra.
+1: Ler klassen når noen svarer feil, rekker ingen opp hånda. Da får ikke læreren vite hva dere ikke skjønner.
+L+: Det er lettere å lære når du kan stille spørsmål. :: Da blir hull fylt.
+L-: Trygghet betyr at ingen stiller krav. :: Du kan ha høye krav og være trygg samtidig.
+U: Folk tør å si fra når de føler seg ___.|trygge|slitne|heldige
+U: Når feil blir skjult, kan ingen ___ av dem.|lære|tjene|le
+J: Noen sier fra om en feil > Lederen takker > Flere tør å si fra > Gruppa lærer raskere
+Q: Hva er psykologisk trygghet? || At folk tør å ta opp feil og tvil ~ Uten frykt for å bli straffet. || At alle er gode venner på jobben ~ Du kan være trygg uten å være venner. || At ingen kan miste jobben sin ~ Det er jobbtrygghet.
+Q: Hvorfor kan trygge team rapportere flere feil? || De tør å si fra om dem ~ De gjør ikke nødvendigvis flere feil. || De jobber mye mer slurvete ~ Forskningen peker på åpenhet, ikke slurv. || De har dårligere utstyr ~ Det er ikke forklaringen.
+Q: En ansatt sier fra om en feil i møtet. Hva sier lederen for å bygge trygghet? || «Takk for at du sier det. Hva så du?» ~ Det belønner åpenhet og gir mer kunnskap. || «Dette burde du ha sagt for lenge siden.» ~ Neste gang tier folk. || «Vi tar det senere, vi har dårlig tid.» ~ Saken blir borte.
+F: Forklar hvordan psykologisk trygghet og læring henger sammen. || Folk tør å si fra om feil | Da kan gruppa finne årsaken og endre det
+O: Begrepet er mest kjent fra Amy Edmondson. Hun fant at bedre team meldte om flere feil, fordi de var åpne.
+D: Høy trygghet + høye krav = læring. Høye krav + lav trygghet = frykt
+T: Høy trygghet og lave krav gir komfort. | Lav trygghet og lave krav gir likegyldighet. | Lederens første reaksjon betyr mest.
+G: Trygghet alene gir ikke resultater. Det må også være klare mål. Makt og status gjør at noen trenger mer hjelp til å si fra.
+X: «Psykologisk trygghet er en forutsetning for dobbeltkretslæring, fordi antakelser må kunne utfordres.»
+S: Et team melder nesten ingen feil. Hva bør du sjekke først? || Om folk tør å si fra ~ Få meldinger kan bety frykt. || Om de fortjener en bonus ~ Du vet ikke om det faktisk er få feil. || Om de har for lite å gjøre ~ Det forklarer ikke hvorfor feil ikke meldes.
+
+# o14|Del 4: Grupper og læring|Kultur over landegrenser
+M: Samme ord, ulik betydning
+K: Betyr «ja» alltid ja?
+H: Folk fra ulike land kan ha ulike vaner for hvor direkte de snakker, hvordan de ser på sjefen, og hva tid betyr.
+E: En norsk leder spør «går dette bra?» og får «ja». I noen kulturer kan det bety «jeg har hørt deg», ikke «jeg klarer det».
+V: Vi lærer hva som er høflig der vi vokser opp. Vi tror at andre følger de samme reglene, og misforstår når de ikke gjør det.
+N: Spør, ikke anta.
+5: Noen klemmer når de hilser. Noen bukker. Begge er snille.
+1: En kompis fra et annet land ser ned når læreren snakker. Det er ikke frekt. Hjemme hos ham er det høflig.
+L+: Hva som er høflig, kan være ulikt fra land til land. :: Vi lærer ulike vaner.
+L-: Alle fra samme land er like. :: Personer varierer mye innenfor et land.
+U: I noen kulturer ligger mye av meningen ___ linjene.|mellom|under|over
+U: Hvor godt folk godtar at sjefen bestemmer, heter ___.|maktavstand|tillit|tempo
+J: To folk har lært ulike vaner > Den ene snakker indirekte > Den andre tror alt er i orden > Det blir en misforståelse
+Q: Hva er forskjellen på direkte og indirekte kommunikasjon? || Direkte sier alt med ord, indirekte lar deg tolke ~ I indirekte må du se på situasjonen. || Direkte er skriftlig, indirekte er muntlig ~ Begge kan være begge deler. || Direkte er uhøflig, indirekte er høflig ~ Det avhenger av kulturen.
+Q: Hvorfor er kulturmodeller farlige å bruke blindt? || De beskriver snitt, ikke enkeltpersoner ~ Du kan ende med fordommer. || De er forbudt å bruke på arbeidsplasser ~ De er lov, men må brukes klokt. || De gjelder bare for turister ~ De brukes også i arbeidsliv.
+Q: Du leder et team fra fire land. Møtene er stille, og feil dukker opp etterpå. Hva prøver du først? || La folk svare skriftlig før møtet ~ Det gjør det lettere å si fra uten å miste ansikt. || Si at alle må snakke som nordmenn ~ Da mister du informasjon og tillit. || Slutte helt med felles møter ~ Problemet er formen, ikke møtet.
+F: Forklar hvordan ulik kultur kan gi misforståelser, og hva du kan gjøre. || Folk er ulikt direkte og ser ulikt på sjefen | Spør og sjekk forståelsen, ikke anta
+O: Hall skilte mellom høykontekst (mye mellom linjene) og lavkontekst (alt sagt med ord). Hofstede målte blant annet maktavstand.
+D: Hofstede: maktavstand, individualisme, maskulinitet, usikkerhetsunngåelse, langsiktighet, nytelse
+T: Høy maktavstand: folk godtar store forskjeller i makt. | Norge har lav maktavstand. | Høy kontekst: relasjon og situasjon bærer mye av meningen.
+G: Hofstede er kritisert for å gjøre land til én kultur, og fordi de første dataene kom fra ansatte i ett selskap, IBM.
+X: «Kulturelle dimensjoner er nyttige som utgangspunkt, men bør ikke brukes til å forutsi enkeltpersoners atferd.»
+S: Hva er den beste innvendingen mot å si «hun er fra Japan, derfor er hun indirekte»? || Du bruker et snitt for et land på én person ~ Det kalles en økologisk feilslutning. || Japan er ikke med i noen kulturmodell ~ Det er det. || Indirekte kommunikasjon finnes ikke ~ Det gjør den.
+
+# o15|Del 5: Ut av organisasjonen|Identitet og omdømme
+M: Hvem vi er, og hva andre tror
+K: Hvem eier omdømmet ditt?
+H: Identitet er hvem bedriften er. Omdømme er det andre mener om den over tid. Du kan påvirke omdømmet, men ikke bestemme det.
+E: Et flyselskap sier at det er punktlig. Kundene står i kø hver uke. Omdømmet blir «alltid forsinket», uansett reklame.
+V: Folk tror mer på egne erfaringer og venner enn på reklame. Derfor må ord og handling passe sammen.
+N: Omdømme er det folk sier når du har gått ut av rommet.
+5: Du sier at du er snill. Men tar du leker fra andre, sier de at du ikke er snill.
+1: Et band sier de er best. Folk som har hørt dem, bestemmer om det stemmer.
+L+: Det bedriften gjør, betyr mer enn det den sier. :: Folk husker erfaringer.
+L-: Reklame kan fikse et dårlig omdømme alene. :: Handlingene må også endres.
+U: Det andre mener om bedriften over tid, er ___.|omdømmet|identiteten|logoen
+U: Et raskt inntrykk her og nå kalles ___.|image|kultur|struktur
+J: Bedriften lover noe > Kundene prøver det > Erfaringen passer eller passer ikke > Omdømmet blir bedre eller dårligere
+Q: Hva er omdømme? || Det andre mener om bedriften over tid ~ Det bygger på mange erfaringer. || Det bedriften mener om seg selv ~ Det er identitet. || Det som står i reklamen ~ Det er bare det bedriften sier.
+Q: Hvorfor er ansatte viktige for omdømmet? || De møter kundene og forteller om jobben ~ De er ofte mer troverdige enn reklame. || De har lov til å skrive om alt på nett ~ Det har de ikke. || De kjøper mest av bedriftens varer ~ Det er sjelden tilfelle.
+Q: En klesbutikk reklamerer med «grønn», men kaster usolgte klær. En avis avslører det. Hva er problemet? || Avstanden mellom ord og handling ~ Det ødelegger tillit. || At avisa ikke spurte om lov til å skrive ~ Avisa trenger ikke lov. || At reklamen var for dårlig laget ~ Bedre reklame løser det ikke.
+F: Forklar forskjellen på identitet og omdømme, og hvorfor de må passe sammen. || Identitet er hvem bedriften er | Omdømme er hva andre mener, bygget på erfaring
+O: Image er det raske inntrykket. Legitimitet er at samfunnet mener bedriften oppfører seg riktig.
+D: Identitet (hvem vi er) → kommunikasjon og handling → image → omdømme over tid
+T: Gap mellom identitet og omdømme bør undersøkes, ikke pyntes på. | Interessenter kan ha ulike syn på samme bedrift. | Omdømme bygges sakte og kan falle raskt.
+G: En bedrift har ikke ett omdømme. Kunder, ansatte og naboer kan mene helt ulike ting.
+X: «Omdømmet er summen av interessentenes oppfatninger over tid, og kan derfor ikke styres fullt ut av organisasjonen.»
+S: Hva er forskjellen på image og omdømme? || Image er raskt og kan endres fort, omdømme bygges over tid ~ Tid og erfaring skiller dem. || Image gjelder produkter, omdømme gjelder ledere ~ Begge kan gjelde hele bedriften. || Image er negativt, omdømme er positivt ~ Begge kan være begge deler.
+
+# o16|Del 5: Ut av organisasjonen|Teknologi og kommunikasjon
+M: Verktøyet former samtalen
+K: Gjør flere kanaler oss bedre til å snakke sammen?
+H: Teknologi gjør det lett å nå mange, uansett sted. Den kan også gi for mye informasjon og færre tilfeldige samtaler.
+E: Et team bruker e-post, chat og tre apper. Den samme beskjeden ligger fem steder. Ingen vet hvilken som gjelder.
+V: Hver kanal krever oppmerksomhet. Når det kommer for mye, leser vi fort og går glipp av det viktige.
+N: Én sak, én kanal.
+5: Roper ti stykker på deg samtidig, hører du ingen. Snakker én om gangen, går det bra.
+1: Du har 200 uleste meldinger. En av dem er viktig. Du finner den ikke.
+L+: For mange beskjeder kan gjøre at noe viktig blir oversett. :: Oppmerksomheten er begrenset.
+L-: Hjemmekontor fjerner behovet for å avtale hvordan dere snakker sammen. :: Behovet blir større.
+U: Når det kommer for mye informasjon, heter det ___.|overbelastning|stillhet|læring
+U: Kommunikasjon som ikke skjer samtidig, er ___.|asynkron|synkron|muntlig
+J: Bedriften tar i bruk mange kanaler > Beskjeder spres overalt > Folk rekker ikke å lese alt > Viktige ting blir oversett
+Q: Hva er asynkron kommunikasjon? || Folk svarer når det passer dem ~ For eksempel e-post. || Alle er med på samme tid ~ Det er synkront, som et videomøte. || Bare én får lov til å snakke ~ Det handler om tid, ikke om tur.
+Q: Hvorfor mister team på hjemmekontor lett noe? || De tilfeldige samtalene blir færre ~ De bygger tillit og sprer kunnskap. || De får ikke lov til å snakke sammen ~ Det har de. || De har alltid dårligere utstyr ~ Det er ikke hovedgrunnen.
+Q: Teamet klager på for mange meldinger. Hva hjelper mest? || Avtale hva hver kanal skal brukes til ~ Da vet alle hvor de skal lete. || Legge til en ny app som samler varsler ~ Det blir enda en kanal. || Be alle om å svare raskere på alt ~ Det øker presset.
+F: Forklar en fordel og en ulempe ved digital kommunikasjon på jobb. || Når mange raskt og på tvers av steder | Gir overbelastning eller mindre personlig kontakt
+O: Informasjonsoverbelastning er når du får mer enn du klarer å behandle. Virtuelle team jobber sammen fra ulike steder.
+D: Uklart budskap → rik kanal (samtale). Enkelt budskap → mager kanal (e-post)
+T: Medierikdom: hvor mange signaler en kanal kan bære, og hvor raskt du får svar. | Samtale er rikest. | Et masseutsendt skriv er blant de magreste.
+G: Teknologi bestemmer ikke alene. Vaner og avtaler i teamet avgjør om et verktøy hjelper.
+X: «Valg av kanal bør tilpasses hvor tvetydig budskapet er, ikke bare hva som er raskest for avsenderen.»
+S: Hvilken oppgave trenger mest medierikdom? || Å løse en uklar uenighet i teamet ~ Her trengs raske svar, stemme og ansikt. || Å dele tiden for neste møte ~ Det er enkelt og klart. || Å sende ut en ferdig rapport ~ Den kan leses alene.
+
+# o17|Del 6: Innleveringen|Fra teori til egen drøfting
+M: Begrep, eksempel, vurdering
+K: Hvorfor får to like lange oppgaver ulik karakter?
+H: En god innlevering forklarer en teori, bruker den på et eksempel og sier hva teorien ikke fanger opp. Å gjenfortelle boka er ikke nok.
+E: Svakt: «Støy er viktig.» Bedre: «E-posten hadde tre saker i seg. Det var støy, og derfor misforstod teamet fristen.»
+V: Sensor skal se at du kan bruke faget, ikke bare at du har lest det. Bruk viser forståelse.
+N: Hva er det? Hvor ser vi det? Hva mangler?
+5: Du kan si at en hammer er hard. Men å vise at den slår inn en spiker, er bedre.
+1: Å pugge regler i fotball er fint. Å vise hvorfor dommeren blåste i går, viser at du forstår dem.
+L+: Et eksempel viser at du har forstått. :: Du må velge noe som passer.
+L-: Jo flere teorier du nevner, jo bedre. :: Få teorier brukt godt er bedre enn mange nevnt.
+U: Å se en sak fra flere sider heter å ___.|drøfte|referere|kopiere
+U: Når du bruker andres tanker, må du oppgi ___.|kilden|prisen|datoen
+J: Velg en teori som passer > Forklar den kort > Bruk den på et eksempel > Si hva den ikke forklarer
+Q: Hva betyr å drøfte? || Å veie ulike sider mot hverandre ~ Og så si hva du mener og hvorfor. || Å gjengi det boka sier nøyaktig ~ Det er å referere. || Å skrive så langt som mulig ~ Lengden er ikke målet.
+Q: Hvorfor bør du skrive om svakheter ved teorien? || Det viser at du tenker selv ~ Ingen modell passer overalt. || Det gjør at du slipper å bruke den ~ Du skal fortsatt bruke den. || Det gjør oppgaven lengre ~ Det er ikke grunnen.
+Q: Hvilken setning viser best bruk av teori? || «Bare én fra salg satt i møtet, så produksjonen fikk vite om endringen for sent. Hun var broen.» ~ Begrepet forklarer noe som skjedde. || «Nettverk er veldig viktig i alle bedrifter, og ledere bør derfor alltid ha gode nettverk.» ~ Det er en generell påstand uten bruk. || «Granovetter skrev om svake bånd, og det er en kjent teori som er mye brukt i faget.» ~ Den nevner teorien, men bruker den ikke.
+F: Forklar hvordan du bruker en teori i en oppgave, med et eksempel. || Forklar teorien kort | Vis den i et konkret eksempel | Si hva den ikke fanger opp
+O: Problemstilling er spørsmålet oppgaven skal svare på. Metode er hvordan du fant svarene.
+D: Problemstilling → teori → funn → drøfting → konklusjon som svarer på problemstillingen
+T: Problemstillingen bør være smal nok til å svare på. | Hver teori du tar med, skal brukes i drøftingen. | Konklusjonen skal ikke ha nytt stoff.
+G: Ett eksempel beviser ikke en teori. Si at funnene gjelder dette tilfellet, og hva som kunne vært annerledes.
+X: «Funnene kan forstås i lys av teorien, men en alternativ forklaring er …»
+S: Hvilken problemstilling er best? || «Hvordan påvirker kanalvalg misforståelser i kundeservice hos bedrift X?» ~ Den er smal og kan undersøkes. || «Hvorfor er kommunikasjon viktig for alle bedrifter i verden?» ~ Den er for bred. || «Er kommunikasjonen i bedrift X god eller dårlig?» ~ Den gir et ja-nei-svar uten retning.

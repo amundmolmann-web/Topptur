@@ -1,0 +1,324 @@
+# t01|Del 1: Løse caser|Finn det egentlige problemet
+M: Spør riktig før du svarer
+K: Hva om du løser feil problem?
+H: Før du løser en case, må du finne ut hva som egentlig er problemet. Skriv det som ett klart spørsmål. På engelsk: problem definition.
+E: «Salget faller» er et symptom. Kanskje kundene er blitt færre, eller kjøper for mindre. Det er to ulike problemer.
+V: Løsningen passer bare hvis spørsmålet er riktig. Et vagt spørsmål gir et vagt svar.
+N: Feber er symptomet. Finn sykdommen.
+5: Bilen din ruller ikke. Er hjulet løst, eller står den fast i sanda? Du må se etter først.
+1: Du er trøtt på skolen. Sover du for lite, eller spiser du for dårlig? Du må vite grunnen før du gjør noe.
+L+: Det er lurt å finne årsaken før du velger løsning. :: Ellers kan du fikse feil ting.
+L-: Det første du ser, er alltid det egentlige problemet. :: Det kan være et symptom.
+U: Det du ser utenpå, er ofte et ___.|symptom|svar|mål
+U: Et godt spørsmål er klart og ___.|avgrenset|langt|hemmelig
+J: Du ser et symptom > Du spør hvorfor > Du finner årsaken > Du stiller ett klart spørsmål
+Q: Hva gjør du først i en case? || Finner ut hva problemet egentlig er ~ Alt annet bygger på det. || Lager lysbildene til presentasjonen ~ De kommer til slutt. || Velger den løsningen du liker best ~ Da vet du ikke om den passer.
+Q: Hvorfor bør spørsmålet være avgrenset? || Ellers rekker du ikke å svare ordentlig ~ Du må velge hva som er viktigst. || Ellers blir presentasjonen for kort ~ Den blir heller for lang. || Ellers får ikke gruppa lov til å svare ~ Det er ikke en regel.
+Q: Caset sier: «Hotellet tjener for lite.» Hvilket spørsmål er best? || Hvordan kan hotellet få flere gjester på hverdager det neste året? ~ Det er klart, avgrenset og kan måles. || Hvordan kan hotellet bli bedre på alt det driver med framover? ~ Det er for bredt. || Hvorfor er hotellbransjen så vanskelig å tjene penger i nå for tiden? ~ Det handler ikke om dette hotellet.
+F: Forklar forskjellen på et symptom og et problem, med et eksempel. || Symptomet er det du ser | Problemet er årsaken bak
+O: Scope er hva som er med, og hva som ikke er med. Et godt mål er konkret og kan måles.
+D: Situasjon → komplikasjon → spørsmål (situation, complication, question)
+T: Situasjon: det alle er enige om. | Komplikasjon: det som har endret seg. | Spørsmål: det dere skal svare på.
+G: Problemet kan endre seg når dere lærer mer. Sjekk spørsmålet igjen midt i arbeidet.
+X: “We define the core problem as …, and leave … out of scope.”
+S: Hva bør med i «out of scope»? || Det dere bevisst velger bort, og hvorfor ~ Da ser tilhørerne at det er gjennomtenkt. || Alt dere ikke rakk å gjøre ferdig ~ Det bør dere heller si som en begrensning. || Løsninger som koster for mye ~ De kan vurderes og avvises i analysen.
+
+# t02|Del 1: Løse caser|Del problemet i biter
+M: Et tre av mindre spørsmål
+K: Hvordan spiser du en elefant?
+H: Et problemtre (issue tree) deler et stort spørsmål i mindre biter. Bitene skal ikke overlappe, og de skal dekke alt.
+E: Hvorfor faller overskuddet? Enten er inntektene lavere, eller så er kostnadene høyere. De to dekker alt.
+V: Små spørsmål er lettere å svare på. Dekker bitene alt, overser du ikke årsaken.
+N: Ingen overlapp, ingen hull.
+5: Du skal rydde rommet. Først klær, så leker, så bøker. Da glemmer du ingenting.
+1: Laget taper. Er det angrepet eller forsvaret? Så deler du videre: skyter dere for lite, eller bommer dere?
+L+: Et stort problem blir lettere når du deler det opp. :: Du tar én bit om gangen.
+L-: Det gjør ingenting om bitene overlapper. :: Da gjør dere samme jobb to ganger.
+U: Bitene skal til sammen dekke ___.|alt|litt|halvparten
+U: Overskudd = inntekter minus ___.|kostnader|lån|kunder
+J: Start med det store spørsmålet > Del det i to eller tre biter > Del bitene igjen > Finn biten som forklarer mest
+Q: Hva er et problemtre? || Et spørsmål delt i mindre spørsmål ~ Det gir oversikt og fordeler arbeid. || En liste over alle løsninger ~ Løsninger kommer etterpå. || Et kart over hvem som leder ~ Det er et organisasjonskart.
+Q: Hvorfor skal bitene ikke overlappe? || Da teller dere ikke det samme to ganger ~ Og det er klart hvem som gjør hva. || Da blir treet penere å se på ~ Det er ikke hovedgrunnen. || Da trenger dere ikke å finne tall ~ Tall trengs fortsatt.
+Q: Hvilken deling av «kunder» er best? || Nye kunder og kunder vi hadde fra før ~ Ingen er i begge, og alle er med. || Unge kunder og kunder i Oslo ~ Noen er begge deler, og andre er ingen av dem. || Fornøyde kunder og store kunder ~ De overlapper.
+F: Del spørsmålet «hvorfor tjener kafeen mindre?» i to nivåer. || Inntekter eller kostnader | Inntekter: antall kunder eller kjøp per kunde
+O: MECE (mutually exclusive, collectively exhaustive) betyr uten overlapp og uten hull. En hypotese er en gjetning du kan teste.
+D: Overskudd = (kunder × kjøp per kunde) − (faste + variable kostnader)
+T: Start med en formel når du kan. Den er alltid uten hull. | Test den grenen som kan forklare mest først. | Kutt grener når tallene viser at de betyr lite.
+G: Perfekt deling finnes sjelden. Bruk ikke så lang tid på treet at dere ikke rekker analysen.
+X: “We structured the problem into three mutually exclusive drivers.”
+S: Salget falt 10 %. Antall kunder er likt. Hvor leter du videre? || I hvor mye hver kunde kjøper ~ Salg = kunder × kjøp per kunde. || I hvor mange nye kunder dere fikk ~ Kundetallet er likt. || I hvor høy husleia er blitt ~ Den påvirker kostnad, ikke salg.
+
+# t03|Del 2: Strategi|Fem krefter i en bransje
+M: Hvem presser prisen din?
+K: Hvorfor er noen bransjer vanskelige å tjene penger i?
+H: Porters fem krefter viser hvem som presser overskuddet: konkurrenter, nye bedrifter, andre løsninger, kunder og leverandører.
+E: En gatekjøkkenvogn har mange konkurrenter, og alle kan starte en ny. Da må prisen være lav.
+V: Har kunden mange valg, må du være billig. Har leverandøren få konkurrenter, kan den ta høy pris av deg.
+N: Rivaler, nye, erstatninger, kunder, leverandører.
+5: Er du den eneste som selger is på stranda, får du bra betalt. Kommer ti andre, må du senke prisen.
+1: Du selger armbånd. Alle i klassen begynner også. Nå må du selge billigere, eller lage noe spesielt.
+L+: Mange konkurrenter gjør det vanskeligere å ta høy pris. :: Kundene kan gå til andre.
+L-: Høy lønnsomhet i en bransje holder nye bedrifter unna. :: Den lokker dem til.
+U: En helt annen løsning på samme behov heter et ___.|substitutt|scenario|budsjett
+U: Det som gjør det vanskelig å starte, er en ___.|etableringshindring|avskrivning|gevinst
+J: Bransjen tjener godt > Nye bedrifter kommer inn > Kundene får flere valg > Prisen og overskuddet faller
+Q: Hva er et substitutt? || En annen løsning på samme behov ~ Tog kan erstatte fly. || En konkurrent med lik vare ~ Det er en rival. || En vare som er på tilbud ~ Pris er ikke poenget.
+Q: Hvorfor øker leverandørens makt når den er den eneste? || Du har ingen andre å kjøpe fra ~ Da kan den sette prisen. || Den har da lavest kostnader ~ Det vet vi ikke. || Den må da følge strengere lover ~ Det er ikke det modellen handler om.
+Q: Det er dyrt å bygge et mobilnett. Hvilken kraft blir svakere? || Trusselen fra nye bedrifter ~ Høy startkostnad er en hindring. || Rivaliseringen mellom dem som er der ~ De kan fortsatt slåss hardt. || Makten til leverandørene ~ Den påvirkes ikke direkte.
+F: Velg en bransje og forklar to av de fem kreftene. || Navngi kraften | Forklar hvordan den presser pris eller kostnad
+O: Industry rivalry, new entrants, substitutes, buyers og suppliers er de engelske navnene.
+D: Sterkere krefter → lavere pris eller høyere kostnader → lavere lønnsomhet i bransjen
+T: Modellen gjelder bransjen, ikke én bedrift. | Vurder hver kraft som svak, middels eller sterk, og si hvorfor. | Avslutt alltid med hva det betyr for caset.
+G: Modellen er et øyeblikksbilde. Den sier lite om samarbeid, digitale plattformer og om miljø og samfunn.
+X: “Overall, industry attractiveness is low because buyer power and rivalry are strong.”
+S: Kundene kan bytte strømselskap med to klikk. Hvilken kraft øker? || Kundenes makt ~ Lav byttekostnad gjør det lett å presse prisen. || Leverandørenes makt ~ Den gjelder dem selskapet kjøper fra. || Etableringshindringene ~ De gjelder nye bedrifter.
+
+# t04|Del 2: Strategi|Hva er dere ekstra gode på?
+M: Verdifullt, sjeldent, vanskelig å kopiere
+K: Hvorfor kan ikke alle bare kopiere den beste?
+H: En bedrift vinner over tid når den har noe som er nyttig, sjeldent og vanskelig å kopiere, og når den klarer å bruke det.
+E: En kaffebar har samme kaffe som alle andre. Men den har stamkunder og et sterkt fellesskap. Det tar år å kopiere.
+V: Kan konkurrentene kopiere det raskt, forsvinner forspranget. Det som tar tid å bygge, varer lenger.
+N: Nyttig? Sjeldent? Vanskelig å herme? Bruker vi det?
+5: Alle kan kjøpe samme ball. Men ingen kan bli like god som deg uten å øve lenge.
+1: En butikk kan kjøpe samme skilt som naboen på en dag. Den kan ikke kjøpe kunder som har stolt på den i ti år.
+L+: Et godt rykte tar lang tid å bygge. :: Derfor er det vanskelig å kopiere.
+L-: En ny kaffemaskin gir et varig forsprang. :: Alle kan kjøpe den samme.
+U: Et varig forsprang må være vanskelig å ___.|kopiere|selge|forklare
+U: Det bedriften har og kan, kalles ___.|ressurser|kunder|kostnader
+J: Bedriften har noe nyttig > Få andre har det > Det er vanskelig å kopiere > Forspranget varer
+Q: Hvilke spørsmål stiller VRIO? || Verdifullt, sjeldent, vanskelig å kopiere, godt brukt ~ Alle fire må være ja for et varig forsprang. || Billig, raskt, nytt, godt kjent blant kundene ~ Det er ikke denne modellen. || Kunder, konkurrenter, leverandører, nye bedrifter ~ Det ligner på de fem kreftene.
+Q: Hvorfor er ikke «verdifullt» nok? || Har alle det, gir det ikke noe forsprang ~ Da er dere bare like gode. || Verdifulle ting er alltid for dyre ~ Pris er ikke poenget. || Kundene bryr seg ikke om verdi ~ Det gjør de.
+Q: En klesbedrift har et returnettverk det tok ti år å bygge. Ingen andre har det, og det brukes hver dag. Hva er det? || Et varig konkurransefortrinn ~ Ja på alle fire spørsmål. || Et kortvarig fortrinn ~ Det ville det vært hvis det var lett å kopiere. || Likt med konkurrentene ~ Ingen andre har det.
+F: Finn en ressurs i en bedrift du kjenner, og test den med de fire spørsmålene. || Gå gjennom verdi, sjeldenhet og kopiering | Konkluder med hvor lenge forspranget varer
+O: VRIO står for valuable, rare, inimitable og organized. Ressursbasert syn ser på hva som finnes inni bedriften.
+D: Verdi → sjelden → vanskelig å kopiere → organisert = varig konkurransefortrinn
+T: Bare verdi: likt med andre. | Verdi og sjelden: kortvarig fortrinn. | Mangler organisering: fortrinnet blir ikke brukt.
+G: Det som er en styrke i dag, kan bli en byrde når markedet endrer seg.
+X: “This capability is valuable and rare, but easily imitated, so the advantage is likely temporary.”
+S: En bedrift eier et unikt patent, men bruker det ikke. Hva mangler? || Organisering ~ Ressursen er der, men blir ikke utnyttet. || Sjeldenhet ~ Patentet er unikt. || Beskyttelse mot kopiering ~ Det er det patentet gir.
+
+# t05|Del 2: Strategi|Velg hvordan dere vil vinne
+M: Billigst, annerledes eller for noen få
+K: Kan du være både billigst og best?
+H: En bedrift kan vinne ved å være billigst, ved å være spesiell, eller ved å være best for en liten gruppe. Den må velge.
+E: Lavprisbutikken har få varer og enkle hyller. Delikatessen har dyr ost og god hjelp. Begge kan tjene penger.
+V: Å være billigst krever kutt. Å være spesiell koster penger. Prøver du begge halvveis, vinner andre på begge.
+N: Ikke bli stående midt i veien.
+5: Én bod selger billig saft. En annen selger regnbuesaft med pynt. Folk går til den de liker best.
+1: Du kan være rask eller tegne pent. Prøver du begge samtidig, blir det kanskje verken raskt eller pent.
+L+: Ulike kunder vil ha ulike ting. :: Noen vil ha billig, andre vil ha spesielt.
+L-: Den billigste bedriften tjener alltid mest. :: Bare hvis kostnadene også er lavest.
+U: Å være spesiell for kunden heter ___.|differensiering|kostnadsledelse|avskrivning
+U: Å satse på en liten gruppe heter ___.|fokus|vekst|risiko
+J: Bedriften velger å være billigst > Den kutter alt som ikke trengs > Kostnadene faller > Den kan ha lav pris og likevel tjene
+Q: Hva er differensiering? || Å tilby noe kundene vil betale mer for ~ Det kan være kvalitet, design eller bærekraft. || Å ha den laveste prisen i markedet ~ Det er kostnadsledelse. || Å selge mange helt ulike produkter ~ Det handler om bredde, ikke posisjon.
+Q: Hvorfor er det farlig å stå midt i mellom? || Andre er billigere, og andre er mer spesielle ~ Kundene har ingen grunn til å velge deg. || Myndighetene krever at du velger én strategi ~ Det gjør de ikke. || Du får da for mange kunder å betjene ~ Problemet er for få.
+Q: Et klesmerke bruker dyr, resirkulert ull og tar høy pris. Kundene betaler gjerne. Hva er strategien? || Differensiering ~ Kundene betaler mer for noe spesielt. || Kostnadsledelse ~ Ulla er dyr og prisen er høy. || Midt i mellom ~ Valget er tydelig.
+F: Forklar hvorfor en bedrift må velge posisjon. || Lav kostnad og høy særpreg krever ulike valg | Står du midt i mellom, vinner andre
+O: Verdiløfte (value proposition) er hvorfor kunden skal velge deg. Posisjonering er plassen du har i kundens hode.
+D: Verdi skapt = kundens betalingsvilje − kostnad
+T: Kostnadsledelse: samme verdi, lavere kostnad. | Differensiering: høyere betalingsvilje enn kostnadsøkningen. | Fokus: det samme, men for en smal gruppe.
+G: Noen bedrifter klarer begge deler, særlig med ny teknologi. Da må de vise hvordan.
+X: “We recommend a differentiation strategy, as customers’ willingness to pay exceeds the added cost.”
+S: Grønn emballasje koster 4 kr mer. Kundene vil betale 3 kr mer. Hva skjer med verdien per vare? || Den faller med 1 kr ~ +3 i betalingsvilje, −4 i kostnad. || Den øker med 3 kr ~ Du glemte kostnaden. || Den øker med 7 kr ~ Kostnaden skal trekkes fra.
+
+# t06|Del 2: Strategi|Utforske og utnytte
+M: Tjene nå og finne nytt
+K: Hvordan holder du deg i live om ti år?
+H: Å utnytte er å gjøre det dere kan, enda bedre. Å utforske er å prøve noe nytt. En bedrift trenger begge.
+E: Et oljeselskap tjener på olje i dag. Samtidig prøver det havvind. Det første gir penger nå, det andre kan gi penger senere.
+V: Bare utnytting virker til verden endrer seg. Bare utforsking gir ingen penger å leve av i mellomtida.
+N: En fot på bakken, en fot fram.
+5: Du leker med lekene du kjenner. Men prøver du aldri en ny, vet du ikke om den er gøyere.
+1: Du øver på sangen du kan, til konserten i morgen. Du bør også lære en ny til neste konsert.
+L+: En bedrift som aldri prøver noe nytt, kan bli utdatert. :: Kunder og teknologi endrer seg.
+L-: Nye ideer tjener alltid penger med en gang. :: Mange tar tid eller mislykkes.
+U: Å gjøre det du kan, enda bedre, heter å ___.|utnytte|utforske|avvikle
+U: Å prøve noe helt nytt heter å ___.|utforske|utnytte|kopiere
+J: Bedriften tjener godt på det gamle > Den slutter å prøve nytt > Markedet endrer seg > Bedriften henger etter
+Q: Hva er forskjellen? || Utnytte forbedrer det gamle, utforske finner nytt ~ Exploit og explore på engelsk. || Utnytte er ulovlig, utforske er lovlig ~ Ordet betyr her bare å bruke godt. || Utnytte er for små, utforske er for store ~ Alle størrelser gjør begge.
+Q: Hvorfor velger bedrifter ofte for lite utforsking? || Gevinsten er usikker og kommer sent ~ Forbedring gir raske og sikre resultater. || Det er forbudt å bruke penger på ideer ~ Det er lov. || Ansatte liker aldri å lære noe nytt ~ Det stemmer ikke generelt.
+Q: Sjefen kutter alle forsøk for å øke årets overskudd. Hva er risikoen? || Bedriften mangler noe nytt når markedet snur ~ Den ofrer framtida for i dag. || Bedriften taper penger allerede i år ~ Kuttet øker overskuddet i år. || Bedriften får for mange nye produkter ~ Den får færre.
+F: Forklar hvorfor en bedrift trenger både å utnytte og utforske. || Utnytting gir penger nå | Utforsking gir noe å leve av senere
+O: Å klare begge samtidig kalles ambidexterity, som betyr å være like god med begge hender.
+D: Exploration (nytt, usikkert, langsiktig) + exploitation (kjent, sikkert, kortsiktig) = tilpasning over tid
+T: Egen enhet for det nye kan beskytte det mot kortsiktige krav. | Ledelsen må likevel dele ressurser mellom dem. | Mål dem ulikt: læring for det nye, effektivitet for det gamle.
+G: Det er vanskelig å vite riktig fordeling. Små bedrifter har ofte ikke råd til begge samtidig.
+X: “The firm over-invests in exploitation and risks a competency trap.”
+S: Hvorfor bør et nytt prosjekt ikke måles på overskudd første år? || Det måler læring dårlig og dreper gode ideer tidlig ~ Nye prosjekter trenger egne mål. || Overskudd er aldri viktig for en bedrift ~ Det er viktig, men ikke som første mål her. || Nye prosjekter har aldri noen kostnader ~ De har ofte mye kostnader.
+
+# t07|Del 3: Bærekraft i praksis|Dobbel vesentlighet
+M: Påvirkning går begge veier
+K: Hva må en bedrift rapportere om?
+H: En bedrift påvirker verden, og verden påvirker bedriften. Dobbel vesentlighet betyr at du ser på begge når du finner ut hva som er viktig.
+E: En drikkefabrikk bruker mye vann. Det påvirker bygda. Blir det tørke, stopper fabrikken. Det påvirker bedriften.
+V: Ser du bare på egen lommebok, overser du skade på andre. Ser du bare på skaden, overser du risiko for bedriften.
+N: Ut til verden, inn til bedriften.
+5: Kaster du søppel i bekken, blir bekken skitten. Blir bekken skitten, kan du ikke bade der.
+1: Bråker du mye, plager du naboen. Blir naboen sur, får du kanskje ikke låne ballen. Det går begge veier.
+L+: Naturen kan påvirke hvor mye en bedrift tjener. :: Tørke, flom og varme kan stoppe driften.
+L-: Bare det som koster bedriften penger, er viktig å se på. :: Skade på folk og natur teller også.
+U: Dobbel vesentlighet ser på påvirkning ___ veier.|begge|ingen|tre
+U: Risiko for bedriftens penger er ___ vesentlighet.|finansiell|sosial|enkel
+J: Bedriften bruker mye vann > Bygda får mindre vann > Myndighetene setter grenser > Bedriften må endre driften
+Q: Hva er dobbel vesentlighet? || Påvirkning på verden og på bedriften ~ Ett av dem er nok til at temaet er viktig. || At alt må sjekkes av to revisorer ~ Det handler ikke om kontroll. || At bedriften rapporterer to ganger i året ~ Det handler ikke om hvor ofte.
+Q: Hvorfor skal et tema med uten at det koster bedriften noe nå? || Det kan skade folk eller natur ~ Da er det vesentlig gjennom påvirkningen. || Det gjør rapporten lengre ~ Målet er det viktigste, ikke lengden. || Det er alltid bra for salget ~ Det er ikke grunnen.
+Q: En klesbedrift har dårlige arbeidsforhold hos en leverandør. Ingen kunder har merket det. Er det vesentlig? || Ja, for det påvirker arbeiderne ~ Påvirkningen er nok i seg selv. || Nei, for det skjer hos en leverandør ~ Verdikjeden er også med. || Nei, for bedriften taper ikke penger ennå ~ Det er bare den ene siden.
+F: Forklar de to sidene av dobbel vesentlighet med ett eksempel. || Innenfra og ut: bedriftens påvirkning på verden | Utenfra og inn: verdens påvirkning på bedriften
+O: CSRD er EU-regelen om bærekraftsrapportering. ESRS er standardene som sier hva som skal med. Regelen ble gjort smalere i 2026, så langt færre bedrifter må følge den.
+D: Vesentlig tema = vesentlig påvirkning ELLER vesentlig finansiell risiko eller mulighet
+T: Impact materiality: innenfra og ut. | Financial materiality: utenfra og inn. | I EU gjelder kravet nå bedrifter med over 1000 ansatte og over 450 mill. euro i omsetning.
+G: Vurderingen bygger på skjønn. Bedriften velger selv hvem den spør, og kan havne på det som er behagelig. Reglene endres ofte, så sjekk siste versjon.
+X: “Under double materiality, a topic is material if either the impact or the financial perspective is met.”
+S: Hvem kan bruke tankegangen selv om loven ikke krever det? || Alle bedrifter som vil finne sine viktigste temaer ~ Den er nyttig i en case også for små. || Bare børsnoterte bedrifter i EU ~ Metoden er ikke forbudt for andre. || Ingen, for regelen er fjernet ~ Den er smalere, ikke borte.
+
+# t08|Del 3: Bærekraft i praksis|Klimaregnskap i tre deler
+M: Egne, kjøpt energi, alt annet
+K: Hvor er det meste av utslippet ditt?
+H: Utslipp deles i tre. Scope 1 er det du slipper ut selv. Scope 2 er fra energien du kjøper. Scope 3 er resten av kjeden.
+E: En pizzabedrift: egne bensinbiler er scope 1. Strømmen er scope 2. Osten fra gården er scope 3.
+V: Mye av utslippet skjer hos andre, men skjer på grunn av deg. Ser du bare på egen skorstein, går du glipp av det meste.
+N: 1: min bil. 2: min strøm. 3: resten.
+5: Når du spiser brød, har noen kjørt traktor, og noen har bakt. Det er mange som har hjulpet til.
+1: Genseren din ble laget i en fabrikk langt borte. Utslippet skjedde der, men den ble laget for å bli solgt til deg.
+L+: Bensin i bedriftens egen bil er bedriftens eget utslipp. :: Det er scope 1.
+L-: Varene bedriften kjøper, har ikke noe utslipp. :: Det skjedde hos leverandøren. Det er scope 3.
+U: Utslipp fra kjøpt strøm er scope ___.|2|1|3
+U: Utslipp hos leverandører er scope ___.|3|1|2
+J: Bonden lager ost > Osten kjøres til pizzeriaen > Utslippet skjer hos andre > Det teller likevel i scope 3
+Q: Hva er scope 3? || Utslipp ellers i verdikjeden ~ Både før og etter bedriften selv. || Utslipp fra strømmen du kjøper ~ Det er scope 2. || Utslipp fra egne kjøretøy ~ Det er scope 1.
+Q: Hvorfor er scope 3 vanskelig å måle? || Tallene ligger hos andre bedrifter ~ Du må spørre eller anslå. || Det er alltid veldig små tall ~ Det er ofte størst. || Det er hemmelig etter loven ~ Det er det ikke.
+Q: Et transportfirma bytter fra diesel til elbiler. Hva skjer? || Scope 1 faller, scope 2 øker litt ~ Diesel forsvinner, og strøm kommer inn. || Alt utslipp forsvinner helt ~ Strøm og produksjon av biler gir også utslipp. || Bare scope 3 endrer seg ~ Egne biler er scope 1.
+F: Plasser tre utslipp fra en bedrift du kjenner i riktig scope. || Egne utslipp i 1 | Kjøpt energi i 2 | Leverandører og kunder i 3
+O: CO₂-ekvivalenter gjør ulike klimagasser om til samme enhet. GHG-protokollen er standarden bak de tre delene.
+D: Utslipp = aktivitet × utslippsfaktor
+T: Aktivitet: for eksempel liter diesel eller kWh. | Utslippsfaktor: kg CO₂e per enhet. | Oppstrøms er før bedriften, nedstrøms er etter.
+G: Scope 3 hos deg er scope 1 hos en annen. Legger du sammen alle bedrifter, teller du dobbelt.
+X: “Most of the footprint sits in Scope 3, so supplier engagement is the main lever.”
+S: En bedrift setter ut all kjøring til et annet firma. Scope 1 faller. Hva er det faktiske utslippet? || Omtrent det samme, flyttet til scope 3 ~ Kjøringen skjer fortsatt. || Lavere, for scope 1 har falt ~ Bare plasseringen er endret. || Null, for bilene er solgt ~ Noen kjører fortsatt.
+
+# t09|Del 3: Bærekraft i praksis|Grønnvasking
+M: Å virke grønnere enn du er
+K: Hvordan ser du at noen pynter på sannheten?
+H: Grønnvasking er når en bedrift får det til å se ut som den er mer miljøvennlig enn den er.
+E: «Laget med naturlige materialer» står det på posen. Men bare 5 % er resirkulert, og resten er vanlig plast.
+V: Kunder vil handle grønt, men kan ikke sjekke alt. Da er det fristende å pynte på ordene.
+N: Hva, hvor mye, og sammenlignet med hva?
+5: Du tar opp ett papir og sier at du har ryddet hele rommet. Det er ikke helt sant.
+1: En bedrift planter ti trær og kjører tusen lastebiler. I reklamen viser den bare trærne.
+L+: En miljøpåstand bør kunne bevises. :: Ellers er den bare ord.
+L-: Grønn farge på pakken betyr at varen er miljøvennlig. :: Farge er ikke bevis.
+U: En ærlig påstand er konkret og kan ___.|bevises|gjemmes|sies fort
+U: Å vise fram én liten god ting og skjule resten heter ___.|grønnvasking|gjenbruk|sparing
+J: Kundene vil ha grønne varer > Bedriften pynter på ordene > Noen avslører det > Tilliten forsvinner
+Q: Hva er grønnvasking? || Å virke mer miljøvennlig enn du er ~ Det kan skje med ord, bilder eller utelatelser. || Å vaske klær med lite vann ~ Det er en god vane, men noe annet. || Å selge varer som er dyre og grønne ~ Det er ikke galt hvis det stemmer.
+Q: Hvorfor skader det også ærlige bedrifter? || Kundene slutter å stole på alle ~ Da blir det vanskeligere å skille seg ut. || De må betale boten til de andre ~ Det må de ikke. || De får ikke lov til å reklamere ~ Det får de.
+Q: Hvilken påstand er best? || «40 % mindre CO₂ per pose enn vår pose fra 2022, målt av X» ~ Konkret, sammenlignet og kan sjekkes. || «Vår mest miljøvennlige pose noen gang, laget med omtanke» ~ Sammenlignet med hva? || «Hundre prosent grønn og helt trygg for hele planeten» ~ Ingen vare er uten påvirkning.
+F: Forklar hvordan du sjekker om en miljøpåstand er ærlig. || Er den konkret og målbar? | Hva er den sammenlignet med, og hva er utelatt?
+O: Greenhushing er det motsatte: at bedrifter tier om miljøarbeid av frykt for kritikk.
+D: Troverdig påstand = konkret + sammenligning + bevis + hele livsløpet
+T: Vag påstand: «grønn» uten forklaring. | Skjult ulempe: én god side skjuler flere dårlige. | I Norge må miljøpåstander i reklame kunne dokumenteres etter markedsføringsloven.
+G: Grensa er ikke alltid klar. En bedrift kan mene det godt og likevel si for mye.
+X: “The claim is vague and lacks a baseline, which exposes the firm to greenwashing risk.”
+S: En bedrift kutter 50 % utslipp fra kontoret, som er 1 % av totalen, og reklamerer med «halvert utslipp». Hva er feil? || Den skjuler hva tallet gjelder ~ Totalen falt med 0,5 %. || Den burde ventet til neste år ~ Tidspunktet er ikke problemet. || Tallet 50 % er regnet feil ~ Tallet stemmer for kontoret.
+
+# t10|Del 3: Bærekraft i praksis|Når det lønner seg å gjøre godt
+M: Verdi for både samfunn og bedrift
+K: Må du velge mellom å tjene penger og å være snill?
+H: Felles verdi betyr å løse et problem i samfunnet på en måte som også gir overskudd. Da henger godt og lønnsomt sammen.
+E: En matkjede selger mat med kort dato billig. Mindre mat blir kastet, kundene sparer, og butikken får penger for varer den ellers kastet.
+V: Tjener bedriften på det, kan den fortsette og gjøre mer av det. En gave tar slutt når pengene gjør det.
+N: Vinn for deg, vinn for andre.
+5: Du plukker flasker. Parken blir ren, og du får pant.
+1: Naboene trenger hjelp med snømåking. Du får betalt, og de kommer seg ut. Begge har det bedre.
+L+: Mindre sløsing kan spare både penger og natur. :: Da vinner begge.
+L-: Alt som er bra for samfunnet, er lønnsomt. :: Noen ganger koster det mer enn det gir.
+U: Felles verdi gir nytte for både samfunn og ___.|bedrift|konkurrent|bank
+U: Å gi bort penger uten å endre driften er ___.|veldedighet|strategi|differensiering
+J: Samfunnet har et problem > Bedriften lager en løsning > Folk betaler for den > Bedriften kan hjelpe flere
+Q: Hva er felles verdi? || En løsning som gir både overskudd og nytte ~ De to forsterker hverandre. || En gave bedriften gir til et godt formål ~ Det er veldedighet. || En pris som er lik for alle kunder ~ Det handler ikke om pris.
+Q: Hvorfor kan felles verdi vare lenger enn gaver? || Den betaler for seg selv ~ Bedriften har grunn til å fortsette. || Den krever ingen penger i starten ~ Det gjør den ofte. || Den er bestemt av en egen lov ~ Det er den ikke.
+Q: Hva er best eksempel? || Et møbelfirma leier ut møbler og pusser dem opp til neste kunde ~ Mindre avfall og ny inntekt. || Et møbelfirma gir ti stoler til en skole én gang i året ~ Fint, men en gave. || Et møbelfirma setter opp prisen på alle stolene sine ~ Det gir ikke samfunnet noe.
+F: Lag et eget eksempel på felles verdi. || Nevn problemet i samfunnet | Vis hvordan bedriften tjener på å løse det
+O: Porter og Kramer kalte det Creating Shared Value (CSV). CSR er bedriftens samfunnsansvar, ofte ved siden av driften.
+D: Felles verdi = nye produkter for udekkede behov + mer effektiv verdikjede + sterkere lokalmiljø
+T: Spør hvem som betaler, og hvorfor. | Vis både nytten og regnestykket. | Si hvem som taper på løsningen.
+G: Kritikere sier at modellen overser ekte konflikter. Noen ganger må bedriften velge mellom overskudd og samfunn.
+X: “The initiative creates shared value, but the trade-off for … should be addressed.”
+S: Hva er den beste kritikken av felles verdi? || Den gjemmer bort saker der godt og lønnsomt spriker ~ Da hjelper ikke modellen deg å velge. || Den er bare laget for ideelle organisasjoner ~ Den er laget for bedrifter. || Den sier at bedrifter aldri bør tjene penger ~ Den sier det motsatte.
+
+# t11|Del 4: Anbefaling og team|Si svaret først
+M: Anbefaling, grunner, bevis
+K: Hva hvis du bare får ett minutt?
+H: Start med anbefalingen din. Gi så to eller tre grunner. Vis bevis til slutt. Da vet alle hva du mener fra start.
+E: «Vi anbefaler å leie ut verktøy. Kundene vil ha det, det gir 2 mill., og det kutter avfall.» Så viser du tallene.
+V: Folk som hører på, leter etter poenget. Får de det først, forstår de hvorfor du viser hvert tall.
+N: Svar. Hvorfor. Bevis.
+5: Si «jeg vil ha is» først. Så kan du si at det er varmt. Da skjønner mamma hva du vil.
+1: Du vil ha en hund. Si det først. Gi så tre gode grunner. Ikke begynn med hundens historie.
+L+: Det er lettere å følge med når du vet hva poenget er. :: Da vet du hva du skal lytte etter.
+L-: Du bør spare anbefalingen til aller siste lysbilde. :: Da vet ingen hvorfor de hører på.
+U: Start med ___.|anbefalingen|bakgrunnen|vedleggene
+U: Hver grunn trenger ___.|bevis|humor|farge
+J: Si hva dere anbefaler > Gi tre grunner > Vis bevis for hver > Si hva som skal gjøres først
+Q: Hva kommer først i en god presentasjon? || Anbefalingen ~ Så grunner og bevis. || Alle tallene dere fant ~ Tall uten poeng er vanskelige å følge. || Historien om gruppearbeidet ~ Den trenger ikke tilhørerne.
+Q: Hvorfor bør dere også si hva som kan gå galt? || Det viser at dere har tenkt gjennom det ~ Og hva dere gjør hvis det skjer. || Det gjør at ingen stiller spørsmål ~ De kan fortsatt spørre. || Det gjør anbefalingen mindre viktig ~ Det gjør den mer troverdig.
+Q: Hvilken overskrift er best på et lysbilde? || «Utleie gir 2 mill. mer i året enn salg» ~ Den sier poenget. || «Økonomisk analyse av alternativene» ~ Den sier bare hva temaet er. || «Tall og figurer fra gruppas arbeid» ~ Den sier ingenting om funnet.
+F: Lag en kort anbefaling med svar, to grunner og en risiko. || Anbefalingen kommer først | To grunner med bevis og én risiko med tiltak
+O: Pyramideprinsippet er å starte med svaret og bygge nedover. Executive summary er hele saken på én side.
+D: Anbefaling → 2–3 grunner → bevis → risiko og tiltak → første steg
+T: Bruk en setning som overskrift på hvert lysbilde. | Bare overskriftene skal kunne leses som en historie. | Si hvem som gjør hva, og når.
+G: Er tilhørerne imot forslaget, kan det være klokt å bli enige om problemet først.
+X: “We recommend … for three reasons. The main risk is …, which we mitigate by …”
+S: Noen spør: «Hvorfor ikke alternativ B?» Hva er det beste svaret? || Vise hva B scoret lavere på, og når B ville vært best ~ Det viser at dere har vurdert det rettferdig. || Si at gruppa stemte og valgte A med flertall ~ Det er ikke en faglig grunn. || Si at dere ikke rakk å se på B ~ Da er grunnlaget svakt.
+
+# t12|Del 4: Anbefaling og team|En gruppe som virker
+M: Avtal roller før dere starter
+K: Hvorfor gjør én ofte hele jobben?
+H: Gruppa fungerer bedre når dere tidlig avtaler mål, roller, frister og hva dere gjør når noen ikke leverer.
+E: Fire studenter skriver hver sin del. Ingen har ansvar for helheten. Natta før passer ikke delene sammen.
+V: Er ansvaret uklart, tror alle at noen andre gjør det. Er det avtalt, er det lettere å si fra tidlig.
+N: Hvem gjør hva til når?
+5: Skal dere bygge et tårn, må én hente klosser og én bygge. Ellers henter alle, og ingen bygger.
+1: Skriv en liste: Ali finner tall til tirsdag, Ida lager bilder til onsdag. Da vet alle hva de skal.
+L+: Klare frister gjør det lettere å samarbeide. :: Alle vet når ting skal være ferdig.
+L-: Uenighet i en gruppe er alltid et dårlig tegn. :: Uenighet om saken kan gi bedre svar.
+U: En avtale om hvordan gruppa jobber, heter en ___.|gruppekontrakt|faktura|rapport
+U: Når noen gjør mindre fordi andre gjør jobben, heter det sosial ___.|loffing|kapital|læring
+J: Dere avtaler roller > Noen kommer etter > Det blir sett tidlig > Dere hjelper før det er for sent
+Q: Hva bør være med i en gruppekontrakt? || Mål, roller, frister og hva som skjer ved problemer ~ Da er det lettere å si fra. || Navn, adresse, fødselsdato og bilde av alle ~ Det hjelper ikke samarbeidet. || Hvem som fortjener den beste karakteren ~ Det skaper heller konflikt.
+Q: Hvorfor er uenighet om saken nyttig? || Den får fram svakheter i løsningen ~ Så lenge det ikke blir personlig. || Den gjør at arbeidet går fortere ~ Den kan ta mer tid. || Den gjør at én kan bestemme alt ~ Det er ikke målet.
+Q: Per har ikke levert på to uker. Hva gjør dere først? || Snakker med ham om hva som har skjedd, og avtaler ny frist ~ Kanskje det finnes en grunn dere kan løse. || Gjør hele jobben hans uten å si noe ~ Problemet fortsetter. || Klager til foreleseren før dere har snakket med ham ~ Det bør komme senere.
+F: Forklar to ting som gjør at en gruppe virker bedre. || Klare roller og frister | Å si fra tidlig, om sak og ikke person
+O: Tuckman beskrev faser i en gruppe: forming, storming, norming og performing. De fleste grupper krangler litt før de fungerer.
+D: Forming → storming → norming → performing
+T: Forming: høflig og usikkert. | Storming: uenighet om mål og roller. | Norming: felles regler. | Performing: godt samarbeid.
+G: Ikke alle grupper følger stegene i rekkefølge. Nye frister eller nye folk kan sende dere tilbake.
+X: “We separated task conflict from relationship conflict and agreed on decision rules early.”
+S: Gruppa krangler om hvem som bestemmer i uke to. Hva betyr det i Tuckmans modell? || Den er i storming, og trenger klare avtaler ~ Det er vanlig og kan løses. || Den er i performing, og fungerer godt ~ Da er roller avklart. || Den har mislyktes, og bør deles ~ Uenighet er en vanlig fase.
+
+# t13|Del 4: Anbefaling og team|Tall som bevis
+M: Vis hvor sikkert det er
+K: Når kan du stole på et tall?
+H: Et tall er et godt bevis når du vet hvor det kommer fra, hva det måler, og hva det sammenlignes med.
+E: «Salget økte 100 %» høres bra ut. Men det gikk fra 2 til 4 biler. Da er tallet sant, men lite verdt.
+V: Uten sammenligning vet du ikke om et tall er stort eller lite. Uten kilde kan ingen sjekke det.
+N: Hvor fra? Av hva? Mot hva?
+5: «Jeg har mange biler» sier litt. «Jeg har ti, og du har to» sier mer.
+1: «Ni av ti liker safta» høres bra ut. Men spurte du bare ti venner, er det ikke et sterkt bevis.
+L+: Et tall trenger noe å sammenlignes med. :: Ellers vet du ikke om det er mye.
+L-: Når to ting skjer samtidig, må den ene være årsaken. :: De kan ha en felles årsak, eller være tilfeldige.
+U: At to ting skjer sammen, kalles ___.|samvariasjon|årsak|bevis
+U: Har du ikke et tall, kan du gjøre et ___.|anslag|kjøp|løfte
+J: Du finner et tall > Du sjekker kilden > Du sammenligner det > Du sier hva det betyr for valget
+Q: Hva bør du alltid si om et tall? || Hvor det kommer fra, og hva det er sammenlignet med ~ Da kan andre vurdere det. || Hvor lang tid det tok dere å finne det ~ Det er ikke viktig for beviset. || At det er helt sikkert, uansett kilde ~ Nesten ingen tall er helt sikre.
+Q: Hvorfor bør dere vise forutsetningene i et anslag? || Da kan andre se hva svaret bygger på ~ Og prøve andre tall. || Da slipper dere å regne det ut ~ Dere må fortsatt regne. || Da ser anslaget mer nøyaktig ut ~ Målet er ærlighet, ikke pynt.
+Q: 1000 kunder i måneden, 20 % vil trolig leie, og leie gir 150 kr. Hva er inntekten per måned? || 30 000 kr ~ 1000 × 0,2 × 150. || 150 000 kr ~ Da har du regnet at alle leier. || 200 kr ~ Det er antall kunder som leier, ikke kroner.
+F: Forklar hvordan du sjekker om et tall er et godt bevis. || Se på kilden og hva som er målt | Sammenlign med noe
+O: Et utvalg er dem du har spurt. Back-of-the-envelope er et raskt anslag med enkle tall.
+D: Markedsanslag = antall kunder × andel som kjøper × pris × antall kjøp
+T: Bruk runde tall, og si at de er anslag. | Vis lav, middels og høy variant. | Sjekk om svaret er rimelig mot noe kjent.
+G: Nøyaktige tall kan gi falsk trygghet. 31 427 kr er ikke sikrere enn 30 000 kr hvis forutsetningene er gjettet.
+X: “Our estimate relies on a 20% adoption rate; at 10% the recommendation still holds.”
+S: Investeringen koster 25 000 kr i måneden. Leie gir 30 000 kr ved 20 % av kundene. Hvor stor andel trengs for å gå i null? || Omtrent 17 % ~ 25 000 / 150 / 1000 = 16,7 %. || Omtrent 20 % ~ Da er dere allerede i pluss. || Omtrent 83 % ~ Det er 25 av 30, ikke andelen kunder.

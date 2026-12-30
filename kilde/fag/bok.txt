@@ -1,0 +1,574 @@
+# b01|Del 1: Budsjett og pris|Resultatbudsjett
+M: Plan for inntekter og kostnader
+K: Hvordan vet du om neste år går i pluss?
+H: Et resultatbudsjett er en plan for inntekter og kostnader i en periode. Inntekter minus kostnader gir overskudd eller underskudd.
+E: Kiosken tror den selger for 100 000 kr. Varene koster 60 000 kr og husleia 30 000 kr. Planen viser 10 000 kr i overskudd.
+V: Du kan rette opp en dårlig plan før året starter. Etterpå er pengene brukt.
+N: Tenk «hva tjener vi, og hva koster det?»
+5: Du vil selge saft. Først gjetter du hvor mye du får, og hvor mye safta koster. Da vet du om det blir penger igjen.
+1: Du tror du selger 20 glass til 10 kr. Det er 200 kr. Safta koster 120 kr. Da blir det 80 kr igjen, hvis gjetningen stemmer.
+L+: Husleie er en kostnad i resultatbudsjettet. :: Bedriften må betale den for å drive.
+L-: Overskudd er det samme som alt du selger for. :: Du må trekke fra kostnadene først.
+U: Inntekter minus ___ gir overskudd.|kostnader|lån|kunder
+U: Et budsjett er en ___ for framtida.|plan|fasit|regning
+J: Gjett hvor mye dere selger > Regn ut inntekten > Trekk fra kostnadene > Da ser du overskuddet
+Q: Hva viser et resultatbudsjett? || Planlagte inntekter og kostnader ~ Det er en plan for hva dere tjener og hva det koster. || Planlagte penger på bankkontoen ~ Det er likviditetsbudsjettet. || Planlagte eiendeler og gjeld ~ Det er balansebudsjettet.
+Q: Hvorfor er avskrivning med i resultatbudsjettet? || Fordi maskinen blir brukt opp litt hvert år ~ Kostnaden fordeles på årene maskinen brukes. || Fordi maskinen betales på nytt hvert år ~ Den ble betalt da den ble kjøpt. || Fordi banken krever inn penger hvert år ~ Det er renter og avdrag, ikke avskrivning.
+Q: En bedrift tar opp et lån på 500 000 kr. Hva skjer med inntektene i resultatbudsjettet? || Ingenting, for et lån er ikke en inntekt ~ Pengene skal betales tilbake. Bare rentene er en kostnad. || De øker med 500 000 kr, for pengene kom inn ~ Penger inn er ikke alltid inntekt. || De faller med 500 000 kr, for gjelda ble større ~ Gjeld hører hjemme i balansen.
+F: Forklar hva et resultatbudsjett er, og hvorfor et lån ikke er med som inntekt. || Inntekter minus kostnader i en periode | Et lån skal betales tilbake og er derfor ikke inntekt
+O: Dekningsbidrag er salg minus variable kostnader. Variable kostnader øker når du selger mer. Faste kostnader er like uansett.
+D: Resultat = salgsinntekt − variable kostnader − faste kostnader − avskrivninger − renter
+T: Salgsinntekt = pris × antall. | Variable kostnader følger antallet, for eksempel varekjøp. | Avdrag på lån er ikke med, for det er tilbakebetaling, ikke kostnad.
+G: Budsjettet er bare så godt som gjetningen om salget. Prøv alltid et dårligere tall også.
+X: «Avdrag påvirker likviditeten, men ikke resultatet. Renter påvirker begge.»
+S: En bedrift betaler 40 000 kr i avdrag og 10 000 kr i renter. Hvor mye synker resultatet før skatt? || 10 000 kr, bare rentene ~ Avdrag er tilbakebetaling av lån, ikke en kostnad. || 50 000 kr, renter og avdrag ~ Det er det som går ut av kontoen, ikke kostnaden. || 40 000 kr, bare avdraget ~ Det er motsatt: rentene er kostnaden.
+
+# b02|Del 1: Budsjett og pris|Likviditetsbudsjett
+M: Plan for penger inn og ut
+K: Har vi penger på kontoen når lønna skal betales?
+H: Et likviditetsbudsjett er en plan for når penger kommer inn og går ut. Det viser hvor mye som står på kontoen hver måned.
+E: Du starter med 20 000 kr. I januar kommer det inn 50 000 kr, og 65 000 kr går ut. Da står det 5 000 kr igjen.
+V: Regninger har en dato. Er kontoen tom den dagen, hjelper det ikke at det kommer penger neste måned.
+N: Se for deg kontoen din, måned for måned.
+5: Du skal kjøpe is på fredag. Du får lommepenger på lørdag. Da har du ikke penger når du trenger dem.
+1: Du har 20 kr. Du får 50 kr, og bruker 65 kr. Da har du 5 kr igjen. Slik regner en bedrift også, måned for måned.
+L+: Når du betaler strøm, går det penger ut. :: Det er en utbetaling.
+L-: Et salg gir alltid penger på kontoen samme dag. :: Kunden kan få vente med å betale.
+U: Penger som går ut av kontoen, heter en ___.|utbetaling|inntekt|avskrivning
+U: Budsjettet viser ___ pengene kommer og går.|når|hvorfor|hvem
+J: Start med det som står på kontoen > Legg til det som kommer inn > Trekk fra det som går ut > Da vet du hva som står igjen
+Q: Hva viser et likviditetsbudsjett? || Når penger går inn og ut av kontoen ~ Det handler om betalinger og tidspunkt. || Hvor stort overskuddet blir i år ~ Det er resultatbudsjettet. || Hvor mye bedriften eier og skylder ~ Det er balansen.
+Q: Hvorfor er ikke avskrivninger med her? || Fordi ingen penger går ut når du avskriver ~ Pengene gikk ut da maskinen ble betalt. || Fordi avskrivninger er for små til å telle ~ De kan være store. De er bare ikke betalinger. || Fordi avskrivninger kommer inn som penger ~ De er en kostnad uten betaling.
+Q: Du selger for 100 000 kr i mars. Halvparten betaler straks, resten i april. Hva kommer inn i mars fra dette salget? || 50 000 kr ~ Bare det som er betalt i mars, teller i mars. || 100 000 kr ~ Det er salget, ikke innbetalingen. || 0 kr ~ Halvparten betalte med en gang.
+F: Hvorfor kan en bedrift med overskudd trenge et likviditetsbudsjett? || Salg og betaling skjer ikke samtidig | Regninger må betales på en bestemt dato
+O: Likviditet er evnen til å betale regninger når de forfaller. Kassekreditt er en avtale om å kunne trekke kontoen i minus, mot rente.
+D: Likviditet ut = likviditet inn + innbetalinger − utbetalinger
+T: Likviditet inn er det som sto på kontoen ved starten. | Moms, avdrag, skatt og investeringer er med, for de er betalinger. | Avskrivninger er ikke med, for de er ikke betalinger.
+G: En hel måned kan se grei ut selv om kontoen er tom midt i måneden. Se på datoene når det er trangt.
+X: «Resultatbudsjettet viser lønnsomhet, mens likviditetsbudsjettet viser betalingsevne.»
+S: Kontoen har 30 000 kr. Salget er 200 000 kr, og 60 % betales nå. Utbetalinger er 170 000 kr. Hva står igjen? || −20 000 kr ~ 30 000 + 120 000 − 170 000 = −20 000. || 60 000 kr ~ Da har du regnet med hele salget. Bare 60 % er betalt. || −50 000 kr ~ Du glemte de 30 000 kr som sto på kontoen.
+
+# b03|Del 1: Budsjett og pris|Balansen
+M: Hva du eier og hvem som betalte
+K: Hvorfor er de to sidene alltid like store?
+H: Balansen viser hva bedriften eier på én bestemt dag, og hvor pengene til det kom fra. Pengene kommer fra eierne eller fra lån.
+E: Du kjøper en bil til 100 000 kr. Du brukte 40 000 kr av egne penger og lånte 60 000 kr. Begge sider er 100 000 kr.
+V: Alt du eier, må være betalt av noen. Derfor er summen av eiendeler lik summen av egenkapital og gjeld.
+N: Venstre side: tingene. Høyre side: hvem som betalte.
+5: Du har en sykkel. Du betalte litt, og mamma betalte litt. Sykkelen koster akkurat det dere to betalte til sammen.
+1: Sykkelen koster 1000 kr. Du betalte 400 kr, og lånte 600 kr. 400 + 600 = 1000. Slik må det alltid gå opp.
+L+: Et lån i banken er gjeld. :: Pengene skal betales tilbake.
+L-: Balansen viser et helt år. :: Den viser én bestemt dag, som et bilde.
+U: Eiendeler = egenkapital + ___.|gjeld|inntekt|skatt
+U: Penger eierne har satt inn, heter ___.|egenkapital|gjeld|varelager
+J: Bedriften trenger en maskin > Eierne eller banken gir penger > Pengene blir til en maskin > Begge sider øker like mye
+Q: Hva viser balansen? || Eiendeler, gjeld og egenkapital på én dag ~ Den er et bilde av et tidspunkt. || Inntekter og kostnader gjennom et år ~ Det er resultatregnskapet. || Penger inn og ut hver måned ~ Det er likviditetsbudsjettet.
+Q: Hvorfor er de to sidene alltid like store? || Fordi alt du eier, er betalt med egne eller lånte penger ~ Hver krone på venstre side har en kilde på høyre side. || Fordi loven sier at bedriften må ha overskudd ~ Balansen går opp også med underskudd. || Fordi eiendeler alltid kan selges for det de kostet ~ Verdien kan falle. Da faller egenkapitalen like mye.
+Q: Bedriften får 80 000 kr i overskudd og deler ikke ut noe. Hva skjer på høyre side? || Egenkapitalen øker med 80 000 kr ~ Overskudd som blir i bedriften, tilhører eierne. || Gjelda øker med 80 000 kr ~ Ingen har lånt bort penger. || Ingenting skjer på høyre side ~ Overskuddet må føres et sted: egenkapitalen.
+F: Forklar hvorfor balansen alltid går opp. || Venstre side er det bedriften eier | Høyre side er hvem som har betalt: eiere eller långivere
+O: Anleggsmidler skal vare lenge, som maskiner. Omløpsmidler blir brukt eller til penger innen et år, som varelager og kundefordringer.
+D: Eiendeler = egenkapital + langsiktig gjeld + kortsiktig gjeld
+T: Overskudd øker egenkapitalen. Utbytte senker den. | Nytt lån øker gjeld og bankkonto like mye. | Kjøp av maskin bytter bankpenger mot maskin.
+G: Balansen viser bokførte tall. Merkevare og flinke folk er ofte ikke med, så den virkelige verdien kan være en annen.
+X: «De tre budsjettene henger sammen: resultatet endrer egenkapitalen, og likviditeten endrer bankinnskuddet.»
+S: Bedriften betaler ned 50 000 kr på et lån. Hva skjer i balansen? || Bank og gjeld faller med 50 000 kr hver ~ Begge sider synker like mye. || Bank og egenkapital faller med 50 000 kr hver ~ Nedbetaling er ikke en kostnad, så egenkapitalen er uendret. || Bare gjelda faller, med 50 000 kr ~ Da ville ikke balansen gått opp.
+
+# b04|Del 1: Budsjett og pris|Etterspørsel som en linje
+M: Pris opp, salg ned
+K: Hvor mange kunder mister du hvis prisen øker?
+H: Etterspørsel viser hvor mye kundene vil kjøpe ved ulike priser. Vi tegner den ofte som en rett linje som går nedover.
+E: Til 100 kr selger du 50 luer. Til 120 kr selger du 40 luer. Da mister du én lue for hver 2 kr prisen øker.
+V: Når prisen øker, dropper noen kunder kjøpet. Jo mer kundene bryr seg om prisen, jo flere forsvinner.
+N: Høy pris, få kunder. Lav pris, mange kunder.
+5: Koster isen én krone, vil alle ha. Koster den hundre kroner, vil nesten ingen ha.
+1: Til 10 kr selger du 50 glass saft. Til 20 kr selger du bare 30. Hver krone ekstra tar bort to kunder.
+L+: Når noe blir dyrere, kjøper vi ofte mindre av det. :: Noen velger noe annet.
+L-: Høyere pris gir alltid mer penger totalt. :: Du kan miste så mange kunder at du tjener mindre.
+U: Når prisen går opp, går salget vanligvis ___.|ned|opp|i ring
+U: Linja viser sammenhengen mellom pris og ___.|mengde|skatt|lager
+J: Du setter opp prisen > Noen kunder dropper kjøpet > Du selger færre > Du får mer per stykk
+Q: Hva viser etterspørselslinja? || Hvor mye som selges ved hver pris ~ Den kobler pris og mengde. || Hvor mye varene koster å lage ~ Det er kostnadene. || Hvor mye konkurrentene selger for ~ Linja gjelder dine egne kunder.
+Q: Hvorfor er grenseinntekten lavere enn prisen? || Du må sette ned prisen på alle for å selge én til ~ Du får prisen for den nye, men taper litt på de andre. || Den siste varen koster alltid mer å lage ~ Det gjelder kostnad, ikke inntekt. || Kundene betaler alltid mindre enn prisen ~ Alle betaler prisen. Det er prisen som må ned.
+Q: Etterspørselen er P = 100 − 2Q. Hva er prisen når du selger 20 stykker? || 60 kr ~ 100 − 2 × 20 = 60. || 80 kr ~ Da har du bare trukket fra 20, ikke 2 × 20. || 40 kr ~ Det er 2 × 20. Det skal trekkes fra 100.
+F: Forklar hvorfor en bedrift ikke bare kan øke prisen mye. || Noen kunder forsvinner når prisen øker | Total inntekt kan falle selv om hver vare gir mer
+O: Prisfølsomhet (elastisitet) sier hvor mange prosent salget endres når prisen øker med én prosent.
+D: P = a − bQ gir grenseinntekt = a − 2bQ. Størst overskudd når grenseinntekt = grensekostnad
+T: a er prisen der ingen kjøper. | b er hvor mye prisen må ned for å selge én til. | Grenseinntekten faller dobbelt så fort som prisen.
+G: Linja er en forenkling. Den virker best nær priser dere har prøvd. Konkurrenter og sesong kan flytte hele linja.
+X: «Bedriften tilpasser seg der grenseinntekten er lik grensekostnaden, og leser prisen av etterspørselslinja.»
+S: P = 300 − 3Q, og hver enhet koster 60 kr å lage. Hvilken mengde gir størst overskudd? || 40 ~ 300 − 6Q = 60 gir Q = 40. || 80 ~ Da har du satt prisen lik kostnaden: 300 − 3Q = 60. || 50 ~ Det er der grenseinntekten er null. Du glemte kostnaden.
+
+# b05|Del 1: Budsjett og pris|Å planlegge flere perioder
+M: Bruke plass og lager over tid
+K: Bør du lage varene nå selv om du selger dem senere?
+H: Noen måneder selger du mye, andre lite. Når du planlegger flere perioder samlet, kan du lage varer på forhånd og spare dem til travle tider.
+E: En nissefabrikk klarer 100 nisser i måneden. I desember vil kundene ha 180. Fabrikken lager 80 ekstra i november.
+V: Kapasitet du ikke bruker i en rolig måned, er borte. Lagrer du varene, flytter du kapasiteten til den travle måneden. Lager koster også penger.
+N: Ekornet samler nøtter før vinteren.
+5: Ekornet finner mange nøtter om høsten. Det gjemmer noen. Om vinteren har det mat likevel.
+1: Du klarer å bake 10 kaker om dagen. På lørdag trengs 15. Da baker du 5 ekstra på fredag.
+L+: Det er lurt å forberede seg før en travel tid. :: Da rekker du mer når det gjelder.
+L-: Å ha varer på lager er alltid gratis. :: Det tar plass, binder penger og kan bli ødelagt.
+U: Varer du sparer til senere, ligger på ___.|lager|salg|konto
+U: Å lagre varer lønner seg når gevinsten er større enn ___.|lagerkostnaden|prisen|skatten
+J: En måned er rolig > Du lager litt ekstra > Varene ligger på lager > Du selger dem når det er travelt
+Q: Hvorfor planlegge flere perioder samlet? || Ledig kapasitet nå kan brukes til salg senere ~ Periodene henger sammen gjennom lageret. || Alle måneder har like mange kunder uansett ~ Da ville det ikke vært noe å flytte på. || Da slipper bedriften å tenke på kostnader ~ Lager koster, så kostnadene teller fortsatt.
+Q: Når lønner det seg å lage varer på forhånd? || Når ekstra fortjeneste er større enn kostnaden ved lager ~ Du sammenligner gevinst og lagerkostnad. || Når lageret har plass til flere varer enn nå ~ Plass er nødvendig, men ikke nok. || Når varene er billige å lage hele året ~ Det sier ikke om lageret lønner seg.
+Q: En ekstra vare i desember gir 50 kr i fortjeneste. Lager fra november koster 20 kr. Hva bør du gjøre? || Lage den i november, for du sitter igjen med 30 kr ~ 50 − 20 = 30. || La være, for lager koster alltid for mye ~ Her er gevinsten større enn kostnaden. || Lage den i januar, for da er lageret gratis ~ Da er desembersalget over.
+F: Forklar når det er lurt å lage varer på lager. || Noen perioder har ledig kapasitet | Ekstra fortjeneste må være større enn lagerkostnaden
+O: En bibetingelse er en grense du må holde deg innenfor, som maskintid. Skyggepris er hva én enhet mer kapasitet er verdt.
+D: Maks samlet overskudd = sum over perioder av (pris × salg − kostnad − lagerkostnad), innenfor kapasiteten
+T: Lager ut = lager inn + produksjon − salg. | Produksjonen kan ikke være større enn kapasiteten i noen periode. | Flytt produksjon så lenge gevinsten er større enn lagerkostnaden.
+G: Planen bygger på en gjetning om salget. Selges ikke varene, sitter du igjen med dem.
+X: «Periodene er koblet sammen gjennom lageret, og derfor må de optimeres samlet, ikke hver for seg.»
+S: Kapasitet er 100 i hver periode. Etterspørselen er 70 og så 140. Alt annet er likt. Hvor mange kan du selge i periode 2? || 130 ~ 100 fra periode 2 pluss 30 lagret fra periode 1. || 140 ~ Du mangler ti. Bare 30 kan lagres. || 100 ~ Da har du glemt lageret fra periode 1.
+
+# b06|Del 2: Investering|Avkastningskrav
+M: Det pengene minst må gi
+K: Hvorfor er 5 % ikke alltid godt nok?
+H: Avkastningskravet er det minste en investering må gi for å være verdt det. Det er det du kunne fått et annet sted med like stor risiko.
+E: Banken gir 4 % helt trygt. En venn vil låne penger til en risikabel kafé. Da vil du ha mer enn 4 %.
+V: Du kan bare bruke pengene ett sted om gangen. Og folk vil ha betalt for å ta risiko.
+N: Hva kunne pengene gjort i stedet?
+5: Du kan bytte klistremerket ditt med Ola og få to. Da bytter du ikke med Kari hvis hun bare gir ett.
+1: Banken gir 4 kr for hver 100 kr. Vennen din gir også 4 kr, men kan miste alt. Da velger du banken.
+L+: Du vil ha mer betalt for å ta større risiko. :: Ellers kunne du valgt det trygge.
+L-: Alle prosjekter bør ha samme avkastningskrav. :: Mer risiko betyr høyere krav.
+U: Høyere risiko gir ___ avkastningskrav.|høyere|lavere|likt
+U: Kravet bygger på hva pengene kunne gitt et ___ sted.|annet|dyrere|eldre
+J: Prosjektet er risikabelt > Eierne kan velge noe tryggere > De krever mer betalt > Avkastningskravet øker
+Q: Hva er avkastningskravet? || Det minste investeringen må gi ~ Under det bør pengene brukes et annet sted. || Det investeringen kommer til å gi ~ Det er forventet avkastning. || Det banken tar i gebyr for lånet ~ Et gebyr er en kostnad, ikke et krav.
+Q: Hvorfor øker kravet når risikoen øker? || Fordi eierne kunne valgt noe tryggere ~ De må få betalt for usikkerheten. || Fordi risikable prosjekter alltid tjener mer ~ De kan også tape alt. || Fordi staten bestemmer renta for prosjekter ~ Kravet kommer fra eierne og markedet.
+Q: Et trygt prosjekt gir 6 %, kravet er 5 %. Et risikabelt gir 9 %, kravet er 12 %. Hva velger du? || Det trygge, for det gir mer enn kravet ~ 6 er over 5. Det andre er under sitt krav. || Det risikable, for 9 er mer enn 6 ~ Du får for lite betalt for risikoen. || Begge, for begge gir penger tilbake ~ Det risikable gir mindre enn du kan få andre steder.
+F: Forklar hvorfor et risikabelt prosjekt trenger høyere avkastning. || Pengene kan brukes et annet sted | Eierne vil ha betalt for risikoen
+O: KVM (kapitalverdimodellen) regner ut kravet ut fra risiko. Beta sier hvor mye prosjektet svinger sammen med markedet.
+D: Krav til egenkapitalen = risikofri rente + beta × markedets risikopremie
+T: Risikofri rente er det du får helt trygt. | Risikopremien er det ekstra markedet gir over tid. | Beta 1 svinger som markedet. Beta 2 svinger dobbelt så mye.
+G: Beta bygger på gamle tall. Små bedrifter som ikke er på børs, har ikke noe beta å slå opp.
+X: «Avkastningskravet er en alternativkostnad for kapital med tilsvarende risiko.»
+S: Risikofri rente er 3 %, risikopremien 5 % og beta 1,2. Hva er kravet? || 9 % ~ 3 + 1,2 × 5 = 9. || 9,6 % ~ Da har du ganget (3 + 5) med 1,2. || 8 % ~ Da har du glemt beta.
+
+# b07|Del 2: Investering|Prisen på bedriftens penger
+M: Snitt av eiernes krav og lånerenta
+K: Hva koster det å bruke andres penger?
+H: En bedrift bruker penger fra eiere og fra banken. Begge vil ha noe igjen. Totalkapitalkravet er et snitt av de to, der den største delen teller mest.
+E: Halvparten er lånt til 4 %. Halvparten er fra eiere som vil ha 12 %. Snittet er 8 %.
+V: Banken får betalt først og tar mindre risiko. Eierne får det som er igjen. Derfor vil eierne ha mer.
+N: Bland rød og gul saft. Mest av den ene gir mest smak av den.
+5: Du blander søt og sur saft. Er det mest søt, smaker det søtt.
+1: Du låner 50 kr av mamma og må gi 2 kr ekstra. Du låner 50 kr av bror og må gi 6 kr ekstra. Til sammen 8 kr for 100 kr.
+L+: Banken vil ha renter for å låne bort penger. :: Det er prisen på lånet.
+L-: Penger fra eierne er gratis. :: Eierne vil ha avkastning, ellers går de et annet sted.
+U: Eierne vil vanligvis ha ___ enn banken.|mer|mindre|det samme
+U: Kravet er et vektet ___ av eiernes og bankens krav.|snitt|lån|tap
+J: Banken gir en del av pengene > Eierne gir resten > Begge vil ha betalt > Snittet er prisen på pengene
+Q: Hva er totalkapitalkravet? || Et vektet snitt av eiernes krav og lånerenta ~ Hver del teller etter hvor stor den er. || Renta på det største lånet til bedriften ~ Da mangler eiernes krav. || Det eierne vil ha i utbytte hvert år ~ Utbytte er noe annet enn krav til avkastning.
+Q: Hvorfor er eiernes krav høyere enn bankens? || Eierne får betalt sist og tar mest risiko ~ Banken har førsterett på pengene. || Eierne har alltid satt inn mest penger ~ Det varierer. Risikoen er grunnen. || Eierne betaler mer skatt enn banken gjør ~ Det er ikke hovedgrunnen.
+Q: 75 % er egenkapital med krav 10 %. 25 % er lån til 6 %. Se bort fra skatt. Hva er kravet? || 9 % ~ 0,75 × 10 + 0,25 × 6 = 9. || 8 % ~ Det er vanlig snitt. Egenkapitalen skal telle mest. || 7 % ~ Da har du byttet om vektene.
+F: Forklar hvorfor vi bruker et vektet snitt. || Pengene kommer både fra eiere og långivere | Den største delen skal telle mest
+O: WACC er det engelske navnet på vektet kapitalkostnad. Rentefradrag betyr at rentene senker skatten.
+D: WACC = EK-andel × EK-krav + gjeldsandel × rente × (1 − skattesats)
+T: Andelene skal bli 100 % til sammen. | Renta ganges med (1 − s), fordi renter gir lavere skatt. | Bruk helst markedsverdier, ikke bokførte tall.
+G: Mer lån gjør ikke alltid pengene billigere. Med mye gjeld øker risikoen, og da øker eiernes krav.
+X: «Totalkapitalkravet brukes på kontantstrømmen til totalkapitalen, altså før renter og avdrag.»
+S: EK er 60 % med krav 12 %. Lånet er 40 % med rente 5 %. Skatten er 22 %. Hva er WACC? || 8,76 % ~ 7,2 + 0,4 × 5 × 0,78 = 7,2 + 1,56. || 9,2 % ~ Da har du glemt skattefordelen på renter. || 6,83 % ~ Skattefradraget gjelder bare renta, ikke eiernes krav.
+
+# b08|Del 2: Investering|Skatt i kontantstrømmen
+M: Skatt er også penger ut
+K: Hvor mye av gevinsten går til skatt?
+H: Bedriften betaler skatt av overskuddet. Skatten er en utbetaling, så den må trekkes fra i kontantstrømmen.
+E: Overskuddet er 100 000 kr og skatten er 22 %. Da går 22 000 kr til skatt.
+V: Det er pengene etter skatt eierne kan bruke. Glemmer du skatten, ser prosjektet for bra ut.
+N: Kakestykket ditt er det som er igjen etter at staten har tatt sin bit.
+5: Du får en sjokolade og må gi en bit til søsteren din. Du spiser det som er igjen.
+1: Du tjener 100 kr. Du må gi 22 kr til fellesskapet. Da har du 78 kr å bruke.
+L+: Skatt til staten er penger ut av bedriften. :: Den må være med i kontantstrømmen.
+L-: Avskrivninger er en betaling til staten. :: Avskrivninger betales ikke til noen. De senker overskuddet.
+U: Skatten regnes av ___.|overskuddet|salget|lånet
+U: Avskrivninger gjør at bedriften betaler ___ skatt.|mindre|mer|dobbel
+J: Avskrivningen senker overskuddet > Lavere overskudd gir lavere skatt > Mindre penger går ut > Kontantstrømmen blir større
+Q: Hvorfor er skatt med i kontantstrømmen? || Fordi skatten faktisk betales ~ Den er penger ut. || Fordi skatten er en avskrivning ~ Avskrivning er ikke en betaling. || Fordi skatten øker salget ~ Skatt påvirker ikke salget.
+Q: Hvordan kan avskrivninger gi mer penger på kontoen? || De senker overskuddet, og dermed skatten ~ Det kalles skattefordel. || De blir betalt inn av staten hvert år ~ Ingen betaler inn avskrivninger. || De øker prisen kundene må betale ~ De har ikke noe med prisen å gjøre.
+Q: Innbetalinger er 200, utbetalinger 100, avskrivning 40, skatt 25 %. Hva er kontantstrømmen etter skatt? || 85 ~ Skatt = 25 % av (200 − 100 − 40) = 15. Så 100 − 15 = 85. || 75 ~ Da glemte du at avskrivning senker skatten. || 45 ~ Det er overskuddet etter skatt. Du må legge tilbake 40.
+F: Forklar hvordan avskrivninger påvirker kontantstrømmen. || Avskrivninger er ikke betalinger | De senker skatten, og skatten er en betaling
+O: Skattefordel er skatten du sparer på et fradrag.
+D: Kontantstrøm etter skatt = (inn − ut) × (1 − s) + avskrivning × s
+T: s er skattesatsen, for eksempel 0,22. | Første ledd er driften etter skatt. | Andre ledd er skatten du sparer på avskrivningen.
+G: Skatt betales ofte året etter. Da er den verdt litt mindre i dag. Sjekk hva oppgaven sier om tidspunktet.
+X: «Avskrivninger er ikke en utbetaling, men gir en skattebesparelse lik avskrivning × skattesats.»
+S: Avskrivningen er 50 000 kr og skattesatsen 22 %. Hvor mye øker kontantstrømmen på grunn av avskrivningen? || 11 000 kr ~ 50 000 × 0,22. || 50 000 kr ~ Avskrivningen i seg selv er ikke penger inn. || 39 000 kr ~ Det er 50 000 × 0,78. Skattefordelen er 22 %.
+
+# b09|Del 2: Investering|Saldoavskrivning
+M: Fast prosent av det som er igjen
+K: Hvorfor blir fradraget mindre hvert år?
+H: Ved saldoavskrivning trekker du fra en fast prosent av det som er igjen av verdien. Fradraget er størst første år og blir mindre etterpå.
+E: En maskin koster 100 000 kr. Med 20 % trekker du fra 20 000 kr første år. Året etter er det 20 % av 80 000 kr, altså 16 000 kr.
+V: Prosenten er den samme, men det du regner av, krymper. Derfor krymper fradraget også.
+N: Spis en femdel av kaka hver dag. Bitene blir mindre og mindre.
+5: Du spiser halve kaka i dag. I morgen spiser du halvparten av resten. Biten blir mindre.
+1: Du har 100 kr. Du bruker 20 % hver dag: først 20 kr, så 16 kr, så 12,80 kr.
+L+: 20 % av 80 er mindre enn 20 % av 100. :: Det du regner av, er mindre.
+L-: Saldoavskrivning gir like mye fradrag hvert år. :: Det gjelder lineær avskrivning.
+U: Prosenten regnes av det som er ___.|igjen|solgt|lånt
+U: Fradraget blir ___ for hvert år.|mindre|større|likt
+J: Maskinen koster 100 000 kr > Du trekker fra 20 % > 80 000 kr er igjen > Neste fradrag blir mindre
+Q: Hva regnes saldoavskrivning av? || Verdien som er igjen ~ Den kalles saldo. || Prisen da den var ny ~ Det er lineær avskrivning. || Salget i det siste året ~ Salget har ikke noe med dette å gjøre.
+Q: Hvorfor er tidlige fradrag bra for bedriften? || Den sparer skatt tidligere ~ Penger nå er mer verdt enn penger senere. || Den slipper all skatt på overskuddet ~ Skatten blir lavere, ikke null. || Den får maskinen billigere i butikken ~ Prisen i butikken er den samme.
+Q: En maskin koster 200 000 kr. Satsen er 20 %. Hva er fradraget i år 2? || 32 000 kr ~ 20 % av 160 000. || 40 000 kr ~ Det er fradraget i år 1. || 25 600 kr ~ Det er fradraget i år 3.
+F: Forklar forskjellen på saldoavskrivning og lineær avskrivning. || Saldo: fast prosent av det som er igjen | Lineær: samme kronebeløp hvert år
+O: Saldo er verdien som står igjen i skatteregnskapet. Satsene er bestemt i skatteloven og varierer med type eiendel.
+D: Saldo etter n år = kjøpspris × (1 − d)ⁿ. Avskrivning i år n = d × saldo ved starten av året
+T: d er satsen, for eksempel 0,20. | Saldoen blir aldri helt null. | Nåverdi av all spart skatt ≈ kjøpspris × s × d / (d + k), når første fradrag kommer om ett år.
+G: Satsene kan bli endret, og de er ulike for ulike ting. Bruk alltid satsen oppgaven gir.
+X: «Saldoavskrivning gir størst skattebesparelse tidlig, og øker derfor nåverdien av skattefradraget.»
+S: Kjøpspris 100 000 kr, d = 20 %, s = 22 %, k = 8 %. Omtrent hva er nåverdien av all spart skatt? || 15 700 kr ~ 100 000 × 0,22 × 0,2 / 0,28 ≈ 15 714. || 22 000 kr ~ Da har du glemt at skatten spares over mange år. || 71 400 kr ~ Da har du glemt å gange med skattesatsen.
+
+# b10|Del 2: Investering|Når NNV og internrente er uenige
+M: Stol på netto nåverdi
+K: Hva er best: høyest prosent eller flest kroner?
+H: Netto nåverdi (NNV) sier hvor mange kroner du tjener. Internrenta sier hvor mange prosent. Må du velge ett prosjekt, velger du det med høyest NNV.
+E: Prosjekt A gir 50 % av 1 000 kr. Prosjekt B gir 20 % av 100 000 kr. A har høyest prosent, men B gir mye mer penger.
+V: Du kan ikke kjøpe mat for prosenter. Et lite prosjekt kan ha høy prosent og likevel gi få kroner.
+N: Kroner i lomma slår prosent på papiret.
+5: Vil du ha en hel liten kjeks, eller et stykke av en kjempestor kake? Det store stykket er mer mat.
+1: 50 % av 10 kr er 5 kr. 20 % av 100 kr er 20 kr. Den laveste prosenten ga mest penger.
+L+: 20 % av mye kan være mer enn 50 % av lite. :: Størrelsen teller også.
+L-: Høyest internrente er alltid best. :: Små prosjekter kan ha høy prosent og gi lite.
+U: Ved valg mellom to prosjekter velger du høyest ___.|NNV|prosent|pris
+U: Internrenta måles i ___.|prosent|kroner|år
+J: To prosjekter er ulike i størrelse > Det lille har høyest prosent > Det store gir flest kroner > Du velger det store
+Q: Hvilken metode velger du ved uenighet? || Netto nåverdi ~ Den viser hvor mye verdi du skaper i kroner. || Internrente ~ Prosenten sier ikke hvor stort prosjektet er. || Tilbakebetalingstid ~ Den ser bort fra pengene som kommer sent.
+Q: Hvorfor kan internrenta lure deg? || Den sier ikke hvor stort prosjektet er ~ Høy prosent av et lite beløp gir lite. || Den tar aldri hensyn til tid ~ Den gjør det, men ikke størrelse. || Den kan bare brukes på lån ~ Den brukes også på prosjekter.
+Q: A har NNV 20 000 kr og internrente 30 %. B har NNV 60 000 kr og internrente 18 %. Kravet er 10 %. Du kan bare velge ett. Hva velger du? || B, for det skaper 40 000 kr mer verdi ~ 60 000 er mer enn 20 000. || A, for det har høyest internrente ~ Prosent er ikke det samme som verdi. || Ingen, for de er uenige ~ Begge er lønnsomme. Velg høyest NNV.
+F: Forklar hvorfor NNV er tryggere enn internrente når du må velge. || NNV viser verdi i kroner | Internrenta sier ikke noe om størrelse
+O: Gjensidig utelukkende prosjekter betyr at du bare kan velge ett av dem.
+D: Velg prosjektet med høyest NNV ved riktig avkastningskrav
+T: Internrenta er renta som gjør NNV lik null. | Skifter kontantstrømmen fortegn flere ganger, kan det finnes flere internrenter. | Internrente av differansen B − A viser når B er best.
+G: Har du for lite penger til alle gode prosjekter, kan du også se på NNV per investert krone.
+X: «Ved gjensidig utelukkende prosjekter gir NNV riktig rangering, mens internrenten ikke tar hensyn til prosjektets størrelse.»
+S: B − A gir internrente 14 %. Når er det store prosjektet B best? || Når kravet er lavere enn 14 % ~ Da er de ekstra pengene i B lønnsomme. || Når kravet er høyere enn 14 % ~ Da gir de ekstra pengene for lite. || Uansett hva kravet er ~ Svaret skifter ved 14 %.
+
+# b11|Del 2: Investering|Nominelt og reelt
+M: Med og uten prisstigning
+K: Er 100 kr om ti år like mye verdt som i dag?
+H: Nominelle tall er kronene slik de er. Reelle tall er korrigert for at prisene stiger. Bland aldri de to.
+E: Lønna øker med 5 %, og prisene med 3 %. Reelt har du bare fått omtrent 2 % mer å handle for.
+V: Når prisene stiger, får du mindre for hver krone. Sammenligner du kroner fra ulike år, må du ta hensyn til det.
+N: Nominell: tallet på lappen. Reell: hva du kan kjøpe.
+5: Før fikk du to is for en tier. Nå får du én. Tieren er den samme, men du får mindre.
+1: Du får 5 kr mer i lommepenger, men isen er blitt 3 kr dyrere. Du har egentlig bare fått 2 kr mer.
+L+: Når prisene stiger, får du mindre for pengene. :: Hver krone kjøper færre ting.
+L-: Høyere lønn betyr alltid at du kan kjøpe mer. :: Ikke hvis prisene stiger like mye.
+U: Tall korrigert for prisstigning kalles ___.|reelle|nominelle|faste
+U: Nominell kontantstrøm skal ha ___ rente.|nominell|reell|null
+J: Prisene stiger > Hver krone kjøper mindre > Du trekker fra prisstigningen > Da ser du den reelle verdien
+Q: Hva er forskjellen? || Reelle tall er korrigert for prisstigning ~ Nominelle er ikke det. || Reelle tall er alltid høyere enn nominelle ~ De er lavere når prisene stiger. || Reelle tall gjelder bare for lønninger ~ De gjelder alle beløp over tid.
+Q: Hvorfor må kontantstrøm og rente være av samme type? || Ellers teller prisstigningen feil ~ Den blir med én gang for mye eller for lite. || Ellers blir skatten for høy ~ Det er ikke skatten som er problemet. || Ellers kan ikke Excel regne ~ Excel regner, men svaret blir feil.
+Q: Renta er 7 % og prisene stiger 3 %. Omtrent hva er realrenta? || 4 % ~ Omtrent 7 − 3. Nøyaktig: 1,07 / 1,03 − 1 = 3,9 %. || 10 % ~ Da har du lagt sammen. || 7 % ~ Det er den nominelle renta.
+F: Forklar hva som går galt hvis du blander nominelle og reelle tall. || Nominelle tall inneholder prisstigning | Kontantstrøm og rente må være av samme type
+O: Inflasjon er at prisene stiger over tid. Realrente er renta etter at prisstigningen er trukket fra.
+D: 1 + nominell rente = (1 + realrente) × (1 + inflasjon)
+T: Realrente = (1 + r) / (1 + i) − 1. | Nominell kontantstrøm = reell × (1 + i)ⁿ. | Begge metoder gir samme NNV når du er konsekvent.
+G: Skatten regnes av nominelle tall. Derfor er det oftest tryggest å regne alt nominelt når skatt er med.
+X: «Nominell kontantstrøm diskonteres med nominelt krav, og reell kontantstrøm med reelt krav.»
+S: Nominelt krav er 10 % og inflasjonen 2 %. Hva er realkravet, nøyaktig? || 7,84 % ~ 1,10 / 1,02 − 1 = 0,0784. || 8 % ~ Det er tilnærmingen. Spørsmålet var nøyaktig. || 12,2 % ~ Da har du ganget i stedet for å dele.
+
+# b12|Del 2: Investering|Hva som teller i en beslutning
+M: Bare det som endrer seg teller
+K: Skal penger du allerede har brukt, påvirke valget?
+H: Når du skal bestemme noe, teller bare penger som blir annerledes på grunn av valget. Penger som er brukt uansett, skal ikke være med.
+E: Du har kjøpt kinobillett for 150 kr, men er blitt syk. De 150 kronene er borte uansett. Spørsmålet er bare hva som er best nå.
+V: Du kan ikke endre fortida. Tar du med gamle utgifter, kan et godt valg se dårlig ut.
+N: Se framover, ikke bakover.
+5: Isen falt på bakken. Den er borte. Nå må du bare finne ut hva du vil gjøre videre.
+1: Du brukte 50 kr på et spill som er kjedelig. Pengene er borte. Spill noe annet i dag.
+L+: Penger du har brukt og ikke får tilbake, er borte uansett. :: Derfor skal de ikke styre valget nå.
+L-: Du bør fullføre et dårlig prosjekt fordi du har brukt mye på det. :: Det du har brukt, er borte uansett.
+U: Penger som er brukt og borte, heter ___ kostnader.|sunkne|faste|nye
+U: Det beste du gir avkall på, heter ___.|alternativkostnad|avskrivning|rabatt
+J: Du har brukt penger på en test > Pengene er borte uansett > Du ser bare på det som skjer videre > Du får et bedre valg
+Q: Hvilke penger skal være med? || De som endres av valget ~ Alt annet er likt uansett. || Alle som er brukt til nå ~ De er borte uansett valg. || Bare de som er store ~ Størrelsen er ikke poenget.
+Q: Hvorfor er det lett å gjøre feil her? || Det føles som sløsing å gi opp noe du har betalt for ~ Men pengene er borte uansett. || Det er umulig å vite hva noe har kostet ~ Det vet du. Det skal bare ikke være med. || Det er forbudt å avslutte et prosjekt ~ Det er fullt lov.
+Q: Dere har brukt 1 mill. på utvikling. Det koster 300 000 kr å fullføre, og det vil gi 500 000 kr. Hva gjør dere? || Fullfører, for det gir 200 000 kr herfra ~ 500 000 − 300 000. Millionen er borte uansett. || Stopper, for totalt taper dere 800 000 kr ~ Stopper dere, taper dere hele millionen. || Venter til millionen er tjent inn ~ Den kan ikke tjenes inn ved å vente.
+F: Forklar hvorfor sunkne kostnader ikke skal være med. || Pengene er borte uansett hva du velger | Bare framtidige forskjeller teller
+O: Alternativkostnad er verdien av det beste du sier nei til. Et ledig lokale du kunne leid ut, har en alternativkostnad.
+D: Relevant kontantstrøm = kontantstrøm med prosjektet − kontantstrøm uten prosjektet
+T: Ta med: tapt salg av andre varer, alternativkostnad, arbeidskapital og skatt. | Ikke ta med: sunkne kostnader og fordelte faste kostnader som er der uansett. | Renter er allerede med i avkastningskravet.
+G: Noen ganger er faste kostnader likevel relevante, hvis prosjektet gjør at dere må leie mer plass eller ansette flere.
+X: «Bare differansekontantstrømmer er relevante. Sunkne kostnader holdes utenfor, alternativkostnader tas med.»
+S: Et prosjekt bruker et lokale dere ellers kunne leid ut for 100 000 kr. Hva fører du opp? || 100 000 kr som en kostnad ved prosjektet ~ Dere mister leien. Det er en alternativkostnad. || 0 kr, for dere eier lokalet fra før ~ Dere gir likevel opp 100 000 kr. || Det lokalet kostet da dere kjøpte det ~ Kjøpsprisen er sunket.
+
+# b13|Del 3: Arbeidskapital|Fra betalt vare til betalt salg
+M: Dager pengene er borte
+K: Hvor lenge er pengene dine ute på tur?
+H: Bedriften betaler for varer før kunden betaler. Dagene i mellom må bedriften klare seg med andre penger. Dette kalles kontantkonverteringssyklusen.
+E: Varene ligger 40 dager på lager. Kunden betaler etter 30 dager. Du betaler leverandøren etter 20 dager. Pengene er borte i 50 dager.
+V: Lange lagre og trege kunder binder penger. Får du selv vente med å betale, låner du i praksis av leverandøren.
+N: Lager + kunder − leverandører.
+5: Du kjøper perler og lager et armbånd. Først når noen kjøper det, får du penger igjen. Til da er pengene borte.
+1: Du kjøper perler i dag. Armbåndet selges om 5 dager. Venninna betaler etter 3 dager til. Da var pengene borte i 8 dager.
+L+: Jo raskere kunden betaler, jo raskere får du pengene. :: Da er pengene borte kortere tid.
+L-: Et stort lager gjør at du får pengene raskere. :: Varer på lager er penger som står stille.
+U: Dager på lager pluss dager hos kunder minus dager hos ___.|leverandører|eiere|staten
+U: Færre dager betyr at ___ penger er bundet.|færre|flere|gamle
+J: Du kjøper varer > Varene ligger på lager > Kunden kjøper og venter med å betale > Pengene kommer tilbake
+Q: Hva måler syklusen? || Dager fra du betaler til du får betalt ~ Så lenge er pengene bundet. || Dager fra du åpner til du stenger ~ Det er åpningstid. || Dager til skatten skal betales ~ Skatt er ikke med her.
+Q: Hvorfor hjelper det å betale leverandøren senere? || Pengene blir lenger hos deg ~ Du låner i praksis av leverandøren. || Varene blir billigere av å vente ~ Prisen er den samme, og du kan miste rabatt. || Kundene betaler da raskere ~ Kundene vet ikke om det.
+Q: Lager 60 dager, kunder 45 dager, leverandører 30 dager. Hva er syklusen? || 75 dager ~ 60 + 45 − 30. || 135 dager ~ Da la du til leverandørdagene. || 45 dager ~ Du må ta med lageret også: 60 + 45 − 30.
+F: Forklar tre måter en bedrift kan få pengene raskere tilbake. || Mindre varelager | Kundene betaler raskere | Leverandørene betales senere
+O: CCC (cash conversion cycle) er det engelske navnet. Kredittid er dagene kunden får vente med å betale.
+D: CCC = lagringstid + kredittid til kunder − kredittid fra leverandører
+T: Lagringstid = varelager / varekostnad × 365. | Kundetid = kundefordringer / salg på kreditt × 365. | Leverandørtid = leverandørgjeld / varekjøp × 365.
+G: Kortest er ikke alltid best. Tomt lager gir tapt salg, og streng kreditt kan skremme kunder.
+X: «En kortere kontantsyklus frigjør kapital og øker verdien, så lenge salget ikke faller.»
+S: Varekostnaden er 7,3 mill. kr i året. Lagertiden kuttes fra 50 til 40 dager. Hvor mye penger frigjøres? || 200 000 kr ~ 7 300 000 / 365 × 10. || 1 000 000 kr ~ Det er lageret før kuttet: 20 000 × 50. || 800 000 kr ~ Det er lageret etter kuttet: 20 000 × 40.
+
+# b14|Del 3: Arbeidskapital|Kan bedriften betale regningene?
+M: Likviditetsgrad 1 og 2
+K: Hva sier tallet 2 om en bedrift?
+H: Likviditetsgrad måler om bedriften har nok til å betale det den skylder snart. Du deler det som snart blir penger, på det som snart skal betales.
+E: Du har 200 kr som snart blir penger, og skylder 100 kr denne måneden. 200 delt på 100 er 2. Du har dobbelt så mye som du trenger.
+V: Kortsiktig gjeld må betales snart. Er tallet under 1, mangler det penger til alle regningene.
+N: Over regningene: det du har. Under: det du skylder.
+5: Du skylder to klinkekuler. Du har fire. Da går det bra.
+1: Du skylder 50 kr på fredag. Du har 100 kr. 100 delt på 50 er 2. Da er du trygg.
+L+: Har du mer enn du skylder, kan du betale. :: Da er tallet over 1.
+L-: Varelager er like lett å betale med som penger. :: Varene må selges først.
+U: Likviditetsgrad 2 er uten ___.|varelager|bank|kunder
+U: Under 1 betyr at det er ___ penger til alt.|for lite|for mye|akkurat nok
+J: Regninger skal betales snart > Du teller det som blir penger > Du deler på regningene > Tallet viser om det holder
+Q: Hva måler likviditetsgrad 1? || Omløpsmidler delt på kortsiktig gjeld ~ Det som snart blir penger, mot det som snart skal betales. || Overskudd delt på salget i året ~ Det er resultatgrad. || Egenkapital delt på alle eiendeler ~ Det er egenkapitalandel.
+Q: Hvorfor er varelager tatt ut i likviditetsgrad 2? || Det tar tid å gjøre varer om til penger ~ De må selges, og kunden må betale. || Varer er verdiløse helt til de selges ~ De har verdi, men er trege. || Varer er alltid kjøpt for lånte penger ~ Det varierer og er ikke grunnen.
+Q: Omløpsmidler er 600, varelager 250 og kortsiktig gjeld 350. Hva er likviditetsgrad 2? || 1,0 ~ (600 − 250) / 350. || 1,7 ~ Det er likviditetsgrad 1. || 0,7 ~ Det er bare varelageret delt på gjelda.
+F: Forklar forskjellen på likviditetsgrad 1 og 2. || Grad 1 tar med alle omløpsmidler | Grad 2 trekker fra varelageret fordi det er tregt
+O: Tommelfingerregel: grad 1 bør være over 2, og grad 2 over 1. Det er en huskeregel, ikke en lov.
+D: LG1 = omløpsmidler / kortsiktig gjeld. LG2 = (omløpsmidler − varelager) / kortsiktig gjeld
+T: Omløpsmidler: varelager, kundefordringer og bank. | Kortsiktig gjeld: det som forfaller innen et år. | Arbeidskapital = omløpsmidler − kortsiktig gjeld.
+G: Høyt tall er ikke alltid bra. Det kan bety for mye lager eller at kunder ikke betaler. En dagligvarekjede kan ha lave tall og klare seg fint.
+X: «Et høyt måltall for likviditet kan være i konflikt med verdimaksimering, fordi arbeidskapital binder penger.»
+S: Et mål er LG1 = 2. Kortsiktig gjeld er 400. Salget øker, og gjelda blir 500. Hvor mye må omløpsmidlene øke? || 200 ~ Fra 800 til 1000. || 100 ~ Det er økningen i gjeld. Den må ganges med 2. || 1000 ~ Det er nytt nivå, ikke økningen.
+
+# b15|Del 3: Arbeidskapital|Vekst koster penger
+M: Mer salg binder mer penger
+K: Hvordan kan en suksess gå konkurs?
+H: Når salget øker, trenger bedriften mer lager, og flere kunder skylder penger. Det må betales før pengene fra salget kommer.
+E: Salget dobles fra 1 til 2 millioner. Hvis 20 % av salget er bundet, må bedriften finne 200 000 kr ekstra.
+V: Varene kjøpes først. Kundene betaler sist. Jo raskere veksten er, jo større blir hullet i mellom.
+N: Et større tre trenger mer vann før det gir frukt.
+5: Du skal lage saft til mange flere. Da må du kjøpe masse saft først. Pengene får du etterpå.
+1: Du kjøper saft for 100 kr og selger for 150 kr. Skal du selge dobbelt så mye, må du først ha 200 kr.
+L+: Skal du selge mer, må du ofte kjøpe inn mer først. :: Det koster penger før salget.
+L-: En bedrift som vokser, har alltid god råd. :: Vekst binder penger og kan tømme kontoen.
+U: Når salget øker, øker også ___.|arbeidskapitalen|renta|skattesatsen
+U: Bare ___ i arbeidskapital går ut som penger.|økningen|snittet|navnet
+J: Salget øker raskt > Du må kjøpe flere varer > Kundene betaler senere > Kontoen går tom i mellomtida
+Q: Hvorfor binder vekst penger? || Varer og kundekreditt øker før betalingen kommer ~ Pengene går ut først. || Banken krever høyere rente av store bedrifter ~ Det er ikke hovedgrunnen. || Staten tar ekstra skatt av nye kunder ~ Det finnes ikke.
+Q: Hva skjer med arbeidskapitalen når prosjektet er slutt? || Den frigjøres, og pengene kommer tilbake ~ Lageret selges og kundene betaler. || Den er tapt, akkurat som en brukt maskin ~ Arbeidskapital slites ikke. || Den blir avskrevet over flere år ~ Bare varige driftsmidler avskrives.
+Q: Arbeidskapitalen er 20 % av salget. Salget øker fra 5 til 6 mill. Hva går ut i ekstra arbeidskapital? || 200 000 kr ~ 20 % av økningen på 1 mill. || 1 200 000 kr ~ Det er hele arbeidskapitalen, ikke økningen. || 1 000 000 kr ~ Det er økningen i salg.
+F: Forklar hvordan en lønnsom bedrift kan gå tom for penger når den vokser. || Varer må betales før kundene betaler | Jo raskere vekst, jo mer penger bindes
+O: Kapitalbehov er det bedriften trenger til maskiner og arbeidskapital.
+D: Endring i arbeidskapital i år t = andel × (salg i år t − salg i år t − 1)
+T: Økning trekkes fra kontantstrømmen. | Nedgang legges til. | I siste år kommer resten tilbake.
+G: Noen bedrifter får betalt før de betaler leverandøren. Da gir vekst penger i stedet, som i en matbutikk.
+X: «Det er endringen i arbeidskapital, ikke nivået, som påvirker kontantstrømmen.»
+S: Arbeidskapital: år 0: 100, år 1: 150, år 2: 0. Hva er virkningen på kontantstrømmen? || −100, −50, +150 ~ Økning er penger ut. Alt kommer tilbake til slutt. || −100, −150, 0 ~ Det er nivået. Du skal bruke endringen. || +100, +50, −150 ~ Fortegnene er snudd.
+
+# b16|Del 4: Risiko|Risiko som kan spres
+M: Ikke alle egg i én kurv
+K: Hvilken risiko får du ikke betalt for?
+H: Noe risiko gjelder bare én bedrift. Den forsvinner nesten når du eier mange. Annen risiko rammer alle. Den slipper du ikke unna.
+E: Én fabrikk brenner ned. Eier du 50 bedrifter, merker du det knapt. Men i en stor økonomisk krise faller nesten alle.
+V: Når noe går dårlig ett sted, går det ofte bra et annet. Det jevner seg ut. En krise som rammer alle, jevner seg ikke ut.
+N: En kurv kan falle. Ti kurver faller sjelden samtidig.
+5: Har du alle ballene i én sekk og den ryker, mister du alle. Har du mange sekker, mister du bare noen.
+1: Du har fem sparegriser. Knuser én, har du fire igjen. Men blir alt i butikken dyrere, gjelder det alle fem.
+L+: Det er tryggere å eie litt i mange bedrifter enn alt i én. :: Problemer i én bedrift betyr mindre.
+L-: Du kan spre deg bort fra all risiko. :: Risiko som rammer alle, blir igjen.
+U: Risiko som rammer alle, kalles ___ risiko.|markedsrisiko|bedriftsrisiko|brannrisiko
+U: Å eie mange ulike ting kalles å ___.|diversifisere|avskrive|budsjettere
+J: Du eier én bedrift > Den får problemer og du taper mye > Du sprer pengene på mange > Ett problem betyr lite
+Q: Hvilken risiko kan spres bort? || Den som gjelder én enkelt bedrift ~ Den jevner seg ut når du eier mange. || Den som rammer hele økonomien ~ Alle rammes samtidig. || All risiko, hvis du eier nok ~ Markedsrisikoen blir igjen.
+Q: Hvorfor får du ikke betalt for risiko som kan spres? || Fordi andre kan fjerne den gratis ~ De vil ikke kreve ekstra avkastning for den. || Fordi den alltid er veldig liten ~ Den kan være stor for den som eier én bedrift. || Fordi loven forbyr slik betaling ~ Det finnes ingen slik lov.
+Q: Hva er mest markedsrisiko? || Renta stiger, og folk handler mindre ~ Det rammer nesten alle. || Sjefen i bedriften slutter ~ Det gjelder én bedrift. || En lastebil med varer velter ~ Det gjelder én bedrift.
+F: Forklar hvorfor bare markedsrisiko gir høyere avkastningskrav. || Bedriftsrisiko kan spres bort | Markedsrisiko rammer alle og kan ikke spres
+O: Systematisk risiko er det samme som markedsrisiko. Usystematisk risiko er bedriftens egen risiko.
+D: Total risiko = systematisk risiko + usystematisk risiko. Relevant risiko for spredte eiere = systematisk (beta)
+T: Beta måler hvor mye noe svinger sammen med markedet. | Usystematisk risiko går mot null når du eier mange. | Derfor er det beta som bestemmer kravet i KVM.
+G: Dette gjelder bare eiere som faktisk har spredt pengene sine. Mange småeiere har alt i én bedrift.
+X: «For en veldiversifisert investor er bare systematisk risiko relevant, og bare den gir høyere avkastningskrav.»
+S: Prosjekt X svinger mye, men uavhengig av markedet. Hva er beta omtrent? || 0 ~ Uten samvariasjon med markedet er beta null. || 1 ~ Da ville det svingt som markedet. || Veldig høy ~ Store svingninger alene gir ikke høy beta.
+
+# b17|Del 4: Risiko|Hvem eier, og hva tåler de?
+M: Risiko avhenger av eieren
+K: Er samme prosjekt like farlig for alle?
+H: Det samme prosjektet kan være trygt for én eier og farlig for en annen. Den som har alt i én bedrift, bærer mer risiko enn den som eier litt i mange.
+E: Et oljefond taper 1 million og merker det ikke. En familie med hele formuen i butikken kan miste huset.
+V: Den som har spredt pengene, bryr seg bare om risiko som rammer alle. Den som har alt i én bedrift, må bære hele risikoen.
+N: Samme bølge: et skip duver, en robåt velter.
+5: En stor båt merker ikke den lille bølgen. En liten båt kan velte.
+1: Å miste 100 kr er lite hvis du har 10 000 kr. Har du bare 100 kr, mistet du alt.
+L+: Et tap merkes mest av den som har lite fra før. :: Det er en større del av det de har.
+L-: Alle eiere bør kreve det samme av et prosjekt. :: En eier med alt i én bedrift bærer mer risiko.
+U: En eier med alt i én bedrift bærer ___ risiko.|mer|mindre|ingen
+U: Oljefondet er en ___ eier.|spredt|liten|risikabel
+J: Eieren har alt i én bedrift > All risiko treffer eieren > Eieren vil ha mer betalt > Kravet blir høyere
+Q: Hva er en udiversifisert eier? || En som har det meste i én bedrift ~ Hele risikoen treffer eieren. || En som eier litt i mange bedrifter ~ Det er en diversifisert eier. || En som ikke tåler noen risiko ~ Det handler om hvordan pengene er plassert.
+Q: Hvorfor kan en familie si nei til et prosjekt et fond sier ja til? || Familien bærer også risikoen fondet har spredt bort ~ Derfor krever den mer. || Familien regner alltid feil på nåverdien ~ Begge kan regne riktig og få ulike svar. || Fondet får lov til å se bort fra risiko ~ Fondet ser på markedsrisikoen.
+Q: Et prosjekt gir forventet 11 %. Fondet krever 9 %. Gründeren krever 15 %. Hva skjer? || Fondet sier ja, gründeren sier nei ~ 11 er over 9, men under 15. || Begge sier ja, for 11 % er et høyt tall ~ Gründeren krever 15. || Begge sier nei, for risikoen er ulik ~ Fondets krav er dekket.
+F: Forklar hvorfor eierstrukturen kan påvirke hvilke prosjekter som blir valgt. || Spredte eiere ser bare på markedsrisiko | Eiere med alt i én bedrift bærer all risiko
+O: Eierstruktur er hvem som eier bedriften, og hvor mye av formuen deres som står der.
+D: Diversifisert eier: krav etter beta. Udiversifisert eier: krav etter total risiko
+T: Total beta = beta / korrelasjonen med markedet. | Korrelasjonen er et tall mellom 0 og 1 her. | Lav korrelasjon gir mye høyere krav for en udiversifisert eier.
+G: Det finnes ikke ett fasitkrav for gründere. Folk har ulik formue og ulik vilje til å ta risiko.
+X: «Relevant risiko avhenger av eierens portefølje, og derfor kan samme prosjekt ha ulik verdi for ulike eiere.»
+S: Beta er 1,0 og korrelasjonen med markedet er 0,5. Risikofri rente 3 %, premie 5 %. Hva er kravet for en eier med alt i bedriften? || 13 % ~ Total beta = 1 / 0,5 = 2. 3 + 2 × 5 = 13. || 8 % ~ Det er kravet for en spredt eier. || 5,5 % ~ Da ganget du beta med 0,5 i stedet for å dele.
+
+# b18|Del 4: Risiko|Beslutningstre
+M: Tegn valgene og sjansene
+K: Hvordan velger du når du ikke vet hva som skjer?
+H: Et beslutningstre er en tegning av valg og mulige utfall. Du setter sannsynlighet på hvert utfall, og regner deg bakover for å finne beste valg.
+E: Et utendørs marked gir 100 000 kr i sol og −20 000 kr i regn. Med 50 % sjanse for sol er snittet 40 000 kr. Inne gir 30 000 kr sikkert. Da velger du ute, hvis du tåler regnet.
+V: Når alt er tegnet, ser du hva som kan skje før du velger. Du glemmer ikke de dårlige utfallene.
+N: Firkant er ditt valg. Sirkel er flaks.
+5: Skal du ta med paraply? Kanskje det regner, kanskje ikke. Du tenker på begge deler før du går.
+1: Du kan få 10 kr sikkert, eller kaste mynt om 30 kr. Myntkastet gir i snitt 15 kr. I snitt er det mest.
+L+: Når du kaster mynt, er det 50 % sjanse for kron. :: To like sannsynlige utfall.
+L-: Forventet verdi er det du helt sikkert får. :: Det er et snitt hvis du gjorde det mange ganger.
+U: En firkant i treet er et ___.|valg|utfall|tap
+U: Sannsynlighetene fra én sirkel blir til sammen ___ %.|100|50|10
+J: Tegn valgene > Tegn hva som kan skje > Sett på sjanser og kroner > Regn bakover til beste valg
+Q: Hva brukes et beslutningstre til? || Å sammenligne valg når utfallet er usikkert ~ Du ser valg, sjanser og kroner samlet. || Å vise hvem som bestemmer i bedriften ~ Det er et organisasjonskart. || Å fjerne risikoen fra et prosjekt ~ Risikoen er der, men du ser den.
+Q: Hvorfor regner du bakfra? || Du må vite hva du gjør senere før du velger nå ~ Verdien nå avhenger av de senere valgene. || Det er lettere å dele enn å gange bakfra ~ Regnearten er den samme. || De siste utfallene er alltid de største ~ Det trenger de ikke være.
+Q: Lansere gir 500 med 40 % sjanse og −100 med 60 %. La være gir 0. Hva er forventet verdi av å lansere? || 140 ~ 0,4 × 500 − 0,6 × 100 = 200 − 60. || 200 ~ Du glemte tapet. || 400 ~ Du la bare sammen 500 og −100.
+F: Forklar hvordan du løser et beslutningstre. || Regn forventet verdi i sirklene | Velg det beste i firkantene, og gå bakover
+O: Forventet verdi er snittet når hvert utfall teller etter hvor sannsynlig det er. Realopsjon er verdien av å kunne ombestemme seg.
+D: Forventet verdi = sum av (sannsynlighet × verdi). I en valgnode: velg den høyeste
+T: Sjansenode (sirkel): regn snitt. | Valgnode (firkant): velg best. | Verdien av informasjon = forventet verdi med informasjon − uten.
+G: Forventet verdi ser bort fra hvor vondt et stort tap er. En liten bedrift kan velge det trygge selv om snittet er lavere.
+X: «Muligheten til å avslutte prosjektet har verdi, og beslutningstreet får fram denne fleksibiliteten.»
+S: Test koster 10. Med 50 % sjanse er resultatet bra, og lansering gir 100. Ellers gir lansering −80, men da kan du la være. Hva er verdien med test? || 40 ~ 0,5 × 100 + 0,5 × 0 − 10. || 0 ~ Da lanserte du uansett: 50 − 40 − 10. || 50 ~ Du glemte at testen koster 10.
+
+# b19|Del 4: Risiko|Simulering
+M: Prøv framtida tusen ganger
+K: Hvor ofte går prosjektet galt?
+H: I en simulering lar du datamaskinen trekke tilfeldige tall for det du er usikker på. Den regner prosjektet mange ganger. Da ser du hvor ofte det går bra.
+E: Du er usikker på pris og salg. Excel trekker nye tall 1000 ganger. I 230 av dem blir det tap. Da er sjansen for tap omtrent 23 %.
+V: Ett tall for framtida er nesten alltid feil. Tusen forsøk viser hvor stor spredningen er.
+N: Kast terningen tusen ganger, ikke én.
+5: Kast en ball mot bøtta mange ganger. Da vet du hvor ofte du treffer.
+1: Du kaster 100 ganger og treffer 30. Da treffer du omtrent 3 av 10 ganger.
+L+: Mange forsøk forteller mer enn ett. :: Flaks jevner seg ut.
+L-: En simulering viser nøyaktig hva som vil skje. :: Den viser hva som kan skje, og hvor ofte.
+U: Datamaskinen trekker ___ tall.|tilfeldige|faste|gamle
+U: Resultatet er en ___ av mulige svar.|fordeling|fasit|garanti
+J: Du er usikker på prisen > Maskinen trekker en tilfeldig pris > Den regner ut resultatet > Etter tusen runder ser du risikoen
+Q: Hva får du ut av en simulering? || Hvor ofte ulike resultater skjer ~ Du får en fordeling, ikke ett tall. || Det ene riktige svaret ~ Framtida er fortsatt usikker. || En lavere risiko i prosjektet ~ Den måler risiko, men fjerner den ikke.
+Q: Hvorfor er det bedre enn å endre ett tall om gangen? || Flere ting kan endre seg samtidig ~ Det ligner mer på virkeligheten. || Du slipper å gjette på noe tall ~ Du må fortsatt anta hvordan tallene varierer. || Du får alltid et høyere overskudd ~ Metoden endrer ikke prosjektet.
+Q: Av 1000 runder ga 150 negativ NNV. Snittet var 2 mill. Hva sier du til sjefen? || Lønnsomt i snitt, men omtrent 15 % sjanse for tap ~ Både snitt og risiko må fram. || Trygt, for snittet er godt over null ~ Tapene er fortsatt mulige. || Farlig, for 150 ganger er veldig mange ~ Det er 15 %. Sett det i sammenheng.
+F: Forklar hva en simulering viser som ett enkelt regnestykke ikke viser. || Spredningen i mulige resultater | Hvor sannsynlig et tap er
+O: Monte Carlo er navnet på metoden der tallene trekkes tilfeldig. TILFELDIG() i Excel gir et tall mellom 0 og 1.
+D: Trekk usikre tall → regn NNV → gjenta mange ganger → se på snitt, spredning og andel under null
+T: Velg fordeling for hvert usikkert tall, for eksempel normalfordeling. | Standardavvik måler spredningen. | Tall som henger sammen, må trekkes sammen.
+G: Dårlige antakelser gir dårlige svar, uansett hvor mange runder du kjører.
+X: «Simuleringen fjerner ikke usikkerheten, men gjør den synlig som en sannsynlighetsfordeling for NNV.»
+S: Hvorfor bør du bruke risikofri rente hvis du vil se på hele fordelingen av NNV? || Risikoen telles ellers to ganger ~ Både i renta og i spredningen. || Risikofri rente gir høyest NNV ~ Det er ikke en faglig grunn. || Excel krever det i simuleringer ~ Excel bryr seg ikke.
+
+# b20|Del 5: Excel|Regresjon
+M: Beste linje gjennom punktene
+K: Hvordan gjetter du salget ut fra gamle tall?
+H: Regresjon finner den rette linja som passer best med tallene du har. Linja viser hvor mye én ting endrer seg når en annen endrer seg.
+E: Du har pris og salg fra ti uker. Linja viser at du selger 5 færre for hver krone prisen øker.
+V: Enkelttall svinger tilfeldig. Linja ser på alle samtidig og finner mønsteret.
+N: Legg en linjal midt gjennom prikkene.
+5: Tegn mange prikker. Legg en blyant midt mellom dem. Blyanten viser veien prikkene går.
+1: Når det er varmt, selges mer is. Prikkene i skjemaet går oppover. Du tegner en strek midt i og ser omtrent hvor mye.
+L+: En linje gjennom punktene kan vise et mønster. :: Da kan du gjette nye verdier.
+L-: Linja treffer alltid alle punktene nøyaktig. :: Den ligger så nær som mulig, men treffer sjelden alle.
+U: Hvor bratt linja er, heter ___.|stigningstall|gjennomsnitt|restverdi
+U: R² sier hvor ___ linja passer.|godt|gammel|dyr
+J: Samle pris og salg > Tegn punktene > Finn linja som passer best > Bruk linja til å gjette salget
+Q: Hva gjør regresjon? || Finner linja som passer best ~ Den ligger så nær punktene som mulig. || Finner det høyeste salget ~ Det kan du se rett fra tallene. || Fjerner alle feil i tallene ~ Dårlige tall blir ikke bedre.
+Q: Hvorfor må du være forsiktig langt utenfor tallene dine? || Mønsteret kan være annerledes der ~ Du har ikke sett hva som skjer der. || Excel klarer ikke å regne så langt ~ Excel regner, men svaret kan være feil. || Linja blir da alltid brattere ~ En rett linje er like bratt overalt.
+Q: Linja er Q = 200 − 5P. Hvor mye selger du til 20 kr? || 100 ~ 200 − 5 × 20. || 195 ~ Du ganget ikke med prisen. || 180 ~ Du trakk fra 20, ikke 5 × 20.
+F: Forklar hvordan en bedrift kan bruke regresjon til å sette pris. || Finne sammenheng mellom pris og salg | Bruke linja til å regne ut beste pris
+O: Avhengig variabel er det du vil forklare. Forklaringsvariabel er det du bruker til å forklare.
+D: y = a + bx. I Excel: =STIGNINGSTALL(y; x) gir b, og =SKJÆRINGSPUNKT(y; x) gir a
+T: b: endring i y når x øker med 1. | a: verdien av y når x er 0. | R² er mellom 0 og 1. Høyere betyr at linja forklarer mer.
+G: Sammenheng er ikke det samme som årsak. Is og drukning øker begge om sommeren, men isen er ikke grunnen.
+X: «Regresjonen gir et anslag på etterspørselen, men samvariasjon beviser ikke årsak.»
+S: Regresjonen gir Q = 120 − 2P. Skriv prisen som funksjon av Q. || P = 60 − 0,5Q ~ 2P = 120 − Q, så del på 2. || P = 120 − 2Q ~ Da har du bare byttet bokstaver. || P = 60 − 2Q ~ Du delte 120 på 2, men ikke Q.
+
+# b21|Del 5: Excel|NNV i Excel uten å gå i fella
+M: År 0 skal utenfor formelen
+K: Hvorfor gir Excel ofte litt feil nåverdi?
+H: Excel-funksjonen for nåverdi tror at første beløp kommer om ett år. Derfor må det du betaler i dag, legges til utenfor formelen.
+E: Du betaler 1000 kr i dag og får 1100 kr om ett år. Riktig er =NNV(5 %; 1100) − 1000.
+V: Penger i dag skal ikke gjøres mindre. Legger du år 0 inn i formelen, blir alt flyttet ett år for langt.
+N: Dagens penger står utenfor parentesen.
+5: Isen du har i hånda, er her nå. Isen du får i morgen, må du vente på. De er ikke like.
+1: Du betaler 100 kr nå. Du får 110 kr om et år. Bare de 110 skal regnes om til i dag.
+L+: Penger du betaler i dag, er verdt akkurat det de er. :: De skal ikke regnes om.
+L-: Du kan legge alle beløp inn i NNV-formelen uten å tenke. :: Beløpet i dag må stå utenfor.
+U: Beløpet i år 0 skal stå ___ formelen.|utenfor|midt i|bak i
+U: Excel tror første beløp kommer om ett ___.|år|døgn|minutt
+J: Skriv beløpene for hvert år > Bruk formelen på år 1 og videre > Legg til år 0 utenfor > Da er svaret riktig
+Q: Hvor skal investeringen i år 0 stå? || Utenfor NNV-funksjonen ~ Den er allerede i dagens kroner. || Først inne i funksjonen ~ Da blir den regnet om ett år for mye. || Den skal ikke være med ~ Uten den ser alt lønnsomt ut.
+Q: Hva skjer hvis år 0 ligger inne i formelen? || Alt blir diskontert ett år for mye ~ Svaret blir riktig NNV delt på (1 + r). || Excel gir en feilmelding med en gang ~ Du får et tall, og det er derfor det er farlig. || Internrenta blir også feil i arket ~ IR-funksjonen skal ha med år 0.
+Q: Hvilken formel er riktig? År 0 ligger i B1, og år 1–3 i C1:E1. Krav i A1. || =NNV(A1;C1:E1)+B1 ~ B1 er negativ, så den legges til. || =NNV(A1;B1:E1) ~ Her er år 0 inne i formelen. || =NNV(A1;C1:E1)-B1 ~ Minus minus blir pluss når B1 er negativ.
+F: Forklar fella i NNV-funksjonen, og hvordan du unngår den. || Excel regner første beløp som ett år fram i tid | År 0 legges til utenfor
+O: I norsk Excel heter nåverdi av ulike beløp NNV, og internrente IR. Like beløp hver periode bruker NÅVERDI og AVDRAG. I noen versjoner kan navnene variere.
+D: =NNV(rente; år1:årN) + år0. Internrente: =IR(år0:årN)
+T: Investeringen skrives med minus. | IR trenger minst ett negativt og ett positivt tall. | AVDRAG(rente; antall; lån) gir fast beløp per periode.
+G: Funksjonene tror at det er like lang tid mellom hvert beløp. Er det ulike datoer, trengs en annen funksjon.
+X: «NNV-funksjonen forutsetter at første kontantstrøm kommer i slutten av periode 1.»
+S: Du la år 0 inne i formelen og fikk 1 000 kr. Kravet er 10 %. Hva er riktig NNV? || 1 100 kr ~ Gang med 1,10 for å rette opp ett år for mye. || 909 kr ~ Da delte du en gang til. || 1 000 kr ~ Alt er diskontert ett år for mye.
+
+# b22|Del 5: Excel|Målsøking og Problemløser
+M: La Excel finne tallet
+K: Må du prøve deg fram for hånd?
+H: Målsøking finner det ene tallet som gir svaret du vil ha. Problemløser finner den beste løsningen når du kan endre flere tall og har grenser.
+E: Du vil vite hvilken pris som gir null i overskudd. Målsøking prøver priser til overskuddet er 0.
+V: Excel kan prøve tusenvis av tall på et sekund. Du må bare si hva du vil oppnå, og hva som kan endres.
+N: Målsøking: ett mål, ett tall. Problemløser: best mulig, med grenser.
+5: Du gjemmer en ball. Noen sier varmere og kaldere til du finner den. Excel leter på samme måte.
+1: Du vil ha 100 kr igjen. Excel prøver mange priser til det blir akkurat 100 kr.
+L+: Excel kan lete seg fram til et tall for deg. :: Den prøver mange ganger veldig raskt.
+L-: Målsøking kan endre ti tall samtidig. :: Den endrer bare ett. Problemløser kan endre flere.
+U: Målsøking endrer ___ celle.|én|to|alle
+U: En grense i Problemløser heter en ___.|betingelse|rente|kolonne
+J: Velg cella med svaret > Si hvilket svar du vil ha > Velg cella som kan endres > Excel finner tallet
+Q: Når bruker du Målsøking? || Når ett tall skal gi et bestemt svar ~ For eksempel overskudd lik 0. || Når du vil lage et fint diagram ~ Det er en annen funksjon. || Når flere tall har hver sin grense ~ Da trenger du Problemløser.
+Q: Hvorfor trenger du Problemløser når kapasiteten er knapp? || Den kan ta hensyn til grenser ~ Målsøking kjenner ingen grenser. || Den kan øke kapasiteten din ~ Den regner bare, kapasiteten er den samme. || Den er raskere på små tall ~ Farten er ikke grunnen.
+Q: Du skal finne mengden av to varer som gir størst overskudd, med maks 40 timer. Hva gjør du? || Problemløser: størst overskudd, endre begge mengdene, timer ≤ 40 ~ Alle tre delene må være med. || Målsøking: sett overskudd lik 40 ved å endre timene ~ 40 er en grense, ikke målet. || Problemløser: størst antall timer, endre bare overskuddet ~ Det er overskuddet som skal bli størst.
+F: Forklar forskjellen på Målsøking og Problemløser. || Målsøking: ett tall, ett bestemt svar | Problemløser: beste løsning, flere tall og grenser
+O: Målcelle er det du vil gjøre størst eller minst. Variabelceller er det Excel får endre.
+D: Problemløser: maks eller min målcelle, ved å endre variabelceller, når betingelsene holder
+T: Skyggepris i følsomhetsrapporten viser verdien av én enhet mer kapasitet. | Er ikke grensa brukt opp, er skyggeprisen 0. | Scenarioer lagrer flere sett med tall, som dårlig, normal og god.
+G: Problemløser kan stoppe på en løsning som bare er best i nærheten. Prøv med ulike starttall.
+X: «Skyggeprisen gjelder bare så lenge den samme begrensningen er bindende.»
+S: Rapporten viser skyggepris 80 kr for maskintimer og 0 kr for lager. Hva bør du gjøre? || Skaffe flere maskintimer hvis de koster under 80 kr ~ Hver time gir 80 kr mer. || Skaffe mer lagerplass, for den er gratis ~ Skyggepris 0 betyr at mer plass ikke hjelper. || Kutte maskintimer, for de koster 80 kr ~ 80 kr er gevinsten, ikke kostnaden.
+
+# b23|Del 5: Excel|HVIS og scenarioer
+M: Hvis dette skjer, gjør det
+K: Hvordan får du Excel til å velge?
+H: Med HVIS sjekker Excel om noe er sant. Er det sant, får du ett svar. Er det ikke sant, får du et annet.
+E: =HVIS(B1>100;"Bestill";"Vent") skriver «Bestill» når tallet i B1 er over 100.
+V: Virkeligheten har regler, som rabatt over et visst antall. Med HVIS følger regnearket regelen av seg selv.
+N: Spørsmål; ja-svar; nei-svar.
+5: Hvis det regner, tar du støvler. Hvis ikke, tar du joggesko.
+1: Hvis du har mer enn 50 kr, kjøper du pizza. Hvis ikke, lager du brødskive. Excel kan følge samme regel.
+L+: HVIS trenger noe å sjekke. :: Først kommer spørsmålet.
+L-: HVIS gir alltid samme svar. :: Svaret avhenger av om det er sant.
+U: HVIS har tre deler: test, ja og ___.|nei|kanskje|sum
+U: Et sett med tall for «dårlig år» er et ___.|scenario|diagram|filter
+J: Excel sjekker spørsmålet > Er det sant, brukes første svar > Er det usant, brukes andre svar > Tallene oppdateres av seg selv
+Q: Hva står først i en HVIS-formel? || Det som skal sjekkes ~ Så kommer ja-svaret og nei-svaret. || Svaret når det stemmer ~ Det står i midten. || Svaret når det er feil ~ Det står til slutt.
+Q: Hvorfor bør skattesatsen stå i en egen celle? || Da kan du endre den ett sted ~ Alle formler følger med. || Da slipper du å betale skatt ~ Excel endrer ikke skatten. || Da blir arket penere å se på ~ Det viktigste er at det blir rett.
+Q: Skatten er 22 % av overskudd, men 0 ved tap. Overskuddet er i B5. Hva skriver du? || =HVIS(B5>0;B5*0,22;0) ~ Ved tap blir skatten 0. || =HVIS(B5>0;0;B5*0,22) ~ Ja og nei er byttet om. || =B5*0,22 ~ Da blir skatten negativ ved tap.
+F: Forklar hva HVIS gjør, med et eget eksempel. || Den sjekker om noe er sant | Den gir ulikt svar for ja og nei
+O: Absolutt cellereferanse, som $B$1, låser cella når du kopierer formelen.
+D: =HVIS(test; verdi hvis sant; verdi hvis usant)
+T: Bruk > < >= <= = og <> i testen. | Tekst må stå i anførselstegn. | Skill tall du antar, fra formler du regner med.
+G: Mange HVIS inni hverandre blir vanskelige å lese. Del dem opp i flere celler.
+X: «En god modell har forutsetninger i egne celler, slik at følsomhet kan testes uten å endre formler.»
+S: En vare koster 50 kr, men 40 kr for alle hvis du kjøper minst 100. Antallet er i A1. Hva er totalprisen? || =A1*HVIS(A1>=100;40;50) ~ Først velges prisen, så ganges den. || =A1*HVIS(A1>100;40;50) ~ Ved akkurat 100 blir prisen feil. || =HVIS(A1>=100;40;50) ~ Det er stykkprisen, ikke totalen.
