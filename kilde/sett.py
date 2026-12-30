@@ -18,7 +18,7 @@ r("\n</style></head>","\n.cl{border:0;border-radius:20px;padding:24px;width:min(
 k=open('skall.js').read()
 r("const boot=d=>",k+"\nconst boot=d=>")
 if os.environ.get('TEST'):
-    s=s.replace('const boot=d=>','Object.assign(window,{GEN,regnUt,SIDE,sporsmal,nar,exRiktig,krav,S,ga,A,tegn,lagre,kortl,alleV});\nconst boot=d=>')
+    s=s.replace('const boot=d=>','Object.assign(window,{lagKo,GEN,regnUt,SIDE,sporsmal,nar,exRiktig,krav,S,ga,A,tegn,lagre,kortl,alleV});\nconst boot=d=>')
 ut=os.environ.get('UT','assets');os.makedirs(ut+'/f',exist_ok=True);os.makedirs(ut+'/lib',exist_ok=True)
 open(ut+'/index.html','w').write(s)
 N='/home/claude/npmhent/node_modules/'
