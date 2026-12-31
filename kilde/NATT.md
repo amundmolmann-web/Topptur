@@ -33,11 +33,11 @@ Ingenting står først nå. Velg fra listene.
 - Vektene er valgt med skjønn og prøvd i en simulering. De er ikke målt mot ekte eksamener.
 
 ## Liste, stoff
-1. **Faktasjekk** alle temaer mot kilder, omtrent 10 om gangen: først pakke 1 (bok, sok, org, str), så startpakken i `test/grunnlag.json`. Rett feil, skjeve svaralternativer og riktige svar som er tydelig lengst.
+1. **Faktasjekk**: alle temaer er lest og regnet etter én gang (versjon 9), men de fleste er ikke slått opp i kilder. Ta omtrent 10 om gangen mot kilder, viktigste først. Rett feil, skjeve svaralternativer og riktige svar som er tydelig lengst.
 2. **Hull i pensum:** sammenlign med emnebeskrivelser og vanlige lærebøker i fagene. Fyll det som sannsynligvis kommer på eksamen.
-3. **Eksamensoppgaver:** minst åtte per fag, med løsning og poeng. I dag: bok 7, org 3, sok 5, str 2.
+3. **Eksamensoppgaver:** minst åtte per fag, med løsning og poeng. I dag: bok 7, org 5, sok 5, str 3.
 4. **Flere spørsmål per tema** på nivå to og tre, så brukeren ikke kjenner igjen svaret.
-5. **Regnetyper** som mangler: saldoavskrivning, beslutningstre med test, realrente, Hartwick, Gini.
+5. **Regnetyper** som mangler: saldoavskrivning, realrente, Hartwick, Gini.
 6. **Simuler semesteret** med mange fag og svake svar. Juster repetisjonen hvis noe fag blir hengende.
 
 ## Liste, bruk og lyst
@@ -53,4 +53,4 @@ Se `fag/bok.txt` for formatet, og `fag/les.py` for hvordan et ark blir en pakke.
 ## Logg
 - 2026-12-30: Klargjort. Siste versjon ute er 7. «Hva er nytt» under Oppgraderinger er laget, men kommer først med versjon 8.
 - 2026-12-31: Versjon 8. Stå-sjansen er laget, med ett neste steg per fag. Simulert med oppdiktede svar i 18 uker: jevn øving med 70 % riktig og tester ga omtrent 70 til 90, uten tester omtrent 45 til 85 (lavest i faget med innlevering som ikke er levert), og stopp etter to uker ga omtrent 5. Ikke kontrollert fagstoff denne gangen. Neste: faktasjekk av de første ti temaene i pakke 1.
-- Versjon 9: Alle temaene i bok (b01–b23) og sok (s01–s24) i pakke 1 er lest gjennom, og regnestykkene regnet etter. Bare noen punkter er slått opp i kilder: eiernes krav i KVM, saldosatser, kontantstrøm og emnebeskrivelsen i bok. Rettet i pakke 2: b07 (6,83 % skulle vært 7,18 %), s08 (26 % skulle vært 46 %), s03 (setning om vekst og teknologi som bare gjaldt én modelltype), s09 (språk), s24 (BNP gjelder ferdige varer og tjenester). Fire riktige svar i sok var tydelig lengst og er kortet ned (s04, s15, s18, s20). Nytt: tema b24 og oppgave e-b5 om overskudd og kontantstrøm, etter emnebeskrivelsen. Neste: org og str i pakke 1, så startpakken.
+- Versjon 9: Alle 77 temaene i pakke 1 og de 35 i startpakken er lest gjennom, og regnestykkene regnet etter. Bare noen punkter er slått opp i kilder: eiernes krav i KVM, saldosatser, kontantstrøm, grensene i CSRD og emnebeskrivelsen i bok. Rettet i pakke 2: b07 (6,83 % skulle vært 7,18 %), s08 (26 % skulle vært 46 %), s03 (setning om vekst og teknologi som bare gjaldt én modelltype), s09 (språk), s24 (BNP gjelder ferdige varer og tjenester). Fire riktige svar i sok var tydelig lengst og er kortet ned (s04, s15, s18, s20), og ett i str (t07). Språk rettet i t05. Nytt: tema b24 og oppgave e-b5 om overskudd og kontantstrøm, etter emnebeskrivelsen. Nye oppgaver e-t2, e-o3 og e-o4. Nye regnetyper `konto` og `tretest`. I startpakken er to spørsmål som viste til et eksempel brukeren ikke så, skrevet om (start-10, start-18), og en for bastant setning om fattigdom er dempet (start-28). Neste: brukervennlighet eller det å komme i gang.

@@ -597,6 +597,140 @@
     }
    ],
    "hva": "BNP er verdien av alle ferdige varer og tjenester som blir laget i et land på ett år. Det måler ikke helse, natur, fritid eller fordeling."
+  },
+  "t05": {
+   "fag": "str",
+   "forklar": {
+    "s": "Forklar hvorfor en bedrift må velge posisjon.",
+    "punkter": [
+     "Lave kostnader og et særpreg krever ulike valg",
+     "Står du midt i mellom, vinner andre"
+    ]
+   }
+  },
+  "t07": {
+   "fag": "str",
+   "dypt": {
+    "ord": "CSRD er EU-regelen om bærekraftsrapportering. ESRS er standardene som sier hva som skal med. Regelen ble gjort smalere i 2026, så langt færre bedrifter må følge den.",
+    "modell": "Vesentlig tema = vesentlig påvirkning ELLER vesentlig finansiell risiko eller mulighet",
+    "tegn": [
+     "Impact materiality: innenfra og ut.",
+     "Financial materiality: utenfra og inn.",
+     "I EU gjelder kravet nå bedrifter med over 1000 ansatte og over 450 mill. euro i omsetning."
+    ],
+    "grense": "Vurderingen bygger på skjønn. Bedriften velger selv hvem den spør, og kan havne på det som er behagelig. Reglene endres ofte, så sjekk siste versjon.",
+    "eksamen": "“Under double materiality, a topic is material if either the impact or the financial perspective is met.”",
+    "q": {
+     "s": "Hvem kan bruke tankegangen selv om loven ikke krever det?",
+     "o": [
+      {
+       "t": "Alle bedrifter, også de små",
+       "h": "Den er nyttig i en case også for små."
+      },
+      {
+       "t": "Bare børsnoterte bedrifter i EU",
+       "h": "Metoden er ikke forbudt for andre."
+      },
+      {
+       "t": "Ingen, for regelen er fjernet",
+       "h": "Den er smalere, ikke borte."
+      }
+     ]
+    }
+   }
+  },
+  "start-18": {
+   "fag": "bok",
+   "dypt": {
+    "ord": "Dekningsbidrag er pris minus variabel kostnad. Flaskehals er det som stopper deg fra å lage mer. Skyggepris er hva én ekstra time er verdt.",
+    "modell": "Dekningsbidrag per time = dekningsbidrag per vare / timer per vare",
+    "tegn": [
+     "Eksempel: 100 timer. Stol gir 200 kr på 1 time, maks 60 solgt. Bord gir 500 kr på 4 timer.",
+     "60 stoler bruker 60 timer og gir 12 000 kr.",
+     "40 timer igjen gir 10 bord og 5000 kr. Samlet 17 000 kr."
+    ],
+    "grense": "Metoden virker for én flaskehals. Er flere ting knappe samtidig, må du bruke lineær programmering, for eksempel Problemløser i Excel.",
+    "eksamen": "«Produktene rangeres etter dekningsbidrag per knapp faktor, ikke per enhet.»",
+    "q": {
+     "s": "Du lager alt du får solgt av stoler. Resten av tida lager du bord, som gir 500 kr og tar 4 timer. Hva er én ekstra time omtrent verdt?",
+     "o": [
+      {
+       "t": "125 kr, for timen går til bord",
+       "h": "Du får ikke solgt flere stoler. Bord gir 500 / 4 = 125 kr per time."
+      },
+      {
+       "t": "200 kr, for timen går til en stol",
+       "h": "Du får ikke solgt flere stoler, så en stol til gir ingenting."
+      },
+      {
+       "t": "500 kr, for timen gir ett bord til",
+       "h": "Et bord tar 4 timer, så én time gir en firedel."
+      }
+     ]
+    }
+   }
+  },
+  "start-10": {
+   "fag": "sok",
+   "dypt": {
+    "ord": "Grenseprodukt er det du får ekstra av én enhet til. Kapital er maskiner, bygg og utstyr.",
+    "modell": "Y = K^α × L^(1−α), der α er mellom 0 og 1",
+    "tegn": [
+     "Y er produksjonen. K er kapital. L er arbeid.",
+     "α (alfa) sier hvor mye kapitalen betyr, ofte omtrent en tredel.",
+     "Med α = 0,5 og L = 100: K = 100 gir 100. K = 200 gir omtrent 141, ikke 200."
+    ],
+    "grense": "Avtagende utbytte gjelder når bare én ting øker. Dobler du både maskiner og folk, dobles produksjonen i denne modellen. Det kalles konstant skalautbytte.",
+    "eksamen": "«Når kapitalen øker og arbeidskraften er uendret, faller kapitalens grenseprodukt.»",
+    "q": {
+     "s": "Et land dobler både maskiner og arbeidere. Teknologien er lik. Hva skjer med produksjonen i Solow-modellen?",
+     "o": [
+      {
+       "t": "Den dobles, fordi begge deler øker like mye",
+       "h": "Dette er konstant skalautbytte. Ingenting blir en flaskehals."
+      },
+      {
+       "t": "Den øker, men til mindre enn det dobbelte",
+       "h": "Det gjelder når bare maskinene dobles."
+      },
+      {
+       "t": "Den er uendret, fordi utbyttet er avtagende",
+       "h": "Avtagende utbytte betyr mindre økning, ikke ingen økning."
+      }
+     ]
+    }
+   }
+  },
+  "start-28": {
+   "fag": "sok",
+   "dypt": {
+    "ord": "Lønnsandelen er delen av inntekten som går til arbeid. Gini-koeffisienten måler ulikhet. Konvergens betyr at fattige land tar igjen rike.",
+    "modell": "Gini: 0 = alle har likt, 1 = én har alt",
+    "tegn": [
+     "Jo høyere tall, jo større ulikhet.",
+     "I modellen Y = K^α × L^(1−α) får kapital andelen α og arbeid 1 − α.",
+     "Med α = 0,3 går 30 % til kapital og 70 % til arbeid."
+    ],
+    "grense": "To land kan ha samme Gini og likevel ulik fordeling. Thomas Piketty hevder at ulikheten øker når avkastningen er høyere enn veksten. Andre mener politikk, utdanning og teknologi betyr mer.",
+    "eksamen": "«Vekst kan redusere fattigdom, men virkningen avhenger av hvordan inntekten fordeles.»",
+    "q": {
+     "s": "Solow-modellen sier at fattige land bør vokse raskere enn rike. Hvorfor skjer det ikke alltid?",
+     "o": [
+      {
+       "t": "Fordi landene er ulike i sparing, utdanning og styresett",
+       "h": "Konvergensen gjelder land som ellers er like. Det kalles betinget konvergens."
+      },
+      {
+       "t": "Fordi rike land har stigende utbytte av alle maskinene sine",
+       "h": "Modellen bygger på avtagende utbytte."
+      },
+      {
+       "t": "Fordi fattige land har altfor mange maskiner",
+       "h": "De har som regel få maskiner per arbeider."
+      }
+     ]
+    }
+   }
   }
  },
  "oppg": {
@@ -615,6 +749,55 @@
     "Penger er bundet hos kunder og i lager, og varebil og avdrag er betalt"
    ],
    "losning": "a) Før skatt: 5 000 000 − 3 000 000 − 1 400 000 − 200 000 − 50 000 = 350 000 kr. Skatt: 0,22 × 350 000 = 77 000 kr. Etter skatt: 273 000 kr.\nb) Start med 273 000. Legg til avskrivningen på 200 000. Trekk fra 250 000 for økte kundefordringer og 100 000 for økt lager. Legg til 80 000 for økt leverandørgjeld. Driften ga 203 000 kr.\nc) 240 000 + 203 000 − 300 000 (varebil) − 100 000 (avdrag) = 43 000 kr.\nd) 43 000 + 250 000 = 293 000 kr.\ne) Butikken tjener penger, men 250 000 kr sitter hos kundene og 100 000 kr i lageret. Varebilen og avdraget er betalt fra kontoen, men er ikke kostnader i år. Bilen blir en kostnad litt etter litt, gjennom avskrivning."
+  },
+  "e-t2": {
+   "fag": "str",
+   "nr": 12,
+   "min": 45,
+   "tittel": "Maten som ble kastet",
+   "s": "A Norwegian grocery chain has 50 stores. Every day, each store throws away food that is close to its use-by date. The CEO asks: “Should we sell this food in cheap surprise boxes?”\n\nData per store per day: 30 boxes at 50 kr each. Extra staff costs 500 kr per day, no matter how many boxes are sold. You estimate that 20 % of the boxes replace a normal sale, and each lost sale costs 40 kr in lost profit. The stores are open 300 days a year. The food is already paid for and would otherwise be thrown away.\n\nSvar på norsk eller engelsk.\na) Skriv ett klart problem som spørsmål.\nb) Hva gir boksene per butikk per dag, og for hele kjeden per år?\nc) Hvor mange bokser må en butikk selge per dag for ikke å tape penger?\nd) Bruk dobbel vesentlighet på matsvinn. Nevn én virkning hver vei.\ne) Brød er 5 % av matsvinnet. Kjeden halverer brødsvinnet og vil reklamere med «Vi har halvert matsvinnet». Hva er galt?\nf) Gi en anbefaling med to grunner og én risiko.",
+   "punkter": [
+    "Et avgrenset spørsmål",
+    "760 kr per butikk per dag",
+    "11,4 millioner kr i året for kjeden",
+    "Minst 12 bokser per dag",
+    "Én virkning ut mot verden og én inn mot bedriften",
+    "Svinnet falt bare 2,5 % totalt, så påstanden villeder",
+    "Anbefaling først, med to grunner og en risiko"
+   ],
+   "losning": "a) Hvordan kan kjeden tjene penger på mat med kort dato det neste året, uten å tape mye vanlig salg?\nb) Salg: 30 × 50 = 1 500 kr. Tapt vanlig salg: 20 % av 30 = 6 bokser, og 6 × 40 = 240 kr. Resultat: 1 500 − 500 − 240 = 760 kr per dag. Kjeden: 760 × 50 × 300 = 11 400 000 kr i året. Maten er alt betalt, så den er ikke en ny kostnad.\nc) Hver boks gir i snitt 50 − 0,20 × 40 = 42 kr. 500 / 42 = 11,9. Butikken må selge minst 12 bokser.\nd) Ut mot verden: mat som kastes, har brukt jord, vann og energi til ingen nytte. Inn mot bedriften: svinn koster penger, og strengere regler eller misfornøyde kunder kan koste mer.\ne) Halvparten av 5 % er 2,5 %. Det totale svinnet falt bare 2,5 %. Påstanden skjuler hva tallet gjelder, og er grønnvasking. Bedre: «Vi har halvert brødsvinnet siden i fjor», med tall som kan sjekkes.\nf) Vi anbefaler å prøve boksene i fem butikker i tre måneder. De tjener penger fra 12 bokser om dagen, og de gir mindre svinn. Risiko: flere faste kunder bytter til boksene. Tiltak: mål vanlig salg hver uke, og juster antall bokser."
+  },
+  "e-o3": {
+   "fag": "org",
+   "nr": 13,
+   "min": 40,
+   "tittel": "Feilen i matbutikken",
+   "s": "En matkjede oppdager at et barneprodukt er merket feil. Det inneholder nøtter, men det står ikke på pakken. Ett barn har fått en allergisk reaksjon. Ledelsen venter i to dager «til alt er undersøkt». Så skriver den på nettsiden: «Vi beklager dersom noen har opplevd ubehag.» En ansatt hadde sagt fra om feilen en måned før, men fikk aldri svar.\n\na) Hva burde kjeden sagt først, og når?\nb) Hva er galt med setningen på nettsiden? Bruk begrepet etos.\nc) Hvor mye ansvar vil folk gi kjeden? Bruk Coombs sin teori (SCCT).\nd) Hva sier saken om intern kommunikasjon og psykologisk trygghet?\ne) Skriv en ny melding på tre til fem setninger.",
+   "punkter": [
+    "Sikkerhet først: hva folk skal gjøre, med en gang",
+    "Setningen er vag og tar ikke ansvar, og det svekker etos",
+    "Krisen kunne vært unngått, så folk gir mye ansvar",
+    "Den ansatte fikk ikke svar, så tilbakemeldingen stoppet",
+    "Lite trygghet eller dårlige veier for å si fra",
+    "Ny melding med fakta, råd, beklagelse og neste oppdatering"
+   ],
+   "losning": "a) Med en gang: hvilket produkt det gjelder, at det inneholder nøtter, og at det ikke må spises av folk med nøtteallergi. Kjeden trenger ikke vite årsaken før den advarer.\nb) «Dersom noen har opplevd ubehag» gjør skaden liten og usikker, selv om et barn ble sykt. Etos er tilliten til avsenderen. Den svekkes når kjeden virker mer opptatt av seg selv enn av barnet.\nc) Kjeden fikk beskjed på forhånd og gjorde ingenting. Da hører krisen til typen som kunne vært unngått. Folk gir mye ansvar, og teorien sier at kjeden bør beklage tydelig og gjøre opp for skaden.\nd) Den ansatte sa fra, men fikk ikke svar. Da stopper kommunikasjonen etter ett ledd. Skjer det ofte, lærer folk at det ikke nytter å si fra, og færre gjør det. Ledelsen må svare, takke og vise hva som ble gjort.\ne) «Vi har solgt et barneprodukt som inneholder nøtter uten at det står på pakken. Har du nøtteallergi i familien, må det ikke spises. Lever det i butikken, så får du pengene tilbake. Et barn er blitt sykt, og det er vårt ansvar. Vi beklager, og gir ny informasjon klokka 14.»"
+  },
+  "e-o4": {
+   "fag": "org",
+   "nr": 14,
+   "min": 35,
+   "tittel": "Teamet i tre land",
+   "s": "Et team har medlemmer i Norge, Japan og Brasil. De møtes bare på video og chat. Den norske lederen spør i hvert møte: «Er alle enige?» Ingen sier noe. Etterpå viser det seg at to oppgaver er misforstått. Lederen skriver i felleschatten: «Hvorfor sa dere ikke fra? Dere må være mer direkte.» Etter det blir det enda stillere.\n\na) Hvorfor er «Er alle enige?» et dårlig spørsmål?\nb) Forklar stillheten med to ulike teorier eller begreper.\nc) Hva er problemet med meldingen i felleschatten? Se på både innhold og kanal.\nd) Gi tre konkrete råd til lederen.\ne) Hvorfor bør lederen være forsiktig med å forklare alt med kultur?",
+   "punkter": [
+    "Spørsmålet er lukket og sjekker ikke forståelsen",
+    "To begreper, som maktavstand, høykontekst eller psykologisk trygghet",
+    "Kritikk foran alle kan gi tap av ansikt og mindre trygghet",
+    "Kanalen er mager for en følsom sak",
+    "Tre konkrete råd, for eksempel skriftlige innspill før møtet",
+    "Kulturmodeller beskriver snitt, ikke enkeltpersoner"
+   ],
+   "losning": "a) Det er et lukket spørsmål, og det letteste svaret er å tie. Det viser ikke hva folk har forstått. Et bedre spørsmål er: «Hva er det første du gjør i morgen?»\nb) Maktavstand: noen er vant til at man ikke sier imot en leder foran andre. Psykologisk trygghet: tør folk ikke å innrømme at de er usikre, tier de. Et tredje mulig begrep er høykontekst: stillhet kan bety «jeg er ikke enig», men den norske lederen leser det som ja.\nc) Innholdet legger skylden på de andre og ber dem snakke som lederen. Kanalen er åpen for alle og mangler stemme og ansikt. Kritikk foran andre gjør det mer risikabelt å si fra neste gang.\nd) La alle skrive spørsmål før møtet. Be hver person si med egne ord hva de skal gjøre. Ta en kort samtale på tomannshånd med hver, og spør hva som gjør det lett eller vanskelig å si fra.\ne) Hofstede og Hall beskriver snitt for grupper, ikke enkeltpersoner. Stillheten kan også komme av dårlig lyd, språk, uklare oppgaver eller lederens egen stil. Spør i stedet for å anta."
   }
  }
 }
