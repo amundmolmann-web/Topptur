@@ -47,6 +47,9 @@ Ingenting står først nå. Velg fra listene.
 4. **Brukervennlighet:** gå gjennom bildene i `/tmp/skjerm`. Finn det ene stedet der noen lettest stopper opp, og gjør det enklere.
 5. **Tilgjengelighet:** kontrast, tekststørrelse og mørk visning.
 
+## Nettutgaven
+Den samme `app`-mappen vises også på nett for PC, på https://amundmolmann-web.github.io/Topptur/app/. `nett.js` svarer på det telefonappen ellers gjør. Alle adresser i appen må derfor være relative (`lib/…`, ikke `/lib/…`). Prøvene dekker begge.
+
 ## Stoffark
 Se `fag/bok.txt` for formatet, og `fag/les.py` for hvordan et ark blir en pakke. Oppgaver ligger under `oppg` i pakken, med `fag, tittel, min, nr, s, punkter, losning`.
 
@@ -54,3 +57,4 @@ Se `fag/bok.txt` for formatet, og `fag/les.py` for hvordan et ark blir en pakke.
 - 2026-12-30: Klargjort. Siste versjon ute er 7. «Hva er nytt» under Oppgraderinger er laget, men kommer først med versjon 8.
 - 2026-12-31: Versjon 8. Stå-sjansen er laget, med ett neste steg per fag. Simulert med oppdiktede svar i 18 uker: jevn øving med 70 % riktig og tester ga omtrent 70 til 90, uten tester omtrent 45 til 85 (lavest i faget med innlevering som ikke er levert), og stopp etter to uker ga omtrent 5. Ikke kontrollert fagstoff denne gangen. Neste: faktasjekk av de første ti temaene i pakke 1.
 - Versjon 9: Alle 77 temaene i pakke 1 og de 35 i startpakken er lest gjennom, og regnestykkene regnet etter. Bare noen punkter er slått opp i kilder: eiernes krav i KVM, saldosatser, kontantstrøm, grensene i CSRD og emnebeskrivelsen i bok. Rettet i pakke 2: b07 (6,83 % skulle vært 7,18 %), s08 (26 % skulle vært 46 %), s03 (setning om vekst og teknologi som bare gjaldt én modelltype), s09 (språk), s24 (BNP gjelder ferdige varer og tjenester). Fire riktige svar i sok var tydelig lengst og er kortet ned (s04, s15, s18, s20), og ett i str (t07). Språk rettet i t05. Nytt: tema b24 og oppgave e-b5 om overskudd og kontantstrøm, etter emnebeskrivelsen. Nye oppgaver e-t2, e-o3 og e-o4. Nye regnetyper `konto` og `tretest`. I startpakken er to spørsmål som viste til et eksempel brukeren ikke så, skrevet om (start-10, start-18), og en for bastant setning om fattigdom er dempet (start-28). Neste: brukervennlighet eller det å komme i gang.
+- Versjon 9 har også fått nettutgaven for PC. Prøvd på 1366 og 360 px.

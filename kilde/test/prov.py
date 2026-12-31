@@ -77,5 +77,23 @@ with sync_playwright() as p:
             if k.get('fag') and k.get('q'):d['kort'][i]={**k,'niva':3,'sist':'2026-12-21','neste':'2027-01-20'};t.append(i)
     g,er,_=ny(b,fil=d);e=g.evaluate("()=>JSON.parse(sessionStorage.getItem('fil'))")
     krev('øvingen overlever nytt stoff',all(e['kort'][i]['niva']==d['kort'][i]['niva'] and e['kort'][i]['sist']==d['kort'][i]['sist'] for i in set(t)) and e['fag']['bok']['eksamen']=='2027-05-20' and e['logg']==d['logg'] and e['valg']['avtale']==d['valg']['avtale'] and not er,str(er))
+    # nettutgaven på PC: samme app uten telefondelen, under en undermappe
+    NB='https://amundmolmann-web.github.io/Topptur/app/'
+    def nett(r):
+        u=r.request.url
+        if not u.startswith(NB):return r.abort()
+        f=APP+'/'+(u[len(NB):].split('#')[0].split('?')[0] or 'index.html')
+        r.fulfill(content_type=mimetypes.guess_type(f)[0] or 'application/octet-stream',body=open(f,'rb').read()) if os.path.exists(f) else r.fulfill(status=404)
+    for bredde in(1366,360):
+        c=b.new_context(viewport=dict(width=bredde,height=768),timezone_id='Europe/Oslo',reduced_motion='reduce',accept_downloads=True);er=[];tapt=[];c.route('**/*',nett);g=c.new_page();g.on('pageerror',lambda e:er.append(str(e)[:300]));g.on('response',lambda r:tapt.append(r.url) if r.status>=400 else None);g.on('requestfailed',lambda r:tapt.append(r.url))
+        g.goto(NB);g.wait_for_timeout(1200);krev(f'nett {bredde}: starter med alle temaer',g.evaluate("Object.keys(S.kort).length")>=112 and 'Fagene dine' in g.inner_text('body') and 'Skal jeg minne deg' not in g.inner_text('body'))
+        g.screenshot(path=f'/tmp/skjerm/nett-hjem-{bredde}.png')
+        br=g.evaluate("""async()=>{const br=[],V=[...new Set(alleV().filter(x=>!x.a).map(x=>x.v))];for(const v of V){ga(v);await new Promise(r=>setTimeout(r,12));if(document.documentElement.scrollWidth>innerWidth||!document.querySelector('#app').innerText.trim())br.push(v)}return br}""");krev(f'nett {bredde}: alle visninger får plass',not br,str(br))
+        g.evaluate("S.min=3;ga('hjem')");g.wait_for_timeout(100);g.locator('.pri.stort').first.click();g.wait_for_timeout(200);g.screenshot(path=f'/tmp/skjerm/nett-okt-{bredde}.png');krev(f'nett {bredde}: en tur kan fullføres',spill(g)>0)
+        g.evaluate("ga('kopi')");g.wait_for_timeout(150);g.screenshot(path=f'/tmp/skjerm/nett-kopi-{bredde}.png')
+        with g.expect_download() as d_:g.click('[data-a=kopi-ut]')
+        kopi=open(d_.value.path(),'rb').read();g.goto(NB);g.reload();g.wait_for_timeout(900);krev(f'nett {bredde}: husker øvingen etter ny åpning',g.evaluate("Object.values(S.kort).some(k=>k.sist)"))
+        c2=b.new_context();c2.route('**/*',nett);h=c2.new_page();h.goto(NB);h.wait_for_timeout(900);h.evaluate("ga('kopi')");h.set_input_files('#kopif',files=[dict(name='kopi.json',mimeType='application/json',buffer=kopi)]);h.wait_for_timeout(300);krev(f'nett {bredde}: øvingen kan flyttes med en fil',h.evaluate("Object.values(S.kort).filter(k=>k.sist).length")==g.evaluate("Object.values(S.kort).filter(k=>k.sist).length"));c2.close()
+        krev(f'nett {bredde}: ingen feil og alt lastes',not er and not tapt,str(er+tapt));c.close()
     b.close()
 print('\n'+('ALT ER I ORDEN' if not FEIL else 'STOPP: '+'; '.join(FEIL)));sys.exit(1 if FEIL else 0)
