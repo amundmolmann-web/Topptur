@@ -24,14 +24,13 @@ Topptur er en øve-app for nybegynnere i økonomifag. Alt starter svært lett og
 Alt måles mot ett spørsmål: øker dette sjansen for å stå? Fire veier dit: riktig og dekkende stoff, lett å bruke, morsomt å øve, og lett å komme i gang. Veksle: to ganger stoff, så én gang bruk, moro eller oppstart. Hold arbeidet lite, omtrent en halv time.
 
 ## Først
-**Stå-sjansen**, et anslag i prosent for hvert fag. Den erstatter tallet «x av y» på «Hva mangler for å stå?», og vises ikke som en ny ting på forsiden.
-- Bygger bare på det brukeren har gjort: hvor godt temaene sitter og hvor mange som er startet (mest), prøver på middels nivå, prøveeksamen, skriftlige oppgaver, øvefart mot det som trengs før eksamensdatoen, og levert arbeid i fag med innlevering.
-- Går fra 5 til 95. Aldri 0 eller 100. Har faget under ti svar, står det «Vet for lite ennå» i stedet for et tall.
-- Skal ikke stige av at noen bare åpner appen, og ikke synke brått etter én dårlig dag.
-- Under tallet står én ting som øker det mest nå, som en knapp som starter rett på det.
-- Teksten sier rett ut at det er et anslag fra appen, og ikke en ekte sannsynlighet.
-- Totalen er det svakeste faget, for målet er å stå i alle.
-- Prøv formelen i en simulering: en som øver jevnt og svarer 70 % riktig, skal ende høyt. En som slutter etter to uker, skal ende lavt.
+Ingenting står først nå. Velg fra listene.
+
+**Stå-sjansen** er laget i versjon 8 (`sjanse`, `staaTall` og `besteSteg` i kilden, på siden «Hva mangler for å stå?»). Dette skal fortsatt gjelde hvis den endres:
+- Bygger bare på det som er gjort, går fra 5 til 95, og viser «Vet for lite ennå» før ti svar i faget.
+- Stiger ikke av at appen åpnes, og synker lite etter én dårlig dag. Totalen er det svakeste faget.
+- Ett steg under hvert tall, og bare én hovedknapp på siden. Teksten sier at det er et anslag.
+- Vektene er valgt med skjønn og prøvd i en simulering. De er ikke målt mot ekte eksamener.
 
 ## Liste, stoff
 1. **Faktasjekk** alle temaer mot kilder, omtrent 10 om gangen: først pakke 1 (bok, sok, org, str), så startpakken i `test/grunnlag.json`. Rett feil, skjeve svaralternativer og riktige svar som er tydelig lengst.
@@ -53,3 +52,4 @@ Se `fag/bok.txt` for formatet, og `fag/les.py` for hvordan et ark blir en pakke.
 
 ## Logg
 - 2026-12-30: Klargjort. Siste versjon ute er 7. «Hva er nytt» under Oppgraderinger er laget, men kommer først med versjon 8.
+- 2026-12-31: Versjon 8. Stå-sjansen er laget, med ett neste steg per fag. Simulert med oppdiktede svar i 18 uker: jevn øving med 70 % riktig og tester ga omtrent 70 til 90, uten tester omtrent 45 til 85 (lavest i faget med innlevering som ikke er levert), og stopp etter to uker ga omtrent 5. Ikke kontrollert fagstoff denne gangen. Neste: faktasjekk av de første ti temaene i pakke 1.

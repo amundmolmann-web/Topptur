@@ -20,7 +20,7 @@ r("\n</style></head>","\n.cl{border:0;border-radius:20px;padding:24px;width:min(
 k=open('skall.js').read()
 r("const boot=d=>",k+"\nconst boot=d=>")
 if os.environ.get('TEST'):
-    s=s.replace('const boot=d=>','Object.assign(window,{lagKo,GEN,regnUt,SIDE,sporsmal,nar,exRiktig,krav,S,ga,A,tegn,lagre,kortl,alleV});\nconst boot=d=>')
+    s=s.replace('const boot=d=>','Object.assign(window,{lagKo,GEN,regnUt,SIDE,sporsmal,nar,exRiktig,krav,S,ga,A,tegn,lagre,kortl,alleV,sjanse,besteSteg,forKort,fagl});\nconst boot=d=>')
 ut=os.environ.get('UT') or sys.exit('Sett UT til mappen appen skal bygges i');shutil.rmtree(ut,ignore_errors=True);os.makedirs(ut)
 open(ut+'/index.html','w').write(s)
 shutil.copytree('fast/lib',ut+'/lib');shutil.copytree('fast/f',ut+'/f');shutil.copy('nytt.json',ut+'/nytt.json')

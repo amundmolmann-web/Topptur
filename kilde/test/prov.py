@@ -53,6 +53,21 @@ with sync_playwright() as p:
     krev(f'{r[0]} regnestykker stemmer',not r[1],str(r[1]))
     r=g.evaluate("""()=>{const f=[];for(const[i,k]of Object.entries(S.kort)){const q=[...(k.q||[]),...(k.dypt?.q?[k.dypt.q]:[])];if(!k.tittel||!k.hva||!k.eks||!k.hvorfor||q.length<2)f.push(i+' mangler felt');for(const x of q){if(!x.s||x.o.length<2||new Set(x.o.map(a=>a.t)).size!==x.o.length)f.push(i+' svar er like eller mangler: '+x.s);if(x.o.some(a=>!a.h))f.push(i+' mangler forklaring: '+x.s)}if((k.lett||[]).length&&!(k.lett.some(x=>x.sant)&&k.lett.some(x=>!x.sant)))f.push(i+' sant/usant er skjevt');for(const h of k.hull||[])if(h.s.split('___').length!==2||new Set([h.r,...h.f]).size!==h.f.length+1)f.push(i+' hull er galt');if(!S.fag[k.fag])f.push(i+' ukjent fag')}for(const[i,o]of Object.entries(S.oppg))if(!o.s||!o.losning||(o.punkter||[]).length<3||!S.fag[o.fag])f.push(i+' oppgave er ufullstendig');return f}""")
     krev('alle temaer og oppgaver er hele',not r,str(r[:8]));g.context.close()
+    # stå-sjansen: ukjent uten svar, lav i starten, høy når alt sitter, og aldri 0 eller 100
+    g,er,_=ny(b);r=g.evaluate("""()=>{const fs=()=>fagl(),dag=n=>{const d=new Date();d.setDate(d.getDate()+n);return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`},alle=()=>fs().map(sjanse),sett=(niva,s,n)=>{for(const i in S.kort)S.kort[i]={...S.kort[i],niva,sist:dag(s),neste:dag(n)}};
+    const tom=alle();ga('klar');const tomTekst=document.querySelector('#app').innerText;for(let d=1;d<28;d++)S.logg[dag(-d)]={steg:80,...Object.fromEntries(fs().map(f=>[f.id,20]))};const start=alle();
+    sett(5,-1,20);for(const f of fs())S.fag[f.id]={...S.fag[f.id],prover:[{g:'middels',r:9,av:10}],proveeks:[{p:.8,d:dag(-2),L:'kort'}],frister:[{t:'Oppgave',d:dag(-3),ok:true}]};const topp=alle();
+    const enDag=fs().map(f=>{const g=sjanse(f);return g-sjanse({...f,prover:[...f.prover,{g:'middels',r:0,av:10}]})});
+    S.logg={[dag(-100)]:{steg:80,...Object.fromEntries(fs().map(f=>[f.id,20]))}};let n=0;for(const i in S.kort)S.kort[i]=n++%3?{...S.kort[i],niva:0,sist:'',neste:''}:{...S.kort[i],niva:2,sist:dag(-100),neste:dag(-98)};for(const f of fs())S.fag[f.id]={...S.fag[f.id],prover:[],proveeks:[],frister:[]};const borte=alle();
+    ga('klar');return{tom,tomTekst,start,topp,enDag,borte,knapper:document.querySelectorAll('#app .ark .pri').length,steg:fs().every(f=>besteSteg(f)?.a)}}""")
+    krev('stå-sjansen er ukjent før ti svar',all(x is None for x in r['tom']) and 'Vet for lite ennå' in r['tomTekst'])
+    krev('stå-sjansen er lav uten kunnskap, høy når alt sitter',max(r['start'])<=50 and min(r['topp'])>=80 and max(r['topp'])<=95 and min(r['start'])>=5,str(r))
+    krev('én dårlig test senker stå-sjansen lite',0<=min(r['enDag']) and max(r['enDag'])<=10,str(r['enDag']))
+    krev('stå-sjansen er lav etter lang tid uten øving',max(r['borte'])<=25 and min(r['borte'])>=5,str(r['borte']))
+    krev('siden med stå-sjanse har én hovedknapp, og alle fag har ett steg',r['knapper']==1 and r['steg'] and not er,str(er))
+    g.evaluate("document.querySelector('#toast').hidden=true");g.screenshot(path='/tmp/skjerm/staa.png',full_page=True)
+    krev('streken under stå-sjansen vises',g.evaluate("document.querySelector('.staa+.bar i').getBoundingClientRect().width>0"))
+    g.locator('#app .ark .pri').first.click();g.wait_for_timeout(150);krev('hovedknappen starter noe med en gang',g.evaluate("!!S.okt||S.v!=='klar'") and not er,str(er));g.context.close()
     # en som har brukt appen lenge, må beholde alt når nytt stoff kommer
     d=json.loads(GR);t=[i for i in d['kort']][:6]
     for i in t:d['kort'][i].update(niva=4,sist='2026-12-20',neste='2027-02-01',riktig=7)
