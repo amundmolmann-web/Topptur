@@ -1,0 +1,620 @@
+{
+ "nr": 2,
+ "kort": {
+  "b24": {
+   "tittel": "Fra overskudd til kontantstrøm",
+   "fag": "bok",
+   "kap": "Del 3: Arbeidskapital",
+   "niva": 0,
+   "nr": 124,
+   "q": [
+    {
+     "s": "Hvorfor legger du avskrivningen til overskuddet?",
+     "o": [
+      {
+       "t": "Fordi den er trukket fra uten å være betalt",
+       "h": "Den senket overskuddet, men ingen penger gikk ut."
+      },
+      {
+       "t": "Fordi den er en inntekt som kommer senere",
+       "h": "Avskrivning er en kostnad, ikke en inntekt."
+      },
+      {
+       "t": "Fordi staten betaler den tilbake til deg",
+       "h": "Ingen betaler tilbake avskrivninger."
+      }
+     ]
+    },
+    {
+     "s": "Du skylder leverandørene mer enn i fjor. Hva gjør det med pengene i år?",
+     "o": [
+      {
+       "t": "Kontoen har mer, for du har ikke betalt ennå",
+       "h": "Varene er fått, men pengene er fortsatt hos deg."
+      },
+      {
+       "t": "Kontoen har mindre, for gjelda har økt",
+       "h": "Gjeld som ikke er betalt, har ikke tatt penger ut av kontoen."
+      },
+      {
+       "t": "Ingen forskjell, for gjeld gjelder bare balansen",
+       "h": "Balansen og kontoen henger sammen."
+      }
+     ]
+    },
+    {
+     "s": "Overskuddet er 80 000 kr og avskrivningen 20 000 kr. Kundene skylder 30 000 kr mer enn i fjor. Hva ga driften i penger?",
+     "o": [
+      {
+       "t": "70 000 kr",
+       "h": "80 000 + 20 000 − 30 000."
+      },
+      {
+       "t": "50 000 kr",
+       "h": "Du glemte å legge til avskrivningen."
+      },
+      {
+       "t": "130 000 kr",
+       "h": "Du la til det kundene skylder. Det skal trekkes fra."
+      }
+     ]
+    }
+   ],
+   "lett": [
+    {
+     "s": "Et salg kan gi overskudd før kunden har betalt.",
+     "sant": true,
+     "h": "Salget telles når varen er levert."
+    },
+    {
+     "s": "Overskudd er alltid det samme som penger på konto.",
+     "sant": false,
+     "h": "Avskrivning og ubetalte salg gjør tallene ulike."
+    }
+   ],
+   "hull": [
+    {
+     "s": "Avskrivning skal ___ overskuddet når du vil finne kontantstrømmen.",
+     "r": "legges til",
+     "f": [
+      "trekkes fra",
+      "deles på"
+     ]
+    },
+    {
+     "s": "Skylder kundene deg mer enn i fjor, blir kontantstrømmen ___.",
+     "r": "lavere",
+     "f": [
+      "høyere",
+      "uendret"
+     ]
+    }
+   ],
+   "alder": {
+    "a5": "Du solgte to boller. Én venn betalte. Den andre betaler i morgen. Du har solgt to, men har penger for én.",
+    "a10": "Du selger armbånd for 100 kr. Perlene kostet 40 kr. Du tjente 60 kr. Men en venn skylder deg 30 kr. Da har du bare fått 30 kr mer i lomma."
+   },
+   "m": "Rett overskuddet, så finner du pengene",
+   "krok": "Overskuddet er 100 000 kr. Hvorfor står det bare 70 000 kr på kontoen?",
+   "hva": "Overskudd og kontantstrøm er to ulike tall. Du kan starte med overskuddet og rette det i små steg. Da finner du hvor mye penger driften faktisk ga.",
+   "eks": "Overskuddet er 100 000 kr. Avskrivningen er 20 000 kr, og den er ikke betalt til noen. Legg den til. Kundene skylder deg 50 000 kr mer enn i fjor. Trekk det fra. Driften ga 70 000 kr.",
+   "hvorfor": "Overskuddet teller salg når varen er levert, selv om kunden ikke har betalt. Det teller også avskrivning, som ingen betaler. Kontoen teller bare betalinger.",
+   "knagg": "Legg til det som ikke ble betalt. Trekk fra det som sitter fast.",
+   "kjede": [
+    "Start med overskuddet",
+    "Legg til avskrivninger",
+    "Trekk fra det som er bundet i lager og hos kunder",
+    "Legg til det du skylder leverandørene ekstra",
+    "Da har du pengene fra driften"
+   ],
+   "forklar": {
+    "s": "Forklar hvorfor en bedrift kan ha høyt overskudd og lav kontantstrøm.",
+    "punkter": [
+     "Ubetalte salg er med i overskuddet, men ikke på kontoen",
+     "Penger kan være bundet i varelager"
+    ]
+   },
+   "dypt": {
+    "ord": "Kundefordringer er det kundene skylder deg. Drift er det du gjør til daglig: kjøpe, lage og selge. Investering er å kjøpe noe varig. Finansiering er lån, avdrag og penger til og fra eierne.",
+    "modell": "Kontantstrøm fra drift = overskudd etter skatt + avskrivninger − økte kundefordringer − økt varelager + økt leverandørgjeld",
+    "tegn": [
+     "Øker lager eller kundefordringer, trekker du fra. Faller de, legger du til.",
+     "Kjøp av maskin er investering, ikke drift.",
+     "Avdrag og nye lån er finansiering. De påvirker kontoen, men ikke overskuddet."
+    ],
+    "grense": "Regnestykket er forenklet. Det går ut fra at skatten betales samme år. Betales den senere, må du rette for det også.",
+    "eksamen": "«Resultatet er positivt, men økte kundefordringer og varelager binder penger, så kontantstrømmen fra driften er lavere.»",
+    "q": {
+     "s": "Overskudd 200, avskrivning 60. Kundefordringer øker med 40, varelager faller med 10 og leverandørgjeld faller med 20. Hva ga driften?",
+     "o": [
+      {
+       "t": "210",
+       "h": "200 + 60 − 40 + 10 − 20."
+      },
+      {
+       "t": "230",
+       "h": "Du glemte at leverandørene fikk betalt 20 mer."
+      },
+      {
+       "t": "190",
+       "h": "Lageret falt. Da frigjøres penger, så 10 skal legges til."
+      }
+     ]
+    }
+   }
+  },
+  "b07": {
+   "fag": "bok",
+   "dypt": {
+    "ord": "WACC er det engelske navnet på vektet kapitalkostnad. Rentefradrag betyr at rentene senker skatten.",
+    "modell": "WACC = EK-andel × EK-krav + gjeldsandel × rente × (1 − skattesats)",
+    "tegn": [
+     "Andelene skal bli 100 % til sammen.",
+     "Renta ganges med (1 − s), fordi renter gir lavere skatt.",
+     "Bruk helst markedsverdier, ikke bokførte tall."
+    ],
+    "grense": "Mer lån gjør ikke alltid pengene billigere. Med mye gjeld øker risikoen, og da øker eiernes krav.",
+    "eksamen": "«Totalkapitalkravet brukes på kontantstrømmen til totalkapitalen, altså før renter og avdrag.»",
+    "q": {
+     "s": "EK er 60 % med krav 12 %. Lånet er 40 % med rente 5 %. Skatten er 22 %. Hva er WACC?",
+     "o": [
+      {
+       "t": "8,76 %",
+       "h": "7,2 + 0,4 × 5 × 0,78 = 7,2 + 1,56."
+      },
+      {
+       "t": "9,2 %",
+       "h": "Da har du glemt skattefordelen på renter."
+      },
+      {
+       "t": "7,18 %",
+       "h": "Da har du trukket skatt fra eiernes krav også. Fradraget gjelder bare renta."
+      }
+     ]
+    }
+   }
+  },
+  "s04": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva skjer på lang sikt når spareraten øker?",
+     "o": [
+      {
+       "t": "Høyere nivå, men samme vekst",
+       "h": "Veksten er høyere bare i overgangen."
+      },
+      {
+       "t": "Høyere vekst for alltid framover",
+       "h": "Avtagende utbytte stopper det."
+      },
+      {
+       "t": "Ingenting i det hele tatt endres",
+       "h": "Nivået blir høyere."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor stopper veksten igjen?",
+     "o": [
+      {
+       "t": "Slitasjen tar igjen investeringen",
+       "h": "Mer utstyr gir mer slitasje."
+      },
+      {
+       "t": "Folk går lei av å spare penger",
+       "h": "Spareraten er fortsatt høy."
+      },
+      {
+       "t": "Staten setter opp skatten da",
+       "h": "Det er ikke med her."
+      }
+     ]
+    },
+    {
+     "s": "y = √k og n + δ = 0,1. Spareraten øker fra 0,2 til 0,4. Hva skjer med y i steady state?",
+     "o": [
+      {
+       "t": "Den dobles, fra 2 til 4",
+       "h": "√k* = s / 0,1."
+      },
+      {
+       "t": "Den firedobles, fra 4 til 16",
+       "h": "Det er k som firedobles."
+      },
+      {
+       "t": "Den er uendret på 2",
+       "h": "Høyere sparing løfter nivået."
+      }
+     ]
+    }
+   ]
+  },
+  "s15": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva er hovedpoenget til Coase?",
+     "o": [
+      {
+       "t": "Klare rettigheter kan gi en god løsning uten avgift",
+       "h": "Hvis det er billig å forhandle."
+      },
+      {
+       "t": "Staten må alltid sette en avgift på utslipp",
+       "h": "Det er en annen løsning."
+      },
+      {
+       "t": "Forurensning er ikke noe problem",
+       "h": "Han så på hvordan det kan løses."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor virker det dårlig på klima?",
+     "o": [
+      {
+       "t": "For mange er berørt, også ufødte",
+       "h": "Å forhandle blir umulig dyrt."
+      },
+      {
+       "t": "Klima har ingen verdi for noen",
+       "h": "Det har stor verdi."
+      },
+      {
+       "t": "Det er ulovlig å forhandle om det",
+       "h": "Land gjør det hele tiden."
+      }
+     ]
+    },
+    {
+     "s": "Skaden er 8 000 kr. Å fjerne den koster 10 000 kr. Partene kan forhandle. Hva skjer?",
+     "o": [
+      {
+       "t": "Skaden blir værende, men det kan bli betalt erstatning",
+       "h": "Å fjerne den koster mer enn den er verdt."
+      },
+      {
+       "t": "Skaden blir fjernet, for forurensning er galt",
+       "h": "Det ville kostet 2 000 kr mer enn det ga."
+      },
+      {
+       "t": "Ingen klarer å bli enige om noe",
+       "h": "De kan bli enige om erstatning."
+      }
+     ]
+    }
+   ]
+  },
+  "s18": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva avgjør om gjeldsandelen vokser?",
+     "o": [
+      {
+       "t": "Rente, vekst og underskudd før renter",
+       "h": "Begge må med."
+      },
+      {
+       "t": "Hvor mange banker landet har fra før",
+       "h": "Det er ikke avgjørende."
+      },
+      {
+       "t": "Bare hvor stor gjelda er i kroner",
+       "h": "Du må se den mot BNP."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor er BNP-vekst bra for gjelda?",
+     "o": [
+      {
+       "t": "Landet blir større sammenlignet med gjelda",
+       "h": "Andelen faller."
+      },
+      {
+       "t": "Banken sletter gjeld når landet vokser",
+       "h": "Gjelda er der fortsatt."
+      },
+      {
+       "t": "Renta blir alltid null ved høy vekst",
+       "h": "Den kan være høy."
+      }
+     ]
+    },
+    {
+     "s": "Gjelda er 100 % av BNP. Renta er 4 % og veksten 2 %. Hva må budsjettet før renter være for at andelen skal være lik?",
+     "o": [
+      {
+       "t": "Overskudd på 2 % av BNP",
+       "h": "(4 − 2) × 100 %."
+      },
+      {
+       "t": "Underskudd på 2 % av BNP",
+       "h": "Da vokser andelen."
+      },
+      {
+       "t": "Balanse, altså null",
+       "h": "Da øker andelen med omtrent 2."
+      }
+     ]
+    }
+   ]
+  },
+  "s20": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva betyr r > g?",
+     "o": [
+      {
+       "t": "Avkastning på formue er høyere enn veksten i økonomien",
+       "h": "Det er Pikettys poeng."
+      },
+      {
+       "t": "Renta er lavere enn prisstigningen i landet",
+       "h": "Det handler ikke om priser."
+      },
+      {
+       "t": "Rike land vokser raskere enn fattige",
+       "h": "Det er noe annet."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor er det ikke sikkert at ulikheten øker selv om r > g?",
+     "o": [
+      {
+       "t": "Formue kan bli brukt, delt eller skattlagt",
+       "h": "Da vokser den ikke fullt ut."
+      },
+      {
+       "t": "r > g er bare mulig i teorien",
+       "h": "Det har vært vanlig i historien."
+      },
+      {
+       "t": "Lønn stiger alltid like fort som formue",
+       "h": "Det gjør den ikke alltid."
+      }
+     ]
+    },
+    {
+     "s": "Formuen er 100 og vokser 5 %. Lønna er 100 og vokser 2 %. Hva er de etter ti år, omtrent?",
+     "o": [
+      {
+       "t": "163 og 122",
+       "h": "1,05¹⁰ og 1,02¹⁰."
+      },
+      {
+       "t": "150 og 120",
+       "h": "Du glemte renters rente."
+      },
+      {
+       "t": "105 og 102",
+       "h": "Det er etter ett år."
+      }
+     ]
+    }
+   ]
+  },
+  "s08": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva skiller AK fra Solow?",
+     "o": [
+      {
+       "t": "AK har ikke avtagende utbytte",
+       "h": "Derfor kan veksten fortsette."
+      },
+      {
+       "t": "AK har ikke noen form for sparing",
+       "h": "Sparing er viktig i AK."
+      },
+      {
+       "t": "AK gjelder bare for fattige land",
+       "h": "Den er en generell modell."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor kan utbyttet være konstant?",
+     "o": [
+      {
+       "t": "K kan også være kunnskap, som andre får nytte av",
+       "h": "Kunnskap smitter over."
+      },
+      {
+       "t": "Maskiner blir aldri slitt i modellen",
+       "h": "Slitasje er med."
+      },
+      {
+       "t": "Arbeiderne får mer lønn hvert år",
+       "h": "Lønn er ikke grunnen."
+      }
+     ]
+    },
+    {
+     "s": "s = 0,3, A = 0,2 og δ = 0,04. Folketallet er fast. Hva er veksten?",
+     "o": [
+      {
+       "t": "2 %",
+       "h": "0,3 × 0,2 − 0,04 = 0,02."
+      },
+      {
+       "t": "6 %",
+       "h": "Du glemte slitasjen."
+      },
+      {
+       "t": "46 %",
+       "h": "Du la sammen s og A. De skal ganges."
+      }
+     ]
+    }
+   ]
+  },
+  "s09": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva betyr ikke-rivaliserende?",
+     "o": [
+      {
+       "t": "At andre kan bruke det samtidig med deg",
+       "h": "Alle kan bruke ideen samtidig."
+      },
+      {
+       "t": "At ingen bedrifter konkurrerer om det",
+       "h": "Ordet handler om bruk, ikke konkurranse."
+      },
+      {
+       "t": "At det alltid er gratis å bruke det",
+       "h": "Et patent kan gjøre det dyrt."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor finnes det patenter?",
+     "o": [
+      {
+       "t": "Ellers kan andre kopiere, og færre vil bruke penger på forskning",
+       "h": "De som finner opp, må få noe igjen."
+      },
+      {
+       "t": "For at ideer skal bli brukt av flest mulig med en gang",
+       "h": "Patent begrenser bruken en stund."
+      },
+      {
+       "t": "For at staten skal eie alle oppfinnelser",
+       "h": "Oppfinneren eier patentet."
+      }
+     ]
+    },
+    {
+     "s": "Det koster 1 milliard å finne opp en medisin, og 10 kr å lage en pille. Hva er problemet hvis alle kan kopiere?",
+     "o": [
+      {
+       "t": "Prisen faller mot 10 kr, og ingen får igjen milliarden",
+       "h": "Da blir færre medisiner funnet opp."
+      },
+      {
+       "t": "Prisen øker mot 1 milliard kroner for hver pille",
+       "h": "Kopiering senker prisen."
+      },
+      {
+       "t": "Ingen vil kjøpe medisinen når den er billig",
+       "h": "Flere vil kjøpe."
+      }
+     ]
+    }
+   ]
+  },
+  "s03": {
+   "fag": "sok",
+   "dypt": {
+    "ord": "Steady state betyr stabil tilstand. Overgangsvekst er veksten på vei mot den.",
+    "modell": "s·f(k*) = (n + δ)·k*",
+    "tegn": [
+     "k* er kapital per arbeider i hvilepunktet.",
+     "Med y = A·k^α er k* = (s·A / (n + δ))^(1/(1−α)).",
+     "I steady state vokser y bare med teknologien."
+    ],
+    "grense": "Modellen forklarer ikke hvor teknologien kommer fra. Den bare antar at den vokser.",
+    "eksamen": "«Uten teknologisk framgang er veksten i produksjon per arbeider null i steady state. Varig vekst krever at teknologien blir bedre.»",
+    "q": {
+     "s": "y = √k, s = 0,3, n + δ = 0,1. Hva er k*?",
+     "o": [
+      {
+       "t": "9",
+       "h": "0,3·√k = 0,1·k gir √k = 3."
+      },
+      {
+       "t": "3",
+       "h": "Det er √k, altså y*."
+      },
+      {
+       "t": "0,3",
+       "h": "Det er spareraten."
+      }
+     ]
+    }
+   }
+  },
+  "s24": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva måler BNP?",
+     "o": [
+      {
+       "t": "Verdien av ferdige varer og tjenester laget på ett år",
+       "h": "Bare det ferdige telles. Mel som går til brød, telles gjennom brødet."
+      },
+      {
+       "t": "Hvor lykkelige folk i landet er i snitt på ett år",
+       "h": "Det måles på andre måter."
+      },
+      {
+       "t": "Hvor mye penger staten har spart opp",
+       "h": "Det er formue."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor bruker vi BNP likevel?",
+     "o": [
+      {
+       "t": "Det finnes for alle land og henger sammen med mye annet",
+       "h": "Som helse og utdanning."
+      },
+      {
+       "t": "Det finnes ingen andre tall som kan brukes",
+       "h": "Det finnes flere."
+      },
+      {
+       "t": "Det er det eneste målet som er helt nøyaktig",
+       "h": "Det har også feil."
+      }
+     ]
+    },
+    {
+     "s": "Land A har høyere BNP per person enn B, men lavere levealder og dårligere skole. Hvilket mål får det fram?",
+     "o": [
+      {
+       "t": "HDI",
+       "h": "Det tar med helse og utdanning."
+      },
+      {
+       "t": "Gini",
+       "h": "Det måler bare fordeling."
+      },
+      {
+       "t": "BNP-vekst",
+       "h": "Det sier hvor fort BNP øker."
+      }
+     ]
+    }
+   ],
+   "hva": "BNP er verdien av alle ferdige varer og tjenester som blir laget i et land på ett år. Det måler ikke helse, natur, fritid eller fordeling."
+  }
+ },
+ "oppg": {
+  "e-b5": {
+   "fag": "bok",
+   "nr": 15,
+   "min": 35,
+   "tittel": "Overskudd, men tom konto?",
+   "s": "En møbelbutikk har dette i år:\n\nSalg: 5 000 000 kr\nVarekostnad: 3 000 000 kr\nLønn og andre kostnader: 1 400 000 kr\nAvskrivninger: 200 000 kr\nRenter: 50 000 kr\n\nSkatten er 22 % og betales samme år. Renter og andre kostnader er betalt i år.\n\nKundefordringer øker fra 400 000 til 650 000 kr. Varelageret øker fra 500 000 til 600 000 kr. Leverandørgjelda øker fra 300 000 til 380 000 kr. Butikken kjøper en varebil for 300 000 kr og betaler 100 000 kr i avdrag på et lån. Det sto 240 000 kr på kontoen da året startet.\n\na) Hva er overskuddet etter skatt?\nb) Hvor mye penger ga driften?\nc) Hva står på kontoen ved slutten av året?\nd) Hva ville stått på kontoen hvis kundefordringene ikke hadde økt?\ne) Forklar eieren hvorfor kontoen faller når butikken har overskudd.",
+   "punkter": [
+    "Overskuddet etter skatt er 273 000 kr",
+    "Avskrivningen legges til, for den er ikke betalt",
+    "Driften ga 203 000 kr",
+    "Kontoen ender på 43 000 kr",
+    "Uten økte kundefordringer: 293 000 kr",
+    "Penger er bundet hos kunder og i lager, og varebil og avdrag er betalt"
+   ],
+   "losning": "a) Før skatt: 5 000 000 − 3 000 000 − 1 400 000 − 200 000 − 50 000 = 350 000 kr. Skatt: 0,22 × 350 000 = 77 000 kr. Etter skatt: 273 000 kr.\nb) Start med 273 000. Legg til avskrivningen på 200 000. Trekk fra 250 000 for økte kundefordringer og 100 000 for økt lager. Legg til 80 000 for økt leverandørgjeld. Driften ga 203 000 kr.\nc) 240 000 + 203 000 − 300 000 (varebil) − 100 000 (avdrag) = 43 000 kr.\nd) 43 000 + 250 000 = 293 000 kr.\ne) Butikken tjener penger, men 250 000 kr sitter hos kundene og 100 000 kr i lageret. Varebilen og avdraget er betalt fra kontoen, men er ikke kostnader i år. Bilen blir en kostnad litt etter litt, gjennom avskrivning."
+  }
+ }
+}

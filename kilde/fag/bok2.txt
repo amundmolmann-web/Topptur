@@ -1,0 +1,24 @@
+# b24|Del 3: Arbeidskapital|Fra overskudd til kontantstrøm
+M: Rett overskuddet, så finner du pengene
+K: Overskuddet er 100 000 kr. Hvorfor står det bare 70 000 kr på kontoen?
+H: Overskudd og kontantstrøm er to ulike tall. Du kan starte med overskuddet og rette det i små steg. Da finner du hvor mye penger driften faktisk ga.
+E: Overskuddet er 100 000 kr. Avskrivningen er 20 000 kr, og den er ikke betalt til noen. Legg den til. Kundene skylder deg 50 000 kr mer enn i fjor. Trekk det fra. Driften ga 70 000 kr.
+V: Overskuddet teller salg når varen er levert, selv om kunden ikke har betalt. Det teller også avskrivning, som ingen betaler. Kontoen teller bare betalinger.
+N: Legg til det som ikke ble betalt. Trekk fra det som sitter fast.
+5: Du solgte to boller. Én venn betalte. Den andre betaler i morgen. Du har solgt to, men har penger for én.
+1: Du selger armbånd for 100 kr. Perlene kostet 40 kr. Du tjente 60 kr. Men en venn skylder deg 30 kr. Da har du bare fått 30 kr mer i lomma.
+L+: Et salg kan gi overskudd før kunden har betalt. :: Salget telles når varen er levert.
+L-: Overskudd er alltid det samme som penger på konto. :: Avskrivning og ubetalte salg gjør tallene ulike.
+U: Avskrivning skal ___ overskuddet når du vil finne kontantstrømmen.|legges til|trekkes fra|deles på
+U: Skylder kundene deg mer enn i fjor, blir kontantstrømmen ___.|lavere|høyere|uendret
+J: Start med overskuddet > Legg til avskrivninger > Trekk fra det som er bundet i lager og hos kunder > Legg til det du skylder leverandørene ekstra > Da har du pengene fra driften
+Q: Hvorfor legger du avskrivningen til overskuddet? || Fordi den er trukket fra uten å være betalt ~ Den senket overskuddet, men ingen penger gikk ut. || Fordi den er en inntekt som kommer senere ~ Avskrivning er en kostnad, ikke en inntekt. || Fordi staten betaler den tilbake til deg ~ Ingen betaler tilbake avskrivninger.
+Q: Du skylder leverandørene mer enn i fjor. Hva gjør det med pengene i år? || Kontoen har mer, for du har ikke betalt ennå ~ Varene er fått, men pengene er fortsatt hos deg. || Kontoen har mindre, for gjelda har økt ~ Gjeld som ikke er betalt, har ikke tatt penger ut av kontoen. || Ingen forskjell, for gjeld gjelder bare balansen ~ Balansen og kontoen henger sammen.
+Q: Overskuddet er 80 000 kr og avskrivningen 20 000 kr. Kundene skylder 30 000 kr mer enn i fjor. Hva ga driften i penger? || 70 000 kr ~ 80 000 + 20 000 − 30 000. || 50 000 kr ~ Du glemte å legge til avskrivningen. || 130 000 kr ~ Du la til det kundene skylder. Det skal trekkes fra.
+F: Forklar hvorfor en bedrift kan ha høyt overskudd og lav kontantstrøm. || Ubetalte salg er med i overskuddet, men ikke på kontoen | Penger kan være bundet i varelager
+O: Kundefordringer er det kundene skylder deg. Drift er det du gjør til daglig: kjøpe, lage og selge. Investering er å kjøpe noe varig. Finansiering er lån, avdrag og penger til og fra eierne.
+D: Kontantstrøm fra drift = overskudd etter skatt + avskrivninger − økte kundefordringer − økt varelager + økt leverandørgjeld
+T: Øker lager eller kundefordringer, trekker du fra. Faller de, legger du til. | Kjøp av maskin er investering, ikke drift. | Avdrag og nye lån er finansiering. De påvirker kontoen, men ikke overskuddet.
+G: Regnestykket er forenklet. Det går ut fra at skatten betales samme år. Betales den senere, må du rette for det også.
+X: «Resultatet er positivt, men økte kundefordringer og varelager binder penger, så kontantstrømmen fra driften er lavere.»
+S: Overskudd 200, avskrivning 60. Kundefordringer øker med 40, varelager faller med 10 og leverandørgjeld faller med 20. Hva ga driften? || 210 ~ 200 + 60 − 40 + 10 − 20. || 230 ~ Du glemte at leverandørene fikk betalt 20 mer. || 190 ~ Lageret falt. Da frigjøres penger, så 10 skal legges til.
