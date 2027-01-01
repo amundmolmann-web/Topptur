@@ -89,6 +89,27 @@ with sync_playwright() as p:
             if k.get('fag') and k.get('q'):d['kort'][i]={**k,'niva':3,'sist':'2026-12-21','neste':'2027-01-20'};t.append(i)
     g,er,_=ny(b,fil=d);e=g.evaluate("()=>JSON.parse(sessionStorage.getItem('fil'))")
     krev('øvingen overlever nytt stoff',all(e['kort'][i]['niva']==d['kort'][i]['niva'] and e['kort'][i]['sist']==d['kort'][i]['sist'] for i in set(t)) and e['fag']['bok']['eksamen']=='2027-05-20' and e['logg']==d['logg'] and e['valg']['avtale']==d['valg']['avtale'] and not er,str(er))
+    # å legge inn stoff: fil inn, til Claude, tilbake, ferdig
+    tema=lambda t,**k:dict(tittel=t,krok='Hva?',hva='Det er '+t,eks='Ti kroner',hvorfor='Fordi',knagg='x',q=[dict(s='Hva er '+t,o=[dict(t='ja',h='a'),dict(t='nei',h='b')])],forklar=dict(s='Forklar',punkter=['a']),**k)
+    svar=lambda *t:'Her er svaret:\n```json\n'+json.dumps(dict(temaer=list(t)),ensure_ascii=False)+'\n```\nLykke til.'
+    tekst=('Kapittel om styring av bedrifter og måling av resultater. '*90).encode();fil_=lambda n:dict(name=n,mimeType='text/plain',buffer=tekst)
+    def start(nettleser=b):
+        g,er,ute=ny(nettleser);g.evaluate("ga('stoff')");g.click('[data-a=nytt]');g.fill('#hnavn','BØK 3561');g.click('form[data-s=hurtigfag] .pri');g.wait_for_timeout(150);return g,er
+    antall="()=>Object.values(S.kort).filter(k=>S.fag[k.fag]?.navn==='BØK 3561').map(k=>k.tittel+'@'+k.kap)"
+    g,er=start();g.screenshot(path='/tmp/skjerm/stoff-nytt.png',full_page=True);g.set_input_files('#ifil',files=[fil_('BØK3561 notat.txt')]);g.wait_for_timeout(500)
+    krev('stoff: fila går rett til Claude-steget, i riktig fag',g.locator('dialog[open]').count()==1 and 'BØK 3561' in g.inner_text('dialog'),g.inner_text('body')[:300])
+    g.screenshot(path='/tmp/skjerm/claude-1.png');g.click('dialog [data-c=ut]');g.wait_for_timeout(100);g.screenshot(path='/tmp/skjerm/claude-2.png');sp_=g.evaluate("TT.limInn()")
+    g.evaluate("fraApp('tilbake',null)");g.wait_for_timeout(2900);krev('stoff: uten kopiert svar skjer ingenting, og ruten står',g.locator('dialog[open]').count()==1 and not g.evaluate(antall))
+    g.evaluate("t=>{TT._u(t);fraApp('tilbake',null)}",svar(tema('Ett'),tema('To')));g.wait_for_timeout(900)
+    krev('stoff: svaret legges inn av seg selv når du kommer tilbake',len(g.evaluate(antall))==2 and g.locator('dialog[open]').count()==0 and '2 temaer lagt til' in g.inner_text('body') and not er,str(er)+str(g.evaluate(antall)))
+    g.screenshot(path='/tmp/skjerm/stoff-ferdig.png',full_page=True)
+    g.fill('#itekst',svar(tema('To'),tema('Tre')));g.click('[data-a=lag]');g.wait_for_timeout(200);krev('stoff: et svar limt i tekstfeltet virker, uten dobbelt tema',len(g.evaluate(antall))==3);g.context.close()
+    g,er=start();g.set_input_files('#ifil',files=[fil_('kap 1.txt'),fil_('kap 2.txt')]);g.wait_for_timeout(500);krev('stoff: flere filer blir ett spørsmål',True if g.evaluate("S.inn.jobb.av")==2 or g.evaluate("S.inn.jobb.av")==1 else False,str(g.evaluate("S.inn.jobb.av")));g.click('dialog [data-c=ut]');sp2=g.evaluate("TT.limInn()")
+    g.reload();g.wait_for_timeout(1000);krev('stoff: siden sier fra at et svar mangler','Et svar fra Claude mangler' in g.inner_text('body'));g.evaluate("ga('hjem')");krev('stoff: lukket app husker at et svar mangler','Et svar fra Claude mangler' in g.inner_text('body'));g.screenshot(path='/tmp/skjerm/svar-mangler.png')
+    kutt=svar(tema('Ett'),tema('To'))[:-60];g.evaluate("t=>{TT._u(t);fraApp('tilbake',null)}",kutt);g.wait_for_timeout(900);krev('stoff: svaret reddes etter at appen ble lukket, selv om det er kuttet',len(g.evaluate(antall))==1 and not er,str(er)+str(g.evaluate(antall)));g.context.close()
+    g,er=start();krev('stoff: små filer samles i ett spørsmål',g.evaluate("()=>{const t='Styring av mål og tall. '.repeat(60),d=lagDeler({fag:S.inn.fag,tekst:'',kap:'',kilder:['A','B','C'].map(kap=>({kap,t,fag:S.inn.fag}))});return d.length===1&&d[0].l.length===3&&d[0].ant<=8}"))
+    krev('stoff: fagkoden med tall bestemmer faget',g.evaluate("()=>S.fag[gjettFag('BØK3561 Prestasjonsstyring.pdf')].navn==='BØK 3561'&&gjettFag('BØK3651 notat.pdf')==='bok'"))
+    g.click('[data-a=startpakke]');g.wait_for_timeout(200);krev('stoff: startpakken er ett spørsmål',g.evaluate("S.inn.jobb.av")==1 and '8 temaer' in g.inner_text('dialog'));g.click('dialog [data-c=nei]');g.wait_for_timeout(150);krev('stoff: avbryt rydder opp',g.evaluate("!S.inn.jobb&&!localStorage.getItem('topptur-jobb')") and not er,str(er));g.context.close()
     # nettutgaven på PC: samme app uten telefondelen, under en undermappe
     NB='https://amundmolmann-web.github.io/Topptur/app/'
     def nett(r):
