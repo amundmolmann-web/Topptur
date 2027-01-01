@@ -24,7 +24,7 @@ Topptur er en øve-app for nybegynnere i økonomifag. Alt starter svært lett og
 Alt måles mot ett spørsmål: øker dette sjansen for å stå? Fire veier dit: riktig og dekkende stoff, lett å bruke, morsomt å øve, og lett å komme i gang. Veksle: to ganger stoff, så én gang bruk, moro eller oppstart. Hold arbeidet lite, omtrent en halv time.
 
 ## Først
-Ingenting står først nå. Velg fra listene.
+**Legg ut versjon 11.** Den er ferdig og prøvd på grenen `klar-for-natt`: lettere å legge inn stoff. Kjør `git fetch origin klar-for-natt && git merge origin/klar-for-natt`, og så `python3 kilde/legg_ut.py "lettere å legge inn stoff"`. Ligger 11 alt ute, så velg fra listene. Deretter: lag et ferdig startsett på åtte temaer for et vanlig fag i prestasjonsstyring, som kan hentes uten Claude når noen legger til et fag med den fagkoden.
 
 **Stå-sjansen** er laget i versjon 8 (`sjanse`, `staaTall` og `besteSteg` i kilden, på siden «Hva mangler for å stå?»). Dette skal fortsatt gjelde hvis den endres:
 - Bygger bare på det som er gjort, går fra 5 til 95, og viser «Vet for lite ennå» før ti svar i faget.
