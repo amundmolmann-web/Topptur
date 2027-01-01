@@ -19,6 +19,7 @@ r("Hver del tar gjerne et minutt. La siden stå åpen.","Følg stegene i ruten."
 r("\n</style></head>","\n.cl{border:0;border-radius:20px;padding:24px;width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}.cl[open]{display:grid;gap:14px}.cl::backdrop{background:#0009}.cl ol{margin:0;padding-left:22px;display:grid;gap:8px}.cl .hint{margin:0}.cl h2{outline:0}\n</style></head>")
 k=open('nett.js').read().replace('VER_NETT',open('versjon').read().strip())+open('skall.js').read()
 r('<title>','<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="f/ikon192.png"><title>')
+r("window.TT?'Fremgangen lagres på denne telefonen.'","APK?NETT?'Fremgangen lagres i denne nettleseren.':'Fremgangen lagres på denne telefonen.'")
 r("const boot=d=>",k+"\nconst boot=d=>")
 if os.environ.get('TEST'):
     s=s.replace('const boot=d=>','Object.assign(window,{lagKo,GEN,regnUt,SIDE,sporsmal,nar,exRiktig,krav,S,ga,A,tegn,lagre,kortl,alleV,sjanse,besteSteg,forKort,fagl});\nconst boot=d=>')

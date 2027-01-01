@@ -68,6 +68,18 @@ with sync_playwright() as p:
     g.evaluate("document.querySelector('#toast').hidden=true");g.screenshot(path='/tmp/skjerm/staa.png',full_page=True)
     krev('streken under stå-sjansen vises',g.evaluate("document.querySelector('.staa+.bar i').getBoundingClientRect().width>0"))
     g.locator('#app .ark .pri').first.click();g.wait_for_timeout(150);krev('hovedknappen starter noe med en gang',g.evaluate("!!S.okt||S.v!=='klar'") and not er,str(er));g.context.close()
+    # tilbake etter en pause: ett lite steg med kjent stoff, og vanlig forside igjen etterpå
+    import datetime as D
+    dg=lambda n:(D.datetime.now(__import__('zoneinfo').ZoneInfo('Europe/Oslo')).date()+D.timedelta(n)).isoformat()
+    for borte in(1,2,3,30):
+        d=json.loads(GR);kj=list(d['kort'])[:30]
+        for i in kj:d['kort'][i].update(niva=2,sist=dg(-borte),neste=dg(1-borte),riktig=3)
+        d['logg']={dg(-borte-j):{'steg':12} for j in range(8)};g,er,_=ny(b,fil=d);h=g.inner_text('.dagens')
+        if borte<3:krev(f'vanlig forside etter {borte} dager','Hvor mange spørsmål?' in h and 'igjen' not in h);g.context.close();continue
+        g.evaluate("document.querySelector('#toast').hidden=true");g.screenshot(path=f'/tmp/skjerm/pause-{borte}.png')
+        krev(f'forsiden er enkel etter {borte} dager borte','Fint å se deg igjen' in h and g.locator('.dagens .pri').count()==1 and not any(x in h for x in('Hvor mange','Ukens test','Tung dag')))
+        krev('teksten etter en pause får hele bredden',g.evaluate("document.querySelector('.dhode h2').getBoundingClientRect().width>220"));g.locator('.pri.stort').click();g.wait_for_timeout(200);krev('første steg er to kjente spørsmål',g.evaluate("S.okt.ko.length===2&&S.okt.ko.every(x=>S.kort[x.k].sist)"))
+        krev('det lille steget kan fullføres',spill(g)>0);g.wait_for_timeout(200);g.screenshot(path=f'/tmp/skjerm/pause-slutt-{borte}.png');krev('slutten passer etter en pause','Du er i gang igjen' in g.inner_text('body'));g.evaluate("ga('hjem')");g.wait_for_timeout(150);krev('vanlig forside igjen etter steget','Hvor mange spørsmål?' in g.inner_text('.dagens') and not er,str(er));g.context.close()
     # en som har brukt appen lenge, må beholde alt når nytt stoff kommer
     d=json.loads(GR);t=[i for i in d['kort']][:6]
     for i in t:d['kort'][i].update(niva=4,sist='2026-12-20',neste='2027-02-01',riktig=7)
