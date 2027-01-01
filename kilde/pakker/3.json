@@ -1,0 +1,424 @@
+{
+ "nr": 3,
+ "kort": {
+  "t13": {
+   "fag": "str",
+   "dypt": {
+    "ord": "Et utvalg er dem du har spurt. Back-of-the-envelope er et raskt anslag med enkle tall.",
+    "modell": "Markedsanslag = antall kunder × andel som kjøper × pris × antall kjøp",
+    "tegn": [
+     "Bruk runde tall, og si at de er anslag.",
+     "Vis lav, middels og høy variant.",
+     "Sjekk om svaret er rimelig mot noe kjent."
+    ],
+    "grense": "Nøyaktige tall kan gi falsk trygghet. 31 427 kr er ikke sikrere enn 30 000 kr hvis forutsetningene er gjettet.",
+    "eksamen": "“Our estimate relies on a 20% adoption rate; at 10% the recommendation still holds.”",
+    "q": {
+     "s": "Investeringen koster 25 000 kr i måneden. Leie gir 30 000 kr ved 20 % av kundene. Hvor stor andel trengs for å gå i null?",
+     "o": [
+      {
+       "t": "Omtrent 17 %",
+       "h": "Hver prosent av kundene gir 30 000 / 20 = 1500 kr. 25 000 / 1500 er omtrent 17."
+      },
+      {
+       "t": "Omtrent 20 %",
+       "h": "Da er dere allerede i pluss."
+      },
+      {
+       "t": "Omtrent 83 %",
+       "h": "25 000 er 83 % av 30 000. Men spørsmålet er hvor stor andel av kundene som må leie."
+      }
+     ]
+    }
+   }
+  },
+  "start-26": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva skjer med verdien av framtidig skade når renten øker?",
+     "o": [
+      {
+       "t": "Den blir mindre i dagens penger",
+       "h": "Vi deler på et større tall for hvert år."
+      },
+      {
+       "t": "Den blir større i dagens penger",
+       "h": "Det er motsatt."
+      },
+      {
+       "t": "Den er lik, for skaden er den samme",
+       "h": "Skaden er lik, men omregningen til i dag endres."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor er økonomer uenige om klimatiltak selv om de er enige om skaden?",
+     "o": [
+      {
+       "t": "Fordi de velger ulik rente for framtiden",
+       "h": "Rentevalget kan snu hele svaret."
+      },
+      {
+       "t": "Fordi de bruker ulik valuta i regnestykket",
+       "h": "Valuta kan regnes om uten at svaret endrer seg."
+      },
+      {
+       "t": "Fordi klimaskade ikke kan ha noen pris",
+       "h": "Den er vanskelig å måle, men de fleste setter en pris på den."
+      }
+     ]
+    },
+    {
+     "s": "Et tiltak koster 100 kr nå og hindrer skade på 1000 kr om 100 år. Når lønner det seg?",
+     "o": [
+      {
+       "t": "Med 1 % rente, men ikke med 5 %",
+       "h": "1000 kr om 100 år er verdt omtrent 370 kr i dag med 1 % rente, men bare 8 kr med 5 %. Tiltaket koster 100 kr."
+      },
+      {
+       "t": "Med 5 % rente, men ikke med 1 %",
+       "h": "Med 5 % er gevinsten bare verdt rundt 8 kr."
+      },
+      {
+       "t": "Med begge, siden 1000 er mer enn 100",
+       "h": "Da har du glemt at skaden kommer om 100 år."
+      }
+     ]
+    }
+   ]
+  },
+  "s23": {
+   "fag": "sok",
+   "eks": "Et land har 100 elever som kunne blitt gode leger, 50 jenter og 50 gutter. Får bare guttene ta utdanningen, må landet velge blant halvparten av talentene."
+  },
+  "s06": {
+   "fag": "sok",
+   "dypt": {
+    "ord": "Betinget konvergens er at land går mot sitt eget hvilepunkt. Land med samme forhold møtes.",
+    "modell": "Vekst er høyere jo lenger k er under landets eget k*",
+    "tegn": [
+     "Absolutt konvergens finner vi mellom like land, som rike land i OECD.",
+     "For hele verden er støtten svakere.",
+     "Betinget konvergens har bedre støtte i data."
+    ],
+    "grense": "Teknologi sprer seg ikke gratis. Den krever skole, institusjoner og penger, og det forklarer mye av forskjellen.",
+    "eksamen": "«Solow-modellen predikerer betinget, ikke absolutt, konvergens.»",
+    "q": {
+     "s": "Et land er fattig, men vokser sakte og er i steady state. Hva forklarer det best?",
+     "o": [
+      {
+       "t": "Hvilepunktet er lavt, for eksempel på grunn av lav sparing",
+       "h": "Avstanden til eget k* er null. Svake institusjoner kan gi det samme."
+      },
+      {
+       "t": "Det har for høyt avtagende utbytte sammenlignet med andre land",
+       "h": "Utbyttet følger av k, ikke av landet."
+      },
+      {
+       "t": "Det er på vei opp mot samme hvilepunkt som de rike landene",
+       "h": "Da ville det vokst raskt."
+      }
+     ]
+    }
+   }
+  },
+  "s11": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva sier Hotellings regel?",
+     "o": [
+      {
+       "t": "Fortjenesten per enhet stiger med renta",
+       "h": "Da er det like lønnsomt å selge nå og senere."
+      },
+      {
+       "t": "Prisen på olje er alltid den samme",
+       "h": "Den vil stige når oljen blir knapp."
+      },
+      {
+       "t": "All olje bør selges så fort som mulig",
+       "h": "Det er bare lurt når renta er høy."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor pumpes det raskere når renta er høy?",
+     "o": [
+      {
+       "t": "Penger i banken vokser mer enn oljen i bakken",
+       "h": "Da er det bedre å selge nå."
+      },
+      {
+       "t": "Pumpene blir billigere å bruke når renta er høy",
+       "h": "Renta endrer hva det koster å vente, ikke hvordan pumpene virker."
+      },
+      {
+       "t": "Folk kjører mer bil når renta er høy",
+       "h": "Regelen handler om den som eier oljen, ikke om bilister."
+      }
+     ]
+    },
+    {
+     "s": "Fortjenesten er 200 kr per fat, og renta er 4 %. Hva må den være om ett år for at du skal være likeglad?",
+     "o": [
+      {
+       "t": "208 kr",
+       "h": "200 × 1,04."
+      },
+      {
+       "t": "204 kr",
+       "h": "Du la til 4 kr i stedet for 4 %."
+      },
+      {
+       "t": "192 kr",
+       "h": "Den må øke, ikke falle."
+      }
+     ]
+    }
+   ]
+  },
+  "s22": {
+   "fag": "sok",
+   "q": [
+    {
+     "s": "Hva kjennetegner et rent kollektivt gode?",
+     "o": [
+      {
+       "t": "Alle kan bruke det, og ingen kan stenges ute",
+       "h": "Begge må være oppfylt."
+      },
+      {
+       "t": "Det er staten som eier det og driver det",
+       "h": "Eieren avgjør ikke."
+      },
+      {
+       "t": "Det koster ingenting å lage eller drive det",
+       "h": "Det koster, men betales felles."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor kan infrastruktur øke veksten?",
+     "o": [
+      {
+       "t": "Bedrifter kan frakte og samarbeide billigere",
+       "h": "Mange får nytte av samme vei."
+      },
+      {
+       "t": "Folk får ferie når det bygges veier",
+       "h": "Det gjør de ikke."
+      },
+      {
+       "t": "Den trenger aldri vedlikehold",
+       "h": "Den slites som annet utstyr."
+      }
+     ]
+    },
+    {
+     "s": "En bro koster 500 millioner. Den sparer folk for 30 millioner i året for alltid. Renta er 4 %. Bør den bygges?",
+     "o": [
+      {
+       "t": "Ja, for nytten er verdt 750 millioner",
+       "h": "30 / 0,04."
+      },
+      {
+       "t": "Nei, for 30 er mye mindre enn 500",
+       "h": "Nytten kommer hvert år."
+      },
+      {
+       "t": "Nei, for det tar 17 år å spare det inn",
+       "h": "Broen varer lenger enn det."
+      }
+     ]
+    }
+   ]
+  },
+  "o05": {
+   "fag": "org",
+   "q": [
+    {
+     "s": "Hva er legitim makt?",
+     "o": [
+      {
+       "t": "Makt som følger med stillingen",
+       "h": "Folk godtar at sjefen kan bestemme."
+      },
+      {
+       "t": "Makt fordi du kan straffe andre",
+       "h": "Det er tvangsmakt."
+      },
+      {
+       "t": "Makt fordi du er godt likt",
+       "h": "Det er referansemakt."
+      }
+     ]
+    },
+    {
+     "s": "Hvorfor varer ekspertmakt ofte lenger enn tvang?",
+     "o": [
+      {
+       "t": "Folk følger fordi de stoler på deg",
+       "h": "De gjør det også når du ikke ser på."
+      },
+      {
+       "t": "Eksperter kan ikke miste jobben",
+       "h": "Det kan de."
+      },
+      {
+       "t": "Eksperter gir høyere lønn",
+       "h": "Det er belønningsmakt."
+      }
+     ]
+    },
+    {
+     "s": "En ny leder får folk til å jobbe, men bare når hun er til stede. Hva bygger makten trolig på?",
+     "o": [
+      {
+       "t": "Tvang eller belønning",
+       "h": "Effekten forsvinner når kontrollen gjør det."
+      },
+      {
+       "t": "Kunnskap og respekt",
+       "h": "Da ville de fortsatt også alene."
+      },
+      {
+       "t": "Svake bånd i nettverket",
+       "h": "Det forklarer ikke hvorfor de stopper."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "oppg": {
+  "e-s4": {
+   "fag": "sok",
+   "nr": 1,
+   "min": 12,
+   "tittel": "Oppvarming: Hvorfor stopper veksten?",
+   "s": "Dette er en kort oppgave å starte med. To setninger per spørsmål holder.\n\nEt verksted har ti arbeidere. Uten maskiner lager de 10 stoler om dagen. Med én maskin lager de 30. Med to lager de 42, og med tre lager de 48.\n\na) Hvor mye ekstra ga hver ny maskin?\nb) Hva heter dette mønsteret, og hvorfor skjer det?\nc) Maskiner slites. Hvorfor kan ikke et land vokse for alltid bare ved å kjøpe flere?\nd) Hva kan gi vekst som varer, ifølge Solow-modellen?",
+   "punkter": [
+    "Maskinene ga 20, 12 og 6 stoler ekstra",
+    "Det heter avtagende utbytte",
+    "Grunnen: like mange arbeidere skal dele på flere maskiner",
+    "Til slutt går all ny investering til å erstatte det som slites",
+    "Bedre teknologi gir vekst som varer"
+   ],
+   "losning": "a) Første maskin: 30 − 10 = 20. Andre: 42 − 30 = 12. Tredje: 48 − 42 = 6.\nb) Avtagende utbytte. Det er fortsatt bare ti arbeidere. Hver ny maskin får mindre hjelp av folk, og gir derfor mindre ekstra.\nc) Flere maskiner betyr mer slitasje, men hver ny maskin gir stadig mindre. Til slutt går alt landet investerer, til å holde de gamle maskinene i gang. Da står produksjonen per arbeider stille. Det heter steady state.\nd) Bedre teknologi. Da får de samme folkene og maskinene til mer, år etter år."
+  },
+  "e-s5": {
+   "fag": "sok",
+   "nr": 14,
+   "min": 35,
+   "tittel": "Flomvernet ingen vil betale for",
+   "s": "Tre bygder ligger ved samme elv. Et flomvern koster 30 millioner kr i dag. Det beskytter alle tre. Hvert år, for alltid, er det verdt 600 000 kr for bygd A, 500 000 kr for bygd B og 400 000 kr for bygd C. Den første nytten kommer om ett år. Se bort fra vedlikehold.\n\na) Forklar de to kjennetegnene på et kollektivt gode, og bruk dem på flomvernet.\nb) Hvorfor blir flomvernet neppe bygd hvis det er frivillig å betale?\nc) Renta er 4 %. Lønner flomvernet seg for samfunnet?\nd) Ved hvilken rente går det akkurat i null? Hva blir svaret med 6 %?\ne) Drøft hvorfor valget av rente er vanskelig når nytten varer i hundre år.",
+   "punkter": [
+    "Ikke-rivaliserende: én bygd bruker ikke opp beskyttelsen",
+    "Ikke-ekskluderbart: ingen kan stenges ute",
+    "Gratispassasjer: hver bygd håper at de andre betaler",
+    "Nytten legges sammen: 1,5 millioner kr i året",
+    "Med 4 % er nytten verdt 37,5 millioner kr, så flomvernet lønner seg",
+    "Null ved 5 %. Med 6 % er nytten 25 millioner kr, og det lønner seg ikke",
+    "Drøfting av hvor mye de som lever senere, skal telle"
+   ],
+   "losning": "a) Ikke-rivaliserende: at bygd A er trygg, gjør ikke bygd B mindre trygg. Ikke-ekskluderbart: vernet beskytter alle ved elva, også dem som ikke betalte.\nb) Hver bygd får nytten uansett. Da er det fristende å la de andre betale. Tenker alle slik, blir det ikke bygd. Det heter gratispassasjerproblemet. Ingen av bygdene har heller stor nok nytte alene: for A er den verdt 600 000 / 0,04 = 15 millioner kr.\nc) Alle bruker det samme vernet, så nytten legges sammen: 600 000 + 500 000 + 400 000 = 1 500 000 kr i året. Verdien i dag er 1 500 000 / 0,04 = 37,5 millioner kr. Det er 7,5 millioner mer enn kostnaden. Det lønner seg.\nd) 1,5 / 30 = 0,05, altså 5 %. Med 6 % er nytten verdt 1,5 / 0,06 = 25 millioner kr. Da mangler det 5 millioner, og regnestykket sier nei.\ne) Høy rente gjør at nytten langt fram nesten ikke teller. Lav rente lar framtidige innbyggere telle mer. For høyere rente: pengene kunne gitt avkastning et annet sted, og folk blir kanskje rikere senere. For lavere rente: de som kommer etter, kan ikke si sin mening i dag, og framtida er usikker. Et godt svar viser resultatet med flere renter og sier hvilken det stoler mest på."
+  },
+  "e-s6": {
+   "fag": "sok",
+   "nr": 15,
+   "min": 40,
+   "tittel": "Hvem fikk veksten?",
+   "s": "I et land var formuen 4 ganger så stor som årlig inntekt. Ti år senere er den 6 ganger så stor. Avkastningen på formue er 5 % begge årene. Inntekten per person har økt fra 500 000 til 600 000 kr. Tallene er korrigert for prisstigning.\n\na) Hvor stor andel av inntekten går til kapital, før og etter?\nb) Hvor mye går til arbeid per person, før og etter? Sammenlign veksten med veksten i samlet inntekt.\nc) Gini-tallet har økt fra 0,25 til 0,30. Hva betyr det? Nevn én ting tallet ikke viser.\nd) Forklar to måter likestilling kan gi høyere vekst på.\ne) Drøft påstanden: «Ulikhet er bra for vekst.»",
+   "punkter": [
+    "Kapitalandelen øker fra 20 % til 30 %",
+    "Arbeid får 400 000 kr før og 420 000 kr etter",
+    "Inntekten vokste 20 %, men delen til arbeid bare 5 %",
+    "Høyere Gini betyr større ulikhet, og én begrensning er nevnt",
+    "To veier fra likestilling til vekst, som bedre bruk av talent og flere i arbeid",
+    "Ett argument for og ett mot påstanden",
+    "En klar konklusjon"
+   ],
+   "losning": "a) Kapitalandel = avkastning × formue delt på inntekt. Før: 0,05 × 4 = 20 %. Etter: 0,05 × 6 = 30 %.\nb) Før: 80 % av 500 000 = 400 000 kr. Etter: 70 % av 600 000 = 420 000 kr. Inntekten vokste 20 %, men delen til arbeid bare 5 %. Mesteparten av veksten gikk til dem som eier.\nc) Gini går fra 0, der alle har likt, til 1, der én har alt. Ulikheten har altså økt. Tallet viser ikke hvem som har fått mer, eller hva folk får gratis, som skole og helse. To ulike fordelinger kan også ha samme Gini.\nd) Talent: når alle kan velge yrke, havner flere der de er flinkest. Arbeid: når flere kvinner kan ta betalt arbeid, blir det flere som produserer. En tredje vei er at mer skole til jenter ofte gir barn med bedre helse og utdanning.\ne) For: muligheten til å tjene mer kan gi folk grunn til å jobbe, spare og starte bedrift. Mot: er noen for fattige til å ta utdanning, går landet glipp av talent. Stor ulikhet kan også gi uro og mindre tillit. Konklusjon: det kommer an på hva ulikheten skyldes. Lønn for innsats kan hjelpe veksten. Ulike muligheter skader den trolig."
+  },
+  "e-s7": {
+   "fag": "sok",
+   "nr": 16,
+   "min": 35,
+   "tittel": "Maskiner eller skole?",
+   "s": "Et land kan beskrives med AK-modellen, Y = A × K. K er både maskiner og kunnskap. Spareraten er 25 %, A er 0,24 og slitasjen er 4 %. Folketallet er fast.\n\na) Hvor fort vokser landet?\nb) Spareraten øker til 30 %. Hva blir veksten nå? Hva ville skjedd på lang sikt i Solow-modellen?\nc) Hvorfor har ikke K avtagende utbytte i denne modellen?\nd) Hvorfor kan staten ha grunn til å betale for skole og forskning?\ne) Gi én viktig kritikk av AK-modellen.",
+   "punkter": [
+    "Veksten er 2 % i året",
+    "Med høyere sparing blir veksten 3,2 %",
+    "I Solow gir mer sparing høyere nivå, men ikke varig høyere vekst",
+    "K er også kunnskap, og den kan brukes av mange samtidig",
+    "Andre får også nytte, så folk og bedrifter bruker for lite selv",
+    "Én kritikk, for eksempel at modellen ikke gir konvergens"
+   ],
+   "losning": "a) Vekst = sparerate × A − slitasje = 0,25 × 0,24 − 0,04 = 0,06 − 0,04 = 2 %.\nb) 0,30 × 0,24 − 0,04 = 0,072 − 0,04 = 3,2 %. I AK-modellen varer den høyere veksten. I Solow vokser landet raskere bare en stund. Så stopper den ekstra veksten, på et høyere inntektsnivå.\nc) Flere maskiner alene gir mindre og mindre ekstra. Men her følger det kunnskap med. Ny kunnskap gjør de andre maskinene og folkene bedre, og mange kan bruke den samtidig. Det kan veie opp for at hver maskin gir mindre.\nd) Lærer én noe, får også kolleger og andre bedrifter nytte av det. Det er en positiv ekstern virkning. Den som betaler, får bare en del av gevinsten selv og bruker derfor for lite. Støtte fra staten kan rette på det.\ne) Modellen sier at fattige land ikke tar igjen de rike, selv om landene ellers er like. Det passer dårlig med at mange like land har nærmet seg hverandre. Den krever også at utbyttet er helt konstant. Er det litt avtagende, stopper veksten til slutt, som i Solow."
+  },
+  "e-t3": {
+   "fag": "str",
+   "nr": 1,
+   "min": 12,
+   "tittel": "Oppvarming: Kafeen med for mange kopper",
+   "s": "Dette er en kort case å starte med. Én eller to setninger per spørsmål holder.\n\nA campus café sells 300 coffees a day. Most are served in paper cups. The manager says: “We use too many cups, but we cannot lose customers.”\n\nSvar på norsk eller engelsk.\na) Skriv saken i tre setninger: situasjon, hva som er vanskelig, og spørsmålet dere skal svare på.\nb) Nevn to ting du må finne ut før du kan gi råd.\nc) Foreslå ett tiltak. Start med svaret, og gi én grunn.\nd) Nevn én som kan være imot, og hva du vil gjøre med det.",
+   "punkter": [
+    "Situasjon, det vanskelige og ett klart spørsmål",
+    "To ting som må undersøkes, som kostnad og hva kundene vil",
+    "Anbefalingen kommer først",
+    "Én grunn som passer til tiltaket",
+    "Én som kan være imot, og et svar til den"
+   ],
+   "losning": "a) Kafeen selger 300 kaffe om dagen, og de fleste får papirkopp. Ledelsen vil bruke færre kopper, men ikke miste kunder. Hvordan kan kafeen halvere bruken av papirkopper på ett år uten å selge mindre?\nb) Hvor mange drikker kaffen i kafeen, og hvor mange tar den med? Hva koster en papirkopp, og hva koster det å vaske en vanlig kopp?\nc) «Vi anbefaler at vanlig kopp blir førstevalget for alle som sitter i kafeen. Da faller bruken uten at kundene må betale mer.»\nd) De ansatte kan være imot, for det blir mer oppvask. Prøv i to uker, mål tida det tar, og spør dem hva som må endres.\n\nPå engelsk: “We recommend that you serve coffee in regular cups to everyone who stays in the café.”"
+  },
+  "e-t4": {
+   "fag": "str",
+   "nr": 13,
+   "min": 45,
+   "tittel": "Posene som skulle redde klimaet",
+   "s": "A Norwegian online shop sends 200 000 parcels a year in plastic bags. The CEO asks: “Should we switch to reusable bags that customers send back?”\n\nData (made up for this case):\nPlastic bag: 2 kr and 100 g CO₂e per parcel.\nReusable bag: costs 30 kr and 500 g CO₂e to make. It is used 10 times on average. Each use also costs 3 kr and 30 g CO₂e for return and washing.\nAnother idea: fill the trucks better. This cuts 20 tonnes CO₂e a year and costs 100 000 kr a year.\n\nSvar på norsk eller engelsk.\na) Hva koster den nye posen per pakke? Hva blir ekstra kostnad per år?\nb) Hvor mye CO₂e sparer posene per år?\nc) Hvor mange ganger må en pose brukes for ikke å være verre for klimaet enn plast?\nd) Sammenlign kostnaden per tonn for de to tiltakene. Hva anbefaler du først?\ne) Butikken vil skrive «Våre pakker er klimavennlige». Hva er galt med det?\nf) Skriv åpningen på presentasjonen din på tre til fem setninger. Start med svaret.",
+   "punkter": [
+    "6 kr per pakke, altså 800 000 kr mer i året",
+    "Posene sparer 4 tonn i året",
+    "En pose må brukes minst 8 ganger",
+    "Posene koster 200 000 kr per tonn, lastebilene 5 000 kr per tonn",
+    "Anbefaler lastebilene først",
+    "Påstanden er vag og mangler bevis og sammenligning",
+    "Åpningen starter med svaret og bruker tall"
+   ],
+   "losning": "a) 30 / 10 + 3 = 6 kr per pakke. Det er 4 kr mer enn plast. 4 × 200 000 = 800 000 kr mer i året.\nb) 500 / 10 + 30 = 80 g per pakke. Det er 20 g mindre enn plast. 20 g × 200 000 = 4 000 000 g = 4 tonn.\nc) 500 delt på antall ganger må være høyst 100 − 30 = 70 g. 500 / 70 = 7,1. Posen må brukes minst 8 ganger. Snittet på 10 gir altså lite å gå på.\nd) Poser: 800 000 / 4 = 200 000 kr per tonn. Lastebiler: 100 000 / 20 = 5 000 kr per tonn. Ta lastebilene først. De kutter fem ganger så mye, til en åttedel av prisen. Men klima er ikke alt: posene gir også mindre plastavfall, og det bør nevnes.\ne) «Klimavennlig» sier ikke hva som er bedre, hvor mye eller sammenlignet med hva. Alle pakker gir utslipp. Bedre: «Vi kuttet 20 tonn CO₂e i år ved å fylle bilene bedre», hvis det stemmer og kan vises fram.\nf) “We recommend that you fill the trucks better before you change the bags. This cuts 20 tonnes of CO₂e a year and costs 100 000 kr. Reusable bags cut only 4 tonnes and cost 800 000 kr more. They still reduce plastic waste, so we suggest a small test. The key question is how many times each bag comes back.”"
+  },
+  "e-b6": {
+   "fag": "bok",
+   "nr": 0,
+   "min": 12,
+   "tittel": "Oppvarming: Skal kafeen kjøpe ovnen?",
+   "s": "Dette er en kort oppgave å starte med. Én linje per utregning holder.\n\nEn kafé kan kjøpe en ovn for 10 000 kr i dag. Ovnen gir 6 600 kr om ett år og 6 050 kr om to år. Etterpå er den verdt null. Kravet til avkastning er 10 %. Se bort fra skatt.\n\na) Hvor mye gir ovnen til sammen, uten å tenke på tid?\nb) Hva er hvert av de to beløpene verdt i dag?\nc) Hva er netto nåverdi?\nd) Bør kafeen kjøpe ovnen? Forklar med én setning.",
+   "punkter": [
+    "12 650 kr til sammen",
+    "Det første beløpet er verdt 6 000 kr i dag",
+    "Det andre beløpet er verdt 5 000 kr i dag",
+    "Netto nåverdi er 1 000 kr",
+    "Ja, for netto nåverdi er over null"
+   ],
+   "losning": "a) 6 600 + 6 050 = 12 650 kr.\nb) Om ett år: 6 600 / 1,10 = 6 000 kr. Om to år: 6 050 / 1,10 / 1,10 = 5 000 kr. Du deler én gang for hvert år du må vente.\nc) 6 000 + 5 000 − 10 000 = 1 000 kr.\nd) Ja. Netto nåverdi er over null, så ovnen gir 1 000 kr mer i dagens penger enn kravet på 10 %."
+  },
+  "e-o5": {
+   "fag": "org",
+   "nr": 1,
+   "min": 12,
+   "tittel": "Oppvarming: Beskjeden ingen forsto",
+   "s": "Dette er en kort oppgave å starte med. To setninger per spørsmål holder.\n\nEn butikksjef sender denne meldingen sent en fredag: «Husk de nye rutinene fra mandag!» På mandag gjør ingen noe nytt. Sjefen blir irritert og sier: «Jeg ga jo beskjed.»\n\na) Hvem er sender, hva er budskapet, og hvem er mottakere?\nb) Nevn to ting som gjorde at budskapet ikke kom fram.\nc) Hvorfor er det ikke nok å si «jeg ga beskjed»?\nd) Skriv en bedre melding på to eller tre setninger.",
+   "punkter": [
+    "Sjefen er sender, og de ansatte er mottakere",
+    "Budskapet er at nye rutiner gjelder fra mandag",
+    "To hindringer, som uklart innhold og dårlig tidspunkt",
+    "Kommunikasjon krever at mottakeren forstår, og det må sjekkes",
+    "Ny melding som sier hva, når og hvem de kan spørre"
+   ],
+   "losning": "a) Sjefen er sender. Budskapet er at nye rutiner gjelder fra mandag. De ansatte er mottakere.\nb) Innholdet er uklart: meldingen sier ikke hvilke rutiner det gjelder. Tidspunktet er dårlig: sent på fredag er mange ferdige på jobb og leser den kanskje ikke. Slike hindringer kalles støy.\nc) At noe er sendt, betyr ikke at det er forstått. Sjefen fikk ikke noe svar og sjekket ikke. Uten tilbakemelding vet ikke senderen hva mottakeren har fått med seg.\nd) «Fra mandag teller vi kassa før vi åpner, ikke etter stengetid. Den som har morgenvakt, gjør det. Svar med «ok» når du har lest dette, og spør meg hvis noe er uklart.»"
+  }
+ }
+}
