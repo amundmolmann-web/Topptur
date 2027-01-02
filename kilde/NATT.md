@@ -24,7 +24,7 @@ Topptur er en øve-app for nybegynnere i økonomifag. Alt starter svært lett og
 Alt måles mot ett spørsmål: øker dette sjansen for å stå? Fire veier dit: riktig og dekkende stoff, lett å bruke, morsomt å øve, og lett å komme i gang. Veksle: to ganger stoff, så én gang bruk, moro eller oppstart. Hold arbeidet lite, omtrent en halv time.
 
 ## Først
-**Legg ut versjon 11.** Den er ferdig og prøvd på grenen `klar-for-natt`: lettere å legge inn stoff. Kjør `git fetch origin klar-for-natt && git merge origin/klar-for-natt`, og så `python3 kilde/legg_ut.py "lettere å legge inn stoff"`. Ligger 11 alt ute, så velg fra listene. Deretter: lag et ferdig startsett på åtte temaer for et vanlig fag i prestasjonsstyring, som kan hentes uten Claude når noen legger til et fag med den fagkoden.
+Ingenting haster. Velg fra listene.
 
 **Stå-sjansen** er laget i versjon 8 (`sjanse`, `staaTall` og `besteSteg` i kilden, på siden «Hva mangler for å stå?»). Dette skal fortsatt gjelde hvis den endres:
 - Bygger bare på det som er gjort, går fra 5 til 95, og viser «Vet for lite ennå» før ti svar i faget.
@@ -35,7 +35,7 @@ Alt måles mot ett spørsmål: øker dette sjansen for å stå? Fire veier dit: 
 ## Liste, stoff
 1. **Faktasjekk**: alle temaer er lest og regnet etter én gang (versjon 9), men de fleste er ikke slått opp i kilder. Ta omtrent 10 om gangen mot kilder, viktigste først. Rett feil, skjeve svaralternativer og riktige svar som er tydelig lengst.
 2. **Hull i pensum:** sammenlign med emnebeskrivelser og vanlige lærebøker i fagene. Fyll det som sannsynligvis kommer på eksamen.
-3. **Eksamensoppgaver:** minst åtte per fag, med løsning og poeng. I dag: bok 8, org 6, sok 9, str 5. Hvert fag har én kort oppvarming på 12 minutter, med lavt `nr` så den kommer først.
+3. **Eksamensoppgaver:** minst åtte per fag, med løsning og poeng. I dag: bok 8, org 7, sok 9, str 6. Hvert fag har én kort oppvarming på 12 minutter, med lavt `nr` så den kommer først.
 4. **Flere spørsmål per tema** på nivå to og tre, så brukeren ikke kjenner igjen svaret.
 5. **Regnetyper** som mangler: saldoavskrivning, realrente, Hartwick, Gini.
 6. **Simuler semesteret** med mange fag og svake svar. Juster repetisjonen hvis noe fag blir hengende.
@@ -53,6 +53,9 @@ Den samme `app`-mappen vises også på nett for PC, på https://amundmolmann-web
 ## Stoffark
 Se `fag/bok.txt` for formatet, og `fag/les.py` for hvordan et ark blir en pakke. Oppgaver ligger under `oppg` i pakken, med `fag, tittel, min, nr, s, punkter, losning`.
 
+## Ferdige startsett
+`startsett.json` har ferdige temaer for fag som ikke følger med fra start. De legges inn med ett trykk når fagkoden eller navnet passer (`settFor` i kilden). `fag/prestasjon.txt` er arket for BØK 3561. Et sett som er lagt ut, rettes i en ny pakke med samme id og uten `fag`, så når rettelsen også dem som alt har settet, og bare dem. Rett i arket og i `startsett.json` samtidig.
+
 ## Logg
 - 2026-12-30: Klargjort. Siste versjon ute er 7. «Hva er nytt» under Oppgraderinger er laget, men kommer først med versjon 8.
 - 2026-12-31: Versjon 8. Stå-sjansen er laget, med ett neste steg per fag. Simulert med oppdiktede svar i 18 uker: jevn øving med 70 % riktig og tester ga omtrent 70 til 90, uten tester omtrent 45 til 85 (lavest i faget med innlevering som ikke er levert), og stopp etter to uker ga omtrent 5. Ikke kontrollert fagstoff denne gangen. Neste: faktasjekk av de første ti temaene i pakke 1.
@@ -61,3 +64,4 @@ Se `fag/bok.txt` for formatet, og `fag/les.py` for hvordan et ark blir en pakke.
 - Versjon 9, pakke 3, 2027-01-01: Sammenlignet sok og str med emnebeskrivelsene fra BI. Temaene dekker listen for sok, men oppgavene manglet fordeling, kjønn, kollektive goder og endogen vekst. Nye oppgaver e-s4 til e-s7, e-t3, e-t4, e-b6 og e-o5. e-s4, e-t3, e-b6 og e-o5 er korte oppvarminger. Rettet: t13 (fasiten brukte tall som ikke sto i spørsmålet), start-26 (fasiten forklarte ikke tallene), s23 (upresist eksempel), s06, s11 og s22 (riktig svar var tydelig lengst). Skrivefeil rettet i o05. Alle temaene i org er lest på nytt, og SCCT er slått opp. Slått opp i kilder: grensene i CSRD (bekreftet), Samuelson-regelen for kollektive goder, Gini, talentfordeling og vekst, skattesatsen på 22 % og saldosatsene for 2027, og 3 % i handlingsregelen. Riktig svar er lengst i 44 % av spørsmålene, mot 33 % ved tilfeldighet.
 - Versjon 10, 2027-01-01, samme natt: Forsiden etter en pause. Før møtte den som kom tilbake, et nytt tema, fire valg av antall, ukestest og «0 av 10». Nå er det én stor knapp med to kjente spørsmål, og vanlig forside igjen etterpå. Egne prøver er lagt til. Teksten nederst på PC sier ikke lenger «telefonen». Neste: stoff, med flere caser i str (5 av 8) og oppgaver i org (6 av 8).
 - Versjon 11, 2027-01-02: Å legge inn stoff er bygget om. Før: ett spørsmål til Claude per tre temaer, svaret gikk tapt hvis telefonen lukket appen, og en fil med BØK i navnet kunne havne i feil fag. Nå: fila går rett til Claude-steget, opptil åtte temaer i ett spørsmål, svaret hentes fra utklippstavlen når brukeren kommer tilbake, også etter omstart, og et kuttet svar gir de temaene som er hele. 13 egne prøver (`stoff: …`). Ikke prøvd på en ekte telefon. Neste: stoff.
+- Versjon 12, 2027-01-02: Ferdig startsett i prestasjonsstyring (BØK 3561), ti temaer (p01 til p10) og oppgavene e-p1 og e-p2, lagt opp etter de fire delene i emnebeskrivelsen fra BI. Legges inn med ett trykk, uten Claude. Slått opp i kilder: de fire sidene i balansert målstyring og kritikken av årsakskjeden, ABC, flaskehals, ekstra ordre med og uten ledig tid, pris- og mengdeavvik, og skillet mellom mål, prognose og tildeling. Alle tall er regnet etter. Nye oppgaver i pakke 4: e-t5 (fem krefter, scope 1 til 3 og verdi) og e-o6 (konflikt, makt, lytting), bygget på begrepene i temaene og ikke slått opp på nytt. Ingen feil funnet i det som lå ute, men det ble heller ikke lest på nytt. Neste: bruk, moro eller oppstart. Så faktasjekk av ti temaer i bok mot kilder, der bare noen få er slått opp, og flere regneøvelser til p-temaene.

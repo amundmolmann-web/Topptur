@@ -1,0 +1,37 @@
+{
+ "nr": 4,
+ "oppg": {
+  "e-t5": {
+   "fag": "str",
+   "nr": 14,
+   "min": 45,
+   "tittel": "Middag på døra",
+   "s": "A Norwegian company delivers meal boxes to homes. Customers can cancel at any time. Two new competitors started last year, and supermarkets now sell ready-made dinners. The CEO asks: “Should we buy electric vans, or should we change the food?”\n\nData (made up for this case):\nOwn vans: 20 000 litres of diesel a year, 2.7 kg CO₂e per litre.\nElectricity: 300 000 kWh a year, 0.02 kg CO₂e per kWh.\nFood bought from suppliers: 1 140 tonnes CO₂e a year.\nNew idea: a box with less beef. Food emissions fall by 10 %.\nHigher quality in the new box costs 12 kr more per meal. Customers are willing to pay 20 kr more. The company sells 250 000 meals a year.\n\nSvar på norsk eller engelsk.\na) Bruk tre av Porters fem krefter. Hva betyr de for lønnsomheten?\nb) Regn ut scope 1, 2 og 3 i tonn. Hvor stor andel er scope 3?\nc) Hva kutter mest: å fjerne all diesel, eller den nye boksen?\nd) Hvor mye verdi skaper den nye boksen per måltid? Hva tjener bedriften ekstra hvis prisen øker med 15 kr og salget er likt?\ne) Gi en anbefaling med to grunner, én risiko og ett mål dere kan følge.",
+   "punkter": [
+    "Tre krefter med begrunnelse, og hva de betyr for lønnsomheten",
+    "Scope 1 er 54 tonn, scope 2 er 6 tonn og scope 3 er 1 140 tonn",
+    "Scope 3 er 95 % av utslippet",
+    "Boksen kutter 114 tonn, mer enn alle bilene på 54 tonn",
+    "8 kr i verdi per måltid og 750 000 kr ekstra i året",
+    "Anbefaling først, med to grunner, en risiko og et mål som kan måles"
+   ],
+   "losning": "a) Rivalisering: høy, for det er kommet to nye bedrifter. Kundemakt: høy, for kundene kan si opp når som helst. Andre løsninger (substitutter): mange, for butikkene selger ferdig middag. Alt dette presser prisen ned. Bedriften må derfor gi kundene en grunn til å velge den.\nb) Scope 1 er egne biler: 20 000 × 2,7 = 54 000 kg = 54 tonn. Scope 2 er kjøpt strøm: 300 000 × 0,02 = 6 000 kg = 6 tonn. Scope 3 er maten fra leverandører: 1 140 tonn. Sum: 1 200 tonn. Andel scope 3: 1 140 / 1 200 = 95 %.\nc) Uten diesel faller utslippet med høyst 54 tonn. Elbiler bruker også strøm, så det virkelige kuttet blir litt mindre. Den nye boksen kutter 10 % av 1 140 = 114 tonn. Det er mer enn dobbelt så mye.\nd) Verdi: 20 − 12 = 8 kr per måltid. Med 15 kr høyere pris får bedriften 15 − 12 = 3 kr, og kunden 20 − 15 = 5 kr. Ekstra i året: 3 × 250 000 = 750 000 kr. Dette gjelder bare hvis salget er likt.\ne) “We recommend that you change the food first. It cuts twice as much as removing all diesel, and it gives customers a reason to stay.” Risiko: kundene liker ikke mindre biff. Tiltak: test hos 500 kunder i åtte uker. Mål: kg CO₂e per måltid, og hvor mange som sier opp."
+  },
+  "e-o6": {
+   "fag": "org",
+   "nr": 15,
+   "min": 35,
+   "tittel": "Vaktlista som gjorde alle sure",
+   "s": "Sara og Jonas jobber på samme lager. Begge vil ha fri på fredager. Sara sier høyt i lunsjen: «Du er egoistisk, som alltid.» Jonas svarer ikke, og går. Lederen Mona hører det. Hun sier: «Jeg bestemmer. Sara får fri.» Etterpå snakker ikke Sara og Jonas sammen. Mona vet ikke at Jonas henter sønnen sin på fredager klokka tre, og at Sara trener klokka sju.\n\na) Hvilke måter å møte konflikten på bruker Sara, Jonas og Mona?\nb) Hvilken maktkilde bruker Mona? Hva er en svakhet ved å bruke den her?\nc) Skriv om Saras setning til en god tilbakemelding.\nd) Vis hvordan Mona kunne lyttet aktivt. Skriv to spørsmål og én setning der hun sjekker at hun har forstått.\ne) Foreslå en løsning som gir begge det de trenger.\nf) Når kan det likevel være riktig at en leder bare bestemmer?",
+   "punkter": [
+    "Sara og Mona konkurrerer, og Jonas unngår",
+    "Legitim makt, som løser lista, men ikke konflikten",
+    "Tilbakemelding om en konkret handling og en virkning, ikke om personen",
+    "To åpne spørsmål og én setning som gjentar meningen",
+    "En løsning som bygger på hva hver av dem trenger",
+    "Når det haster, eller når det gjelder sikkerhet"
+   ],
+   "losning": "a) Sara konkurrerer: hun står på sitt og tar lite hensyn. Jonas unngår: han sier ikke hva han trenger, og går. Mona bruker også en konkurrerende stil når hun velger en vinner uten å spørre.\nb) Mona bruker legitim makt, altså makt som følger stillingen. Den gir en rask avgjørelse. Svakheten er at hun ikke vet hvorfor de vil ha fri. Jonas kan oppleve det som urettferdig, og konflikten lever videre.\nc) «Jeg ble frustrert da vaktlista kom, for jeg har hatt tre fredager på rad. Kan vi snakke om hvordan vi deler dem?» Setningen handler om en konkret sak og hva den gjorde med Sara. Den sier ikke at Jonas er en dårlig person.\nd) «Hva er viktig for deg på fredager?» «Hva skjer hvis du må jobbe da?» Så sjekker hun: «Jeg forstår det slik at du må gå før tre for å hente, men at du kan jobbe tidlig. Stemmer det?»\ne) Begge sa «fri på fredag», men de trenger ulike timer. Jonas kan jobbe tidlig og gå før tre. Sara kan jobbe til klokka seks og rekke treningen. Dette er samarbeid: de finner behovet bak kravet. Å ta annenhver fredag ville vært et kompromiss.\nf) Når det haster, når det gjelder sikkerhet, eller når partene har prøvd uten å bli enige. Da bør lederen likevel forklare hvorfor."
+  }
+ }
+}

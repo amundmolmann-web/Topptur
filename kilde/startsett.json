@@ -1,0 +1,1468 @@
+[
+ {
+  "kode": "3561",
+  "navn": "prestasjonsstyring",
+  "kort": {
+   "p01": {
+    "tittel": "Mål, måle, rette opp",
+    "fag": "",
+    "kap": "Del 1: Hva er styring?",
+    "niva": 0,
+    "nr": 100,
+    "q": [
+     {
+      "s": "Hva er prestasjonsstyring?",
+      "o": [
+       {
+        "t": "Å sette mål, måle og rette opp underveis",
+        "h": "Alle de tre delene må være med."
+       },
+       {
+        "t": "Å kontrollere at alle ansatte kommer tidsnok på jobb",
+        "h": "Det er kontroll av én ting, ikke styring mot et mål."
+       },
+       {
+        "t": "Å skrive regnskap når året er over",
+        "h": "Regnskapet viser det som har skjedd. Styring skjer underveis."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor er det ikke nok å se på regnskapet?",
+      "o": [
+       {
+        "t": "Det viser problemer sent, og sier lite om årsaken",
+        "h": "Når tallet kommer, har feilen alt skjedd."
+       },
+       {
+        "t": "Det er bare laget for skattemyndighetene, og ikke for ledere",
+        "h": "Ledere bruker også regnskapet. Det er bare ikke nok alene."
+       },
+       {
+        "t": "Det inneholder ingen tall om penger",
+        "h": "Regnskapet er nettopp tall om penger."
+       }
+      ]
+     },
+     {
+      "s": "Salget ligger 10 % under målet i mars. Hva er beste første steg?",
+      "o": [
+       {
+        "t": "Finne ut hvorfor, og så velge tiltak",
+        "h": "Samme avvik kan ha ulike årsaker."
+       },
+       {
+        "t": "Senke målet med 10 %, så avviket blir borte",
+        "h": "Da forsvinner tallet, men ikke problemet."
+       },
+       {
+        "t": "Vente til året er over, for da er tallene sikre",
+        "h": "Da er det for sent å rette opp."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "Å måle hjelper bare hvis noen bruker svaret til noe.",
+      "sant": true,
+      "h": "Måling uten handling endrer ingenting."
+     },
+     {
+      "s": "Når målet er satt, er styringen ferdig.",
+      "sant": false,
+      "h": "Da gjenstår det å måle og rette opp."
+     }
+    ],
+    "hull": [
+     {
+      "s": "Først setter dere et ___.",
+      "r": "mål",
+      "f": [
+       "avvik",
+       "regnskap"
+      ]
+     },
+     {
+      "s": "Forskjellen mellom plan og virkelighet heter et ___.",
+      "r": "avvik",
+      "f": [
+       "mål",
+       "budsjett"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Du skal til lekeplassen. Du ser deg rundt. Går du feil vei, snur du.",
+     "a10": "Du vil lese ferdig en bok på ti dager. Etter fem dager har du lest lite. Da leser du litt mer hver dag, eller du gir deg selv bedre tid."
+    },
+    "m": "Styring er å sette kurs og rette opp",
+    "krok": "Hvordan vet en sjef om bedriften er på rett vei?",
+    "hva": "Prestasjonsstyring er å sette et mål, måle hvor dere er, og rette opp når dere er på feil vei. Så begynner dere på nytt.",
+    "eks": "Kafeen vil ha kortere kø. Målet er tre minutter. De måler, og svaret er fem minutter. Da setter de inn én ekstra person klokka 12. Neste uke måler de igjen.",
+    "hvorfor": "Uten mål vet ingen hva som er bra nok. Uten måling merker dere ikke feilen før det er for sent.",
+    "knagg": "Tenk på en tur: kart, se hvor du er, juster retningen.",
+    "kjede": [
+     "Sett et mål",
+     "Mål hvor dere er",
+     "Finn forskjellen",
+     "Gjør noe med den"
+    ],
+    "forklar": {
+     "s": "Forklar hva prestasjonsstyring er, med et eksempel fra hverdagen.",
+     "punkter": [
+      "Et mål",
+      "Måling av hvor man er",
+      "Et tiltak når man er på feil vei"
+     ]
+    },
+    "dypt": {
+     "ord": "Strategi er valget av hvor dere skal. Styring er det dere gjør for å komme dit. Et avvik er forskjellen mellom plan og virkelighet.",
+     "modell": "Mål → handling → måling → avvik → tiltak → nytt mål",
+     "tegn": [
+      "Et godt mål sier hva, hvor mye og når.",
+      "Måling skjer underveis, ikke bare til slutt.",
+      "Avvik er informasjon, ikke bevis på at noen har gjort en dårlig jobb."
+     ],
+     "grense": "Ikke alt som er viktig, kan måles lett. Ledere må også bruke samtaler og skjønn.",
+     "eksamen": "«Styring er en sirkel: bedriften setter mål, måler, finner avvik og setter inn tiltak.»",
+     "q": {
+      "s": "En butikk måler kundetilfredshet hver måned, men ingen ser på tallene. Hva mangler i styringen?",
+      "o": [
+       {
+        "t": "Tiltak som bygger på målingen",
+        "h": "Sirkelen stopper etter målingen."
+       },
+       {
+        "t": "Flere spørsmål i undersøkelsen",
+        "h": "Mer måling hjelper ikke når ingen bruker svarene."
+       },
+       {
+        "t": "Et regnskap som viser overskuddet",
+        "h": "Det løser ikke at svarene blir liggende."
+       }
+      ]
+     }
+    }
+   },
+   "p02": {
+    "tittel": "Faste og variable kostnader",
+    "fag": "",
+    "kap": "Del 2: Kostnader",
+    "niva": 0,
+    "nr": 101,
+    "q": [
+     {
+      "s": "Hvilken kostnad er variabel for et bakeri?",
+      "o": [
+       {
+        "t": "Mel",
+        "h": "Flere brød krever mer mel."
+       },
+       {
+        "t": "Husleien for lokalet",
+        "h": "Den er lik hver måned, uansett antall brød."
+       },
+       {
+        "t": "Forsikringen på bygget",
+        "h": "Den følger ikke hvor mye du baker."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor faller kostnaden per brød når bakeriet baker flere?",
+      "o": [
+       {
+        "t": "Husleien deles på flere brød",
+        "h": "De faste kostnadene er like store, men hvert brød bærer en mindre del."
+       },
+       {
+        "t": "Melet i hvert brød blir gratis når du kjøper mye",
+        "h": "Melet koster fortsatt penger."
+       },
+       {
+        "t": "Alle kostnader forsvinner når salget øker",
+        "h": "De variable kostnadene øker faktisk i sum."
+       }
+      ]
+     },
+     {
+      "s": "Prisen er 100 kr, variabel kostnad er 60 kr, og faste kostnader er 80 000 kr. Hvor mange må selges for å gå i null?",
+      "o": [
+       {
+        "t": "2 000",
+        "h": "80 000 / 40 = 2 000."
+       },
+       {
+        "t": "800",
+        "h": "Da har du delt på prisen. Del på dekningsbidraget, som er 40 kr."
+       },
+       {
+        "t": "1 333",
+        "h": "Da har du delt på den variable kostnaden."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "Husleie er vanligvis en fast kostnad.",
+      "sant": true,
+      "h": "Den er like stor om du selger mye eller lite."
+     },
+     {
+      "s": "Faste kostnader kan aldri endre seg.",
+      "sant": false,
+      "h": "De kan endres, for eksempel når du leier et større lokale."
+     }
+    ],
+    "hull": [
+     {
+      "s": "Pris minus variabel kostnad heter ___.",
+      "r": "dekningsbidrag",
+      "f": [
+       "overskudd",
+       "husleie"
+      ]
+     },
+     {
+      "s": "Kostnader som øker med salget, heter ___ kostnader.",
+      "r": "variable",
+      "f": [
+       "faste",
+       "gamle"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Du selger saft. Hvert glass trenger ett krus. Bordet trenger du bare ett av, uansett hvor mange glass du selger.",
+     "a10": "Du selger armbånd for 30 kr. Perlene koster 10 kr per armbånd. Bordet på markedet koster 100 kr. Du tjener 20 kr per armbånd, så fem armbånd betaler bordet."
+    },
+    "m": "Noen kostnader følger salget, andre ikke",
+    "krok": "Hva skjer med kostnadene hvis du selger dobbelt så mye?",
+    "hva": "Variable kostnader øker når du lager eller selger mer. Faste kostnader er like, selv om du ikke selger noe. Prisen minus den variable kostnaden heter dekningsbidrag.",
+    "eks": "En pølse selges for 40 kr. Pølse og brød koster 15 kr. Da er dekningsbidraget 25 kr. Leien av boden er 5 000 kr i uka. Du må selge 200 pølser for å dekke leien.",
+    "hvorfor": "Dekningsbidraget fra hvert salg skal først betale de faste kostnadene. Det som er igjen etter det, er overskudd.",
+    "knagg": "Hver pølse legger 25 kr i en krukke. Når krukka har betalt leien, begynner du å tjene.",
+    "kjede": [
+     "Finn prisen",
+     "Trekk fra variabel kostnad",
+     "Da har du dekningsbidraget per vare",
+     "Del faste kostnader på det",
+     "Da vet du hvor mange du må selge"
+    ],
+    "forklar": {
+     "s": "Forklar forskjellen på faste og variable kostnader, og hva dekningsbidraget brukes til.",
+     "punkter": [
+      "Variable kostnader følger antallet",
+      "Faste kostnader er like innenfor en viss grense",
+      "Dekningsbidraget dekker de faste kostnadene, resten er overskudd"
+     ]
+    },
+    "dypt": {
+     "ord": "Nullpunkt er salget der du verken tjener eller taper. Sikkerhetsmargin er hvor mye salget kan falle før du taper penger.",
+     "modell": "Nullpunkt i antall = faste kostnader / dekningsbidrag per enhet",
+     "tegn": [
+      "Dekningsbidrag per enhet = pris − variabel kostnad per enhet.",
+      "Overskudd = antall × dekningsbidrag per enhet − faste kostnader.",
+      "Dekningsgrad = dekningsbidrag / pris."
+     ],
+     "grense": "Ofte er kostnader bare faste opp til et visst antall. Selger du mye mer, kan du trenge et nytt lokale. Da hopper kostnaden opp.",
+     "eksamen": "«Dekningsbidraget skal først dekke de faste kostnadene. Det som er igjen, er overskudd.»",
+     "q": {
+      "s": "Prisen er 200 kr, variabel kostnad er 120 kr, og faste kostnader er 400 000 kr. Hvor mange må selges for å tjene 80 000 kr?",
+      "o": [
+       {
+        "t": "6 000",
+        "h": "(400 000 + 80 000) / 80 = 6 000."
+       },
+       {
+        "t": "5 000",
+        "h": "Da går du akkurat i null. Overskuddet må legges til."
+       },
+       {
+        "t": "2 400",
+        "h": "Da har du delt på prisen, ikke på dekningsbidraget."
+       }
+      ]
+     }
+    }
+   },
+   "p03": {
+    "tittel": "Kostnader som teller i et valg",
+    "fag": "",
+    "kap": "Del 2: Kostnader",
+    "niva": 0,
+    "nr": 102,
+    "q": [
+     {
+      "s": "Hvilken kostnad teller når du vurderer én ekstra ordre og har ledig tid?",
+      "o": [
+       {
+        "t": "Materialene til ordren",
+        "h": "De kjøpes bare hvis du sier ja."
+       },
+       {
+        "t": "Husleien for måneden",
+        "h": "Den er lik uansett hva du svarer."
+       },
+       {
+        "t": "Maskinen du kjøpte i fjor",
+        "h": "De pengene er brukt."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor blir svaret ofte annerledes når det ikke er ledig tid?",
+      "o": [
+       {
+        "t": "Da må du si nei til noe annet du tjener på",
+        "h": "Det tapte dekningsbidraget er en kostnad ved ordren."
+       },
+       {
+        "t": "Da slutter husleien å være en fast kostnad for bedriften",
+        "h": "Husleien er fortsatt fast."
+       },
+       {
+        "t": "Da blir materialene gratis for den nye kunden",
+        "h": "Materialene koster det samme."
+       }
+      ]
+     },
+     {
+      "s": "Variabel kostnad er 50 kr per vare. Maskinene er fulle. Ordren tar plassen til vanlig salg med 30 kr i dekningsbidrag per vare. Hva er laveste pris du bør godta?",
+      "o": [
+       {
+        "t": "80 kr",
+        "h": "50 kr i kostnad pluss 30 kr du gir slipp på."
+       },
+       {
+        "t": "50 kr",
+        "h": "Det holder bare når du har ledig tid."
+       },
+       {
+        "t": "30 kr",
+        "h": "Da dekker du ikke engang den variable kostnaden."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "Penger som alt er brukt, skal ikke påvirke valget.",
+      "sant": true,
+      "h": "Du får dem ikke tilbake uansett hva du velger."
+     },
+     {
+      "s": "Husleien må alltid være med når du vurderer én ekstra ordre.",
+      "sant": false,
+      "h": "Er husleien lik uansett, teller den ikke."
+     }
+    ],
+    "hull": [
+     {
+      "s": "Bare kostnader som blir ___ av valget, teller.",
+      "r": "annerledes",
+      "f": [
+       "billigere",
+       "eldre"
+      ]
+     },
+     {
+      "s": "Er maskinene fulle, må du også ta med det du ___ på å si nei til annet salg.",
+      "r": "taper",
+      "f": [
+       "tjener",
+       "skylder"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Du har alt kjøpt en billett til sirkus. Nå er du syk. Pengene er brukt uansett. Spørsmålet er bare hva som er best nå.",
+     "a10": "Du betaler 300 kr i måneden for trening. Skal du trene i dag? De 300 kronene er betalt uansett. Det som teller, er tida og hvordan du har det etterpå."
+    },
+    "m": "Se bare på det som blir annerledes",
+    "krok": "Kan det lønne seg å selge billigere enn det varen koster i snitt?",
+    "hva": "I et valg teller bare det som blir annerledes. En kostnad du har uansett, skal ikke være med. Det samme gjelder penger som alt er brukt.",
+    "eks": "Et trykkeri har ledig tid. En kunde vil kjøpe 1 000 plakater for 30 kr per stykk. Papir og blekk koster 20 kr. Husleien betales uansett. Da gir ordren 10 000 kr ekstra.",
+    "hvorfor": "Husleien er lik om trykkeriet sier ja eller nei. Derfor kan den ikke avgjøre valget.",
+    "knagg": "Spør: «Hva blir annerledes hvis jeg sier ja?»",
+    "kjede": [
+     "En ny ordre kommer",
+     "Finn hva du får inn ekstra",
+     "Finn hva du må betale ekstra",
+     "Finn hva du må gi slipp på",
+     "Si ja hvis det er noe igjen"
+    ],
+    "forklar": {
+     "s": "Når kan det lønne seg å ta en ordre til lav pris? Når bør du si nei?",
+     "punkter": [
+      "Ledig tid, og prisen er høyere enn de ekstra kostnadene",
+      "Faste kostnader som er like uansett, teller ikke",
+      "Si nei når du må gi slipp på noe som gir mer"
+     ]
+    },
+    "dypt": {
+     "ord": "Særkostnad er en kostnad som oppstår på grunn av valget. Alternativkostnad er det du gir slipp på. Sunk cost er penger som er brukt og ikke kan hentes tilbake.",
+     "modell": "Gevinst = ekstra inntekt − ekstra kostnad − det du gir slipp på",
+     "tegn": [
+      "Ledig tid: laveste pris er de ekstra kostnadene.",
+      "Fullt: legg til dekningsbidraget du taper.",
+      "Faste kostnader teller bare hvis de øker på grunn av valget."
+     ],
+     "grense": "Regnestykket gjelder én ordre. Får andre kunder vite om den lave prisen, kan de kreve det samme. På lang sikt må prisene dekke alle kostnader.",
+     "eksamen": "«Husleien er irrelevant her, fordi den er like stor enten vi tar ordren eller ikke.»",
+     "q": {
+      "s": "Kunden tilbyr 90 kr per vare for 500 varer. Variabel kostnad er 70 kr. Ordren krever et nytt verktøy til 6 000 kr. Det er ledig tid. Hva tjener du ekstra?",
+      "o": [
+       {
+        "t": "4 000 kr",
+        "h": "500 × 20 = 10 000, minus 6 000."
+       },
+       {
+        "t": "10 000 kr",
+        "h": "Du glemte verktøyet. Det kjøpes bare hvis du sier ja."
+       },
+       {
+        "t": "39 000 kr",
+        "h": "Du glemte de variable kostnadene på 70 kr per vare."
+       }
+      ]
+     }
+    }
+   },
+   "p04": {
+    "tittel": "ABC: hvem skaper kostnaden?",
+    "fag": "",
+    "kap": "Del 2: Kostnader",
+    "niva": 0,
+    "nr": 103,
+    "q": [
+     {
+      "s": "Hva er en kostnadsdriver?",
+      "o": [
+       {
+        "t": "Det som får en aktivitet til å koste mer",
+        "h": "For eksempel antall pakker på et lager."
+       },
+       {
+        "t": "Den ansatte som har ansvar for budsjettet",
+        "h": "Det er en person, ikke årsaken til kostnaden."
+       },
+       {
+        "t": "Den dyreste varen i butikken",
+        "h": "En dyr vare kan være lett å håndtere."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor kan lik fordeling gi feil bilde?",
+      "o": [
+       {
+        "t": "Varene bruker fellestjenester ulikt",
+        "h": "En vare med mange små ordrer krever mer arbeid."
+       },
+       {
+        "t": "Lik fordeling er forbudt i regnskapsloven",
+        "h": "Det handler om god informasjon, ikke om forbud."
+       },
+       {
+        "t": "Da blir summen av kostnadene for høy",
+        "h": "Summen er lik. Det er delingen som kan bli skjev."
+       }
+      ]
+     },
+     {
+      "s": "Kundeservice koster 60 000 kr og svarer på 300 henvendelser. Vare A hadde 50 av dem. Hvor mye får A?",
+      "o": [
+       {
+        "t": "10 000 kr",
+        "h": "60 000 / 300 = 200 kr, og 200 × 50 = 10 000."
+       },
+       {
+        "t": "30 000 kr",
+        "h": "Det er å dele likt på to varer."
+       },
+       {
+        "t": "1 200 kr",
+        "h": "Da delte du på 50 i stedet for å gange med antall henvendelser."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "En vare som krever mange små pakker, kan være dyrere enn den ser ut.",
+      "sant": true,
+      "h": "Hver pakke tar tid på lageret."
+     },
+     {
+      "s": "ABC gjør at de samlede kostnadene blir borte.",
+      "sant": false,
+      "h": "Summen er den samme. Den blir bare delt på en annen måte."
+     }
+    ],
+    "hull": [
+     {
+      "s": "ABC fordeler kostnader etter hvilke ___ varene bruker.",
+      "r": "aktiviteter",
+      "f": [
+       "farger",
+       "eiere"
+      ]
+     },
+     {
+      "s": "Det som får kostnaden til å øke, heter en ___.",
+      "r": "kostnadsdriver",
+      "f": [
+       "inntekt",
+       "kunde"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Tre barn deler fargeblyanter. Den som tegner mest, bruker opp mest. Da er det rett at den kjøper flest nye.",
+     "a10": "To venner deler en taxi. Én går av etter to kilometer, den andre etter åtte. Det er mer rett å dele etter hvor langt dere kjørte enn å dele likt."
+    },
+    "m": "Fordel felles kostnader etter bruk",
+    "krok": "Hvem bør betale for lageret når to varer bruker det ulikt?",
+    "hva": "Noen kostnader deles av flere varer, som lager og kundeservice. ABC betyr aktivitetsbasert kalkyle. Du finner hva folk gjør, hva det koster, og lar hver vare betale for det den bruker.",
+    "eks": "Lageret koster 100 000 kr og sender 1 000 pakker. Det er 100 kr per pakke. Stolene brukte 800 pakker og får 80 000 kr. Bordene brukte 200 pakker og får 20 000 kr.",
+    "hvorfor": "Deler du likt, ser noen varer billigere ut enn de er. Da kan du sette feil pris uten å vite det.",
+    "knagg": "Regningen på kafé: den som spiste mest, betaler mest.",
+    "kjede": [
+     "Finn aktivitetene",
+     "Finn hva hver aktivitet koster",
+     "Finn hva som driver kostnaden",
+     "Regn ut pris per gang",
+     "Gang med det varen bruker"
+    ],
+    "forklar": {
+     "s": "Forklar ABC med et eksempel med to varer.",
+     "punkter": [
+      "Finn aktiviteter og hva de koster",
+      "Finn en kostnadsdriver",
+      "Varen betaler for det den bruker"
+     ]
+    },
+    "dypt": {
+     "ord": "Direkte kostnader hører tydelig til én vare, som treverk i et bord. Indirekte kostnader deles av flere, som lager og strøm.",
+     "modell": "Sats = kostnad for aktiviteten / antall ganger driveren brukes",
+     "tegn": [
+      "Kostnad til varen = sats × varens bruk av driveren.",
+      "Velg en driver som virkelig henger sammen med kostnaden.",
+      "Summen til alle varene skal være lik kostnaden dere startet med."
+     ],
+     "grense": "ABC krever mye data og tid. Metoden hjelper mest når felleskostnadene er store og varene er ulike.",
+     "eksamen": "«Gammel fordeling skjulte at små ordrer krever mer arbeid. ABC viser dette.»",
+     "q": {
+      "s": "Ordrekontoret koster 200 000 kr og tar imot 500 ordrer. Vare B selges i 1 000 stykk, fordelt på 100 ordrer. Hva blir ordrekostnaden per stykk av B?",
+      "o": [
+       {
+        "t": "40 kr",
+        "h": "400 kr per ordre × 100 ordrer = 40 000 kr. Delt på 1 000 er det 40 kr."
+       },
+       {
+        "t": "400 kr",
+        "h": "Det er kostnaden per ordre, ikke per stykk."
+       },
+       {
+        "t": "200 kr",
+        "h": "Da har du gitt hele kontoret til vare B."
+       }
+      ]
+     }
+    }
+   },
+   "p05": {
+    "tittel": "Flaskehalsen",
+    "fag": "",
+    "kap": "Del 2: Kostnader",
+    "niva": 0,
+    "nr": 104,
+    "q": [
+     {
+      "s": "Hva er en flaskehals?",
+      "o": [
+       {
+        "t": "Stedet som har minst kapasitet og stopper resten",
+        "h": "Alt annet må vente på det."
+       },
+       {
+        "t": "Den dyreste maskinen i fabrikken",
+        "h": "En dyr maskin kan ha god plass."
+       },
+       {
+        "t": "Den varen som færrest kunder vil ha",
+        "h": "Det handler om etterspørsel, ikke om kapasitet."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor hjelper det ikke å gjøre de andre maskinene raskere?",
+      "o": [
+       {
+        "t": "Alt må likevel gjennom det trangeste stedet",
+        "h": "Da blir køen foran flaskehalsen bare lengre."
+       },
+       {
+        "t": "Raske maskiner lager alltid flere feil enn de som er trege",
+        "h": "Det er ikke derfor. Farten bestemmes av flaskehalsen."
+       },
+       {
+        "t": "Da øker husleien like mye som salget",
+        "h": "Husleien har ikke noe med dette å gjøre."
+       }
+      ]
+     },
+     {
+      "s": "Vare A gir 90 kr og bruker 3 timer. Vare B gir 50 kr og bruker 1 time. Det er for få maskintimer. Hva lager du først?",
+      "o": [
+       {
+        "t": "B, for den gir 50 kr per time",
+        "h": "A gir bare 90 / 3 = 30 kr per time."
+       },
+       {
+        "t": "A, for den gir 90 kr per stykk",
+        "h": "Det er timene du mangler, ikke antall varer."
+       },
+       {
+        "t": "Like mye av begge",
+        "h": "Da bruker du mange timer på varen som gir minst per time."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "Blir flaskehalsen raskere, får dere gjort mer.",
+      "sant": true,
+      "h": "Det er den som holder alt annet igjen."
+     },
+     {
+      "s": "Varen med høyest dekningsbidrag per stykk er alltid best.",
+      "sant": false,
+      "h": "Den kan bruke så mye tid at den gir mindre per time."
+     }
+    ],
+    "hull": [
+     {
+      "s": "Det trangeste stedet heter en ___.",
+      "r": "flaskehals",
+      "f": [
+       "kostnadsdriver",
+       "reserve"
+      ]
+     },
+     {
+      "s": "Velg varen med høyest dekningsbidrag per ___ i flaskehalsen.",
+      "r": "time",
+      "f": [
+       "stykk",
+       "kunde"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Alle skal ned én sklie. Det hjelper ikke å løpe fort i trappa. Køen er ved sklia.",
+     "a10": "Du har én time til gaming. Ett spill gir 10 poeng på fem minutter. Et annet gir 20 poeng på 20 minutter. Det første gir mest poeng på timen."
+    },
+    "m": "Det trangeste stedet bestemmer farten",
+    "krok": "Hvilken vare bør du lage når maskinen ikke rekker alt?",
+    "hva": "En flaskehals er det stedet som har minst kapasitet. Den bestemmer hvor mye dere får gjort. Da bør du lage det som tjener mest per time i flaskehalsen.",
+    "eks": "Ovnen er full. En kake gir 60 kr og tar 30 minutter i ovnen. En bolleplate gir 40 kr og tar 10 minutter. På en time gir kaker 120 kr og boller 240 kr. Lag boller først.",
+    "hvorfor": "Tida i ovnen er det du har for lite av. Derfor må du spørre hva hver time gir, ikke hva hver vare gir.",
+    "knagg": "Flaska tømmes aldri fortere enn halsen slipper gjennom.",
+    "kjede": [
+     "Finn flaskehalsen",
+     "Finn dekningsbidraget per vare",
+     "Del på tida i flaskehalsen",
+     "Lag det beste først, så langt kundene kjøper"
+    ],
+    "forklar": {
+     "s": "Forklar hvorfor du bør se på dekningsbidrag per time når en maskin er full.",
+     "punkter": [
+      "Tida på maskinen er det dere har for lite av",
+      "Del dekningsbidraget på tida",
+      "Varen med mest per time lages først"
+     ]
+    },
+    "dypt": {
+     "ord": "Kapasitet er hvor mye dere kan få gjort på en viss tid. Knapp faktor er det dere har for lite av, som timer, plass eller råvarer.",
+     "modell": "Dekningsbidrag per time = dekningsbidrag per vare / timer i flaskehalsen per vare",
+     "tegn": [
+      "Finn først hva som er knapt.",
+      "Ranger varene etter dekningsbidrag per time.",
+      "Lag så mye av den beste som kundene vil kjøpe. Bruk resten av tida på neste vare."
+     ],
+     "grense": "Regelen gjelder når det bare er én knapp faktor. Er flere ting knappe på én gang, må du prøve kombinasjoner, for eksempel med Problemløser i Excel.",
+     "eksamen": "«Maskintimer er den knappe faktoren. Derfor rangerer jeg varene etter dekningsbidrag per maskintime.»",
+     "q": {
+      "s": "Dere har 100 timer. Vare A gir 200 kr per time, men kundene kjøper bare for 60 timer. Vare B gir 150 kr per time. Hva er mest mulig i dekningsbidrag?",
+      "o": [
+       {
+        "t": "18 000 kr",
+        "h": "60 × 200 + 40 × 150 = 12 000 + 6 000."
+       },
+       {
+        "t": "20 000 kr",
+        "h": "Kundene vil ikke ha A for alle 100 timene."
+       },
+       {
+        "t": "15 000 kr",
+        "h": "Da lager du bare B, selv om A gir mer per time."
+       }
+      ]
+     }
+    }
+   },
+   "p06": {
+    "tittel": "Balansert målstyring",
+    "fag": "",
+    "kap": "Del 3: Mål og måling",
+    "niva": 0,
+    "nr": 105,
+    "q": [
+     {
+      "s": "Hva er de fire sidene i balansert målstyring?",
+      "o": [
+       {
+        "t": "Finans, kunde, interne prosesser, læring og vekst",
+        "h": "Dette er de vanlige navnene."
+       },
+       {
+        "t": "Pris, produkt, plass og påvirkning",
+        "h": "Det er fire verktøy i markedsføring."
+       },
+       {
+        "t": "Inntekt, kostnad, eiendeler og gjeld",
+        "h": "Det er deler av regnskapet, altså bare pengesiden."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor er det ikke nok å måle penger?",
+      "o": [
+       {
+        "t": "Pengetall viser resultatet etterpå, ikke årsaken",
+        "h": "De andre målene kan varsle tidligere."
+       },
+       {
+        "t": "Pengetall er hemmelige, og derfor kan ledelsen ikke bruke dem",
+        "h": "Ledelsen har tilgang til egne tall."
+       },
+       {
+        "t": "Penger er uten betydning for en bedrift",
+        "h": "De er viktige, men forteller ikke alt."
+       }
+      ]
+     },
+     {
+      "s": "Et treningssenter vil at flere medlemmer blir værende. Hvilket mål kan varsle tidligst at folk er på vei ut?",
+      "o": [
+       {
+        "t": "Hvor ofte medlemmene kommer og trener",
+        "h": "Folk som slutter å møte opp, sier ofte opp senere."
+       },
+       {
+        "t": "Overskuddet for hele året",
+        "h": "Det kommer lenge etter at medlemmene har sluttet."
+       },
+       {
+        "t": "Hvor mange som sa opp i fjor",
+        "h": "Det forteller om dem som alt har gått."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "Kundenes mening kan varsle problemer før regnskapet viser dem.",
+      "sant": true,
+      "h": "Misfornøyde kunder kan slutte å handle."
+     },
+     {
+      "s": "Balansert målstyring betyr å måle så mye som mulig.",
+      "sant": false,
+      "h": "Dere bør velge få mål som er viktige."
+     }
+    ],
+    "hull": [
+     {
+      "s": "De fire sidene er penger, kunder, arbeidsmåter og ___.",
+      "r": "læring",
+      "f": [
+       "husleie",
+       "skatt"
+      ]
+     },
+     {
+      "s": "Målene bør komme fra bedriftens ___.",
+      "r": "strategi",
+      "f": [
+       "regnskap",
+       "bank"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Mamma spør ikke bare om du vant kampen. Hun spør også om du hadde det gøy, om du øvde, og om dere var snille mot hverandre.",
+     "a10": "Et fotballag ser på mål, men også på trening, søvn og samarbeid. Blir treningen dårlig, taper laget ofte senere."
+    },
+    "m": "Fire sider av bedriften, ikke bare penger",
+    "krok": "Kan en bedrift tjene godt i dag og likevel være på vei mot trøbbel?",
+    "hva": "Balansert målstyring ser på fire sider: penger, kunder, hvordan dere jobber, og hva dere lærer. Dere velger noen få mål på hver side.",
+    "eks": "Et hotell lærer opp de ansatte. Da går innsjekkingen raskere. Gjestene blir mer fornøyde. Flere kommer tilbake, og hotellet tjener mer.",
+    "hvorfor": "Pengetall viser det som alt har skjedd. De andre sidene kan varsle tidligere. Misfornøyde gjester i dag kan gi mindre salg neste år.",
+    "knagg": "Et bord trenger fire bein. Ser du bare på ett, merker du ikke at et annet knekker.",
+    "kjede": [
+     "Folk lærer noe nytt",
+     "Arbeidet går bedre",
+     "Kundene blir mer fornøyde",
+     "Bedriften tjener mer"
+    ],
+    "forklar": {
+     "s": "Forklar balansert målstyring, og hvordan de fire sidene kan henge sammen.",
+     "punkter": [
+      "Finans, kunde, interne prosesser, læring og vekst",
+      "En kjede fra læring til penger",
+      "Noen få mål knyttet til strategien"
+     ]
+    },
+    "dypt": {
+     "ord": "KPI er et nøkkeltall dere følger fast. Strategikart er en tegning som viser hvordan målene tenkes å påvirke hverandre. Modellen ble laget av Kaplan og Norton.",
+     "modell": "Læring og vekst → interne prosesser → kunde → finans",
+     "tegn": [
+      "Hvert mål trenger et måltall, et nivå og en frist.",
+      "Pilene er antakelser som bør sjekkes.",
+      "Ha med tall som varsler tidlig, ikke bare tall som viser resultatet."
+     ],
+     "grense": "Sammenhengen er ikke sikker. Kundene kan bli fornøyde fordi prisen er for lav, og da tjener bedriften ikke mer.",
+     "eksamen": "«Opplæring er antatt å gi raskere innsjekking, som igjen kan gi mer fornøyde gjester. Dette må testes.»",
+     "q": {
+      "s": "En kjede har målt i to år. Kundene er blitt mer fornøyde, men overskuddet har falt. Hva er beste tolkning?",
+      "o": [
+       {
+        "t": "Kjeden av årsaker må undersøkes, for eksempel kostnadene",
+        "h": "Fornøyde kunder gir ikke alltid mer overskudd."
+       },
+       {
+        "t": "Kundemålingen må være feil, for fornøyde kunder gir alltid overskudd",
+        "h": "Det er nettopp denne antakelsen som kan svikte."
+       },
+       {
+        "t": "Bedriften bør slutte å måle kundene",
+        "h": "Tallet er nyttig, men det er ikke nok alene."
+       }
+      ]
+     }
+    }
+   },
+   "p07": {
+    "tittel": "Når måltallet lurer deg",
+    "fag": "",
+    "kap": "Del 3: Mål og måling",
+    "niva": 0,
+    "nr": 106,
+    "q": [
+     {
+      "s": "Hva er faren med ett enkelt måltall?",
+      "o": [
+       {
+        "t": "Det som ikke måles, kan bli glemt",
+        "h": "Folk bruker tida på det som teller."
+       },
+       {
+        "t": "Tallet blir alltid regnet feil",
+        "h": "Tallet kan være riktig og likevel gi et skjevt bilde."
+       },
+       {
+        "t": "Loven krever minst fire måltall i hver avdeling",
+        "h": "Det finnes ingen slik regel."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor bør en butikksjef ikke måles på renta i Norges Bank?",
+      "o": [
+       {
+        "t": "Hun kan ikke påvirke den",
+        "h": "Da blir målingen flaks eller uflaks."
+       },
+       {
+        "t": "Renta er for vanskelig å finne tall på",
+        "h": "Renta er offentlig."
+       },
+       {
+        "t": "Renta har aldri betydning for en butikk",
+        "h": "Den kan påvirke salget, men sjefen styrer den ikke."
+       }
+      ]
+     },
+     {
+      "s": "Et lager måles på antall pakker per time. Antall feilsendinger øker. Hva er beste endring?",
+      "o": [
+       {
+        "t": "Måle feil sammen med farten",
+        "h": "Da lønner det seg ikke å slurve."
+       },
+       {
+        "t": "Doble bonusen for antall pakker",
+        "h": "Da blir presset på fart enda større."
+       },
+       {
+        "t": "Slutte å måle, og håpe at feilene går over av seg selv",
+        "h": "Da mister dere oversikten over begge deler."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "Et måltall kan bli bedre selv om kundene får det verre.",
+      "sant": true,
+      "h": "Det skjer når tallet bare viser en del av jobben."
+     },
+     {
+      "s": "Høy bonus gjør alltid at jobben blir bedre.",
+      "sant": false,
+      "h": "Folk kan jobbe for bonusen i stedet for målet."
+     }
+    ],
+    "hull": [
+     {
+      "s": "Måler du bare antall, kan ___ bli dårligere.",
+      "r": "kvaliteten",
+      "f": [
+       "farten",
+       "husleien"
+      ]
+     },
+     {
+      "s": "Et godt måltall er noe de ansatte kan ___.",
+      "r": "påvirke",
+      "f": [
+       "glemme",
+       "gjette"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Du får klistremerke for hver tegning. Da lager du mange raske streker, ikke én fin tegning.",
+     "a10": "Blir dere bare målt på antall leste sider, velger noen den letteste boka. Da går tallet opp, men dere lærer ikke mer."
+    },
+    "m": "Folk jobber for det som blir målt",
+    "krok": "Hva skjer hvis en lege bare blir målt på antall pasienter?",
+    "hva": "Folk tilpasser seg det som måles. Er måltallet skjevt, kan tallet bli bedre mens arbeidet blir dårligere.",
+    "eks": "Et kundesenter belønner korte samtaler. De ansatte legger på fort. Samtaletida faller, men kundene må ringe to ganger. Tallet ser bra ut. Kundene er sinte.",
+    "hvorfor": "Et tall viser bare en del av jobben. Den delen som ikke måles, blir lett glemt.",
+    "knagg": "Måler du bare fart, får du fart. Ikke nødvendigvis i riktig retning.",
+    "kjede": [
+     "Ledelsen velger et tall",
+     "Folk får belønning for tallet",
+     "De gjør det som gir et bedre tall",
+     "Resten av jobben kan bli glemt"
+    ],
+    "forklar": {
+     "s": "Gi et eksempel på et måltall som kan gi feil oppførsel, og foreslå noe bedre.",
+     "punkter": [
+      "Et konkret måltall",
+      "Hva folk kan begynne å gjøre",
+      "Et ekstra eller bedre måltall"
+     ]
+    },
+    "dypt": {
+     "ord": "Insentiv er noe som får folk til å velge en handling, som bonus eller ros. Styrbarhet betyr at folk blir målt på det de faktisk kan påvirke.",
+     "modell": "Spør: Hva vil folk gjøre hvis bare dette tallet teller?",
+     "tegn": [
+      "Mål både mengde og kvalitet.",
+      "Bland tall som viser resultat med tall som varsler tidlig.",
+      "Snakk om tallene, ikke bare belønn dem."
+     ],
+     "grense": "Ingen måltall er perfekte. Mange tall er heller ikke løsningen, for da vet ingen hva som er viktigst.",
+     "eksamen": "«Målet belønner fart, men ikke kvalitet. Derfor bør bedriften også måle hvor mange som må ringe på nytt.»",
+     "q": {
+      "s": "Selgere får bonus av salget, uansett hvilken rabatt de gir. Hva er mest sannsynlig?",
+      "o": [
+       {
+        "t": "Mye salg, men lavt dekningsbidrag",
+        "h": "Rabatt gir bonus til selgeren, men bedriften sitter igjen med lite."
+       },
+       {
+        "t": "Lite salg, men høye priser",
+        "h": "Selgeren har ingen grunn til å holde prisen oppe."
+       },
+       {
+        "t": "Høyt salg og høyere dekningsbidrag per vare",
+        "h": "Rabattene trekker dekningsbidraget per vare ned."
+       }
+      ]
+     }
+    }
+   },
+   "p08": {
+    "tittel": "Mål, prognose og budsjett",
+    "fag": "",
+    "kap": "Del 4: Budsjett",
+    "niva": 0,
+    "nr": 107,
+    "q": [
+     {
+      "s": "Hva er en prognose?",
+      "o": [
+       {
+        "t": "Det du tror kommer til å skje",
+        "h": "Den skal være så ærlig som mulig."
+       },
+       {
+        "t": "Det du håper på, og får bonus for",
+        "h": "Det er et mål."
+       },
+       {
+        "t": "Pengene avdelingen har lov til å bruke",
+        "h": "Det er en tildeling."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor kan bonus for å slå budsjettet gi dårlige gjetninger?",
+      "o": [
+       {
+        "t": "Det lønner seg å foreslå et lavt tall",
+        "h": "Da er budsjettet lettere å slå."
+       },
+       {
+        "t": "Folk slutter å kunne regne når de får bonus",
+        "h": "De kan regne. Det er bonusen som gir dem grunn til å gjette lavt."
+       },
+       {
+        "t": "Bonusen må betales før salget er ferdig",
+        "h": "Tidspunktet er ikke problemet her."
+       }
+      ]
+     },
+     {
+      "s": "Målet er 100 solgte sykler. Prognosen i mai sier 85. Hva bør ledelsen gjøre?",
+      "o": [
+       {
+        "t": "Beholde prognosen og finne tiltak",
+        "h": "Forskjellen på 15 er nyttig informasjon."
+       },
+       {
+        "t": "Be om at prognosen blir skrevet om til 100",
+        "h": "Da skjuler dere problemet."
+       },
+       {
+        "t": "Straffe den som laget prognosen, så den blir høyere",
+        "h": "Da får dere pene tall, ikke ærlige tall."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "En prognose kan ligge under målet.",
+      "sant": true,
+      "h": "Da vet dere at noe må gjøres."
+     },
+     {
+      "s": "En god prognose er alltid lik målet.",
+      "sant": false,
+      "h": "Prognosen skal si hva dere tror, ikke hva dere ønsker."
+     }
+    ],
+    "hull": [
+     {
+      "s": "Det du tror vil skje, heter en ___.",
+      "r": "prognose",
+      "f": [
+       "tildeling",
+       "bonus"
+      ]
+     },
+     {
+      "s": "Det du ønsker skal skje, heter et ___.",
+      "r": "mål",
+      "f": [
+       "regnskap",
+       "avvik"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Du vil hoppe to meter. Du tror du klarer én. Begge tallene er fine, men de betyr ikke det samme.",
+     "a10": "Du vil ha 5 på prøven. Du tror du får 4 slik det går nå. Forskjellen viser at du må gjøre noe mer."
+    },
+    "m": "Det du vil, det du tror, det du får bruke",
+    "krok": "Hvorfor bør ikke ett tall være både ønske og gjetning?",
+    "hva": "Et mål er det du vil skal skje. En prognose er det du tror vil skje. En tildeling er hvor mye du får bruke. I et vanlig budsjett blir alt dette ofte ett tall.",
+    "eks": "Salgssjefen tror på 10 millioner. Får hun bonus for å slå budsjettet, kan hun si 8 millioner. Da er tallet lett å slå, men ledelsen har fått en dårlig gjetning.",
+    "hvorfor": "Et mål skal gi noe å strekke seg etter. En prognose skal være ærlig. Blandes de, kan folk tjene på å gjette feil.",
+    "knagg": "Målet er toppen. Prognosen er værmeldingen. Ingen får bonus for å melde sol.",
+    "kjede": [
+     "Sett et mål",
+     "Lag en ærlig prognose",
+     "Se på forskjellen",
+     "Velg tiltak",
+     "Lag en ny prognose"
+    ],
+    "forklar": {
+     "s": "Forklar forskjellen på mål, prognose og tildeling, og hvorfor de bør skilles.",
+     "punkter": [
+      "Mål er ønsket",
+      "Prognose er forventet",
+      "Tildeling er hva man får bruke",
+      "Ett felles tall kan gi uærlige gjetninger"
+     ]
+    },
+    "dypt": {
+     "ord": "Rullerende prognose betyr at dere ofte lager en ny gjetning og alltid ser like langt fram. Budsjettslakk er luft som noen legger inn for å gjøre tallet lett å nå. Beyond Budgeting er en retning som vil skille de tre oppgavene.",
+     "modell": "Gap = mål − prognose",
+     "tegn": [
+      "Målet kan være høyt.",
+      "Prognosen skal være nøktern og oppdateres når noe endrer seg.",
+      "Penger kan deles ut underveis, ikke bare én gang i året."
+     ],
+     "grense": "Mange bedrifter bruker fortsatt årsbudsjett. Det er kjent og gir oversikt. Svakheten er at det fort kan bli gammelt når verden endrer seg.",
+     "eksamen": "«Budsjettet skal her være mål, prognose og tildeling på én gang. Disse oppgavene kan komme i konflikt.»",
+     "q": {
+      "s": "En avdeling får et fast årsbudsjett. I desember er det 200 000 kr igjen, og ubrukte penger går tapt. Hva er mest sannsynlig?",
+      "o": [
+       {
+        "t": "De bruker pengene selv om behovet er lite",
+        "h": "Ubrukte penger går tapt og kan gi mindre neste år."
+       },
+       {
+        "t": "De sparer pengene til januar",
+        "h": "Det får de ikke lov til her."
+       },
+       {
+        "t": "De gir beskjed om at de trenger mindre neste år",
+        "h": "Det kan skje, men de har lite å tjene på det."
+       }
+      ]
+     }
+    }
+   },
+   "p09": {
+    "tittel": "Tre budsjetter som henger sammen",
+    "fag": "",
+    "kap": "Del 4: Budsjett",
+    "niva": 0,
+    "nr": 108,
+    "q": [
+     {
+      "s": "Hvilket budsjett viser om dere kan betale lønna i mars?",
+      "o": [
+       {
+        "t": "Likviditetsbudsjettet",
+        "h": "Det viser penger på kontoen måned for måned."
+       },
+       {
+        "t": "Resultatbudsjettet",
+        "h": "Det viser inntekter og kostnader, ikke når pengene flytter seg."
+       },
+       {
+        "t": "Balansebudsjettet",
+        "h": "Det viser én dag, ikke hele måneden."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor kan overskudd og penger på konto være ulike?",
+      "o": [
+       {
+        "t": "Kunder kan betale senere enn de kjøper",
+        "h": "Salget telles ved levering, betalingen kommer senere."
+       },
+       {
+        "t": "Banken trekker fra overskuddet før det føres",
+        "h": "Banken endrer ikke overskuddet på den måten."
+       },
+       {
+        "t": "Overskudd er bare et anslag, også etter at året er ferdig",
+        "h": "Det er ikke derfor tallene er ulike."
+       }
+      ]
+     },
+     {
+      "s": "Dere kjøper en maskin for 300 000 kr og betaler straks. Den avskrives likt over 3 år. Hva skjer det første året?",
+      "o": [
+       {
+        "t": "Konto ned 300 000 kr, kostnad 100 000 kr",
+        "h": "Betalingen skjer nå, men kostnaden deles på tre år."
+       },
+       {
+        "t": "Konto ned 100 000 kr, kostnad 300 000 kr",
+        "h": "Det er byttet om."
+       },
+       {
+        "t": "Konto ned 300 000 kr, kostnad 300 000 kr",
+        "h": "Maskinen skal brukes i tre år, så kostnaden deles."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "Et salg kan være med i resultatet før pengene har kommet.",
+      "sant": true,
+      "h": "Salget telles når varen er levert."
+     },
+     {
+      "s": "Et nytt lån øker overskuddet.",
+      "sant": false,
+      "h": "Lånet gir penger på kontoen, men også like mye gjeld."
+     }
+    ],
+    "hull": [
+     {
+      "s": "Det kunden skylder deg, står i ___.",
+      "r": "balansen",
+      "f": [
+       "likviditetsbudsjettet",
+       "lønnen"
+      ]
+     },
+     {
+      "s": "Avskrivning er med i resultatet, men ikke i ___.",
+      "r": "likviditetsbudsjettet",
+      "f": [
+       "balansen",
+       "regnskapet"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Du solgte en tegning til bestemor. Hun betaler i morgen. Du har solgt, men sparebøssa er tom. Bestemor skylder deg penger.",
+     "a10": "Du klipper plenen for 200 kr. Du får pengene neste uke. Du har tjent 200 kr, har 0 kr nå, og naboen skylder deg 200 kr."
+    },
+    "m": "Ett salg setter spor tre steder",
+    "krok": "Hvor havner et salg som kunden ikke har betalt ennå?",
+    "hva": "Resultatbudsjettet viser om dere tjener penger. Likviditetsbudsjettet viser om dere har penger på kontoen. Balansebudsjettet viser hva dere eier og skylder til slutt. Samme hendelse kan vises i alle tre.",
+    "eks": "Du selger for 100 000 kr i desember. Kunden betaler i januar. Salget er med i resultatet nå. Kontoen får 0 kr i år. Balansen viser at kunden skylder deg 100 000 kr. Vi ser bort fra moms.",
+    "hvorfor": "Salg, betaling og det du eier er tre ulike spørsmål. Derfor trengs tre oversikter.",
+    "knagg": "Tjener vi? Kan vi betale? Hva står vi igjen med?",
+    "kjede": [
+     "Start med salget",
+     "Lag resultatbudsjettet",
+     "Finn når pengene kommer og går",
+     "Lag likviditetsbudsjettet",
+     "Samle alt i balansen"
+    ],
+    "forklar": {
+     "s": "Forklar hvordan ett salg på kreditt vises i de tre budsjettene.",
+     "punkter": [
+      "Inntekt i resultatet",
+      "Ingen innbetaling før kunden betaler",
+      "Kundefordring i balansen"
+     ]
+    },
+    "dypt": {
+     "ord": "Kundefordring er penger kundene skylder dere. Leverandørgjeld er penger dere skylder andre for varer.",
+     "modell": "Overskudd etter skatt og utbytte → egenkapital. Likviditet ut → bankinnskudd.",
+     "tegn": [
+      "Resultatbudsjettet gir endringen i egenkapitalen.",
+      "Likviditetsbudsjettet gir banken i balansen.",
+      "Går ikke balansen opp, er det en feil et sted."
+     ],
+     "grense": "Merverdiavgift er ikke en inntekt for bedriften, men den går gjennom kontoen. Derfor er den med i likviditeten og ikke i resultatet.",
+     "eksamen": "«Resultatet øker egenkapitalen, og likviditetsbudsjettet gir bankinnskuddet. Derfor må balansen gå opp.»",
+     "q": {
+      "s": "Overskuddet er 50 000 kr, etter 30 000 kr i avskrivning. Kundene skylder 20 000 kr mer enn før. Alt annet er likt. Hvor mye øker kontoen?",
+      "o": [
+       {
+        "t": "60 000 kr",
+        "h": "50 000 + 30 000 − 20 000."
+       },
+       {
+        "t": "40 000 kr",
+        "h": "Begge fortegnene er byttet om. Avskrivningen legges til, og det kundene skylder, trekkes fra."
+       },
+       {
+        "t": "100 000 kr",
+        "h": "Det kundene skylder, har ikke kommet inn. Trekk det fra."
+       }
+      ]
+     }
+    }
+   },
+   "p10": {
+    "tittel": "Avvik og fleksibelt budsjett",
+    "fag": "",
+    "kap": "Del 4: Budsjett",
+    "niva": 0,
+    "nr": 109,
+    "q": [
+     {
+      "s": "Hva er et fleksibelt budsjett?",
+      "o": [
+       {
+        "t": "Et budsjett regnet om til det faktiske antallet",
+        "h": "Da sammenligner du likt med likt."
+       },
+       {
+        "t": "Et budsjett som alle kan endre når de vil",
+        "h": "Det følger en fast regel: bare antallet endres."
+       },
+       {
+        "t": "Et budsjett uten faste kostnader",
+        "h": "De faste kostnadene er med, men holdes like."
+       }
+      ]
+     },
+     {
+      "s": "Hvorfor deler man avviket i pris og mengde?",
+      "o": [
+       {
+        "t": "Årsakene og tiltakene er ulike",
+        "h": "Dyre råvarer og sløsing må løses på hver sin måte."
+       },
+       {
+        "t": "Summen blir lavere når avviket deles i to",
+        "h": "Summen er den samme."
+       },
+       {
+        "t": "Regnskapet må ha to avvik for å bli godkjent",
+        "h": "Dette er til styring, ikke et krav for å få regnskapet godkjent."
+       }
+      ]
+     },
+     {
+      "s": "Planen var 2 kg til 30 kr per kilo for hver vare. Dere laget 100 varer og brukte 210 kg til 28 kr. Hva burde råvarene kostet for 100 varer?",
+      "o": [
+       {
+        "t": "6 000 kr",
+        "h": "100 × 2 × 30 = 6 000."
+       },
+       {
+        "t": "5 880 kr",
+        "h": "Det er det dere faktisk betalte: 210 × 28."
+       },
+       {
+        "t": "6 300 kr",
+        "h": "Det er 210 × 30. Da bruker du faktisk mengde, ikke planlagt."
+       }
+      ]
+     }
+    ],
+    "lett": [
+     {
+      "s": "Et avvik kan være bra.",
+      "sant": true,
+      "h": "Det er bra når kostnaden ble lavere enn den burde vært."
+     },
+     {
+      "s": "Alle kostnader i et fleksibelt budsjett endres med antallet.",
+      "sant": false,
+      "h": "Faste kostnader holdes like."
+     }
+    ],
+    "hull": [
+     {
+      "s": "Et fleksibelt budsjett bruker det ___ antallet.",
+      "r": "faktiske",
+      "f": [
+       "planlagte",
+       "høyeste"
+      ]
+     },
+     {
+      "s": "Betalte dere mer per kilo enn planlagt, har dere et ___.",
+      "r": "prisavvik",
+      "f": [
+       "mengdeavvik",
+       "nullpunkt"
+      ]
+     }
+    ],
+    "alder": {
+     "a5": "Du skulle dekke til to, men det kom fire. Da er det riktig at du brukte flere tallerkener.",
+     "a10": "Du planla 10 kilometer på sykkel, men syklet 15. Da er det rett at du brukte lengre tid. Det som teller, er tida per kilometer."
+    },
+    "m": "Sammenlign med det dere faktisk laget",
+    "krok": "Er det dårlig at kostnadene ble høyere enn planlagt?",
+    "hva": "Har dere laget mer enn planlagt, skal kostnadene være høyere. Et fleksibelt budsjett regner ut hva kostnadene burde vært for det antallet dere faktisk laget. Da blir sammenligningen rettferdig.",
+    "eks": "Planen var 100 kaker til 20 kr. Det er 2 000 kr. Dere laget 120 og brukte 2 340 kr. Kostnaden burde vært 120 × 20 = 2 400 kr. Dere brukte altså 60 kr mindre enn dere burde.",
+    "hvorfor": "Sammenligner du med den gamle planen, ser flere kaker ut som sløsing. Det er de ikke.",
+    "knagg": "Flere gjester gir større matregning. Spør hva maten kostet per gjest.",
+    "kjede": [
+     "Finn hvor mange dere laget",
+     "Regn ut hva det burde kostet",
+     "Sammenlign med det dere brukte",
+     "Del avviket i pris og mengde",
+     "Finn årsaken"
+    ],
+    "forklar": {
+     "s": "Forklar hvorfor man bruker et fleksibelt budsjett når antallet ble et annet enn planlagt.",
+     "punkter": [
+      "Variable kostnader skal følge antallet",
+      "Faste kostnader holdes like",
+      "Da viser avviket hvor godt dere brukte pengene"
+     ]
+    },
+    "dypt": {
+     "ord": "Standardkostnad er det en vare burde koste. Et gunstig avvik gir bedre resultat enn planlagt. Et ugunstig avvik gir dårligere.",
+     "modell": "Prisavvik = (planlagt pris − faktisk pris) × faktisk mengde",
+     "tegn": [
+      "Mengdeavvik = (planlagt mengde for faktisk antall − faktisk mengde) × planlagt pris.",
+      "Pluss er gunstig, minus er ugunstig.",
+      "Prisavvik + mengdeavvik = hele avviket for råvaren."
+     ],
+     "grense": "Et gunstig avvik kan skjule et problem. Billige råvarer kan gi mer svinn. Se derfor på pris og mengde sammen.",
+     "eksamen": "«Avviket er gunstig på pris, men ugunstig på mengde. Billigere råvarer kan ha gitt mer svinn.»",
+     "q": {
+      "s": "Planen er 2 kg til 30 kr per vare. Dere laget 100 varer og brukte 210 kg til 28 kr. Hva er avvikene?",
+      "o": [
+       {
+        "t": "Pris +420 kr, mengde −300 kr",
+        "h": "(30 − 28) × 210 = 420, og (200 − 210) × 30 = −300."
+       },
+       {
+        "t": "Pris −420 kr, mengde +300 kr",
+        "h": "Fortegnene er byttet om. Lavere pris er gunstig."
+       },
+       {
+        "t": "Pris +400 kr, mengde −280 kr",
+        "h": "Her er feil mengde og pris ganget inn. Prisavvik bruker faktisk mengde, mengdeavvik bruker planlagt pris."
+       }
+      ]
+     }
+    }
+   }
+  },
+  "oppg": {
+   "e-p1": {
+    "fag": "",
+    "nr": 1,
+    "min": 12,
+    "tittel": "Oppvarming: Pizzabilen",
+    "s": "Dette er en kort oppgave å starte med.\n\nIda selger pizza fra en bil. En pizza koster 120 kr. Deig, ost og eske koster 50 kr per pizza. Leien av bilen er 7 000 kr i uka.\n\na) Hvilken kostnad er fast, og hvilken er variabel?\nb) Hva er dekningsbidraget per pizza? Hvor mange må hun selge i uka for å gå i null?\nc) En uke selger hun 130 pizzaer. Hva blir overskuddet?\nd) En skole vil kjøpe 40 pizzaer til 80 kr per stykk. Ida har ledig tid, og leien er den samme. Bør hun si ja?",
+    "punkter": [
+     "Leien er fast, og råvarer og eske er variable",
+     "Dekningsbidraget er 70 kr",
+     "Nullpunktet er 100 pizzaer",
+     "Overskuddet er 2 100 kr",
+     "Ja, ordren gir 1 200 kr ekstra, for leien er lik uansett"
+    ],
+    "losning": "a) Leien er fast. Den er 7 000 kr uansett salg. Deig, ost og eske er variable. De øker for hver pizza.\nb) 120 − 50 = 70 kr. 7 000 / 70 = 100 pizzaer.\nc) 130 × 70 = 9 100 kr. 9 100 − 7 000 = 2 100 kr.\nd) 80 − 50 = 30 kr per pizza. 40 × 30 = 1 200 kr ekstra. Leien teller ikke, for den er lik uansett. Hun bør si ja, så lenge vanlige kunder ikke begynner å kreve samme pris."
+   },
+   "e-p2": {
+    "fag": "",
+    "nr": 11,
+    "min": 40,
+    "tittel": "Kantina som brukte for mye",
+    "s": "En kantine lager lunsj. Budsjettet for mars var:\n\n1 000 lunsjer\n0,5 kg råvarer per lunsj til 60 kr per kg\nFaste kostnader: 20 000 kr\n\nSlik gikk det:\n1 200 lunsjer\n630 kg råvarer til 58 kr per kg\nFaste kostnader: 21 000 kr\n\nSjefen sier: «Vi brukte 7 540 kr for mye. Kokken får ikke bonus.»\n\na) Regn ut planlagt og faktisk kostnad i alt. Stemmer tallet til sjefen?\nb) Lag et fleksibelt budsjett for 1 200 lunsjer. Hva er avviket nå?\nc) Del avviket i pris på råvarer, mengde råvarer og faste kostnader.\nd) Hva kan være årsaken? Nevn minst én sammenheng mellom pris og mengde.\ne) Foreslå tre måltall til kantina, fra tre ulike sider i balansert målstyring.\nf) Hva kan gå galt hvis bonusen bare følger råvarekostnaden?",
+    "punkter": [
+     "Plan 50 000 kr og faktisk 57 540 kr, så differansen er 7 540 kr",
+     "Fleksibelt budsjett er 56 000 kr, og avviket er 1 540 kr ugunstig",
+     "Pris 1 260 kr gunstig, mengde 1 800 kr ugunstig, faste 1 000 kr ugunstig",
+     "En årsak som knytter lav pris til høyt forbruk, sagt med forbehold",
+     "Tre måltall fra tre ulike sider",
+     "Bonusen kan gi dårligere mat eller mindre porsjoner"
+    ],
+    "losning": "a) Plan: 1 000 × 0,5 × 60 = 30 000 kr i råvarer. Pluss 20 000 kr i faste kostnader gir 50 000 kr. Faktisk: 630 × 58 = 36 540 kr. Pluss 21 000 kr gir 57 540 kr. Forskjellen er 7 540 kr. Tallet stemmer, men sammenligningen er urettferdig. Kantina laget 200 flere lunsjer enn planlagt.\nb) 1 200 × 0,5 × 60 = 36 000 kr. Faste kostnader holdes på 20 000 kr. Det blir 56 000 kr. 56 000 − 57 540 = −1 540 kr. Avviket er ugunstig, men mye mindre enn sjefen sa.\nc) Pris: (60 − 58) × 630 = 1 260 kr gunstig. Mengde: 1 200 lunsjer burde brukt 600 kg. (600 − 630) × 60 = −1 800 kr, altså ugunstig. Faste kostnader: 20 000 − 21 000 = −1 000 kr. Sum: 1 260 − 1 800 − 1 000 = −1 540 kr.\nd) Råvarene var billigere, men kantina brukte mer. Kanskje var kvaliteten lavere, så mer måtte kastes. Det kan også være større porsjoner eller for mye mat til overs. Tallene viser ikke årsaken. Du må spørre og undersøke.\ne) Kunde: hvor fornøyde gjestene er. Interne prosesser: kg mat som kastes per dag. Læring og vekst: andel ansatte som har fått opplæring i å unngå svinn. Et måltall for penger kan være kostnad per lunsj.\nf) Kokken kan kjøpe dårligere mat eller gi mindre porsjoner. Da faller kostnaden, men gjestene kan bli borte. Mål derfor også kvalitet og hva gjestene mener."
+   }
+  }
+ }
+]

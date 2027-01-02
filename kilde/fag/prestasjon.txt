@@ -1,0 +1,249 @@
+# p01|Del 1: Hva er styring?|Mål, måle, rette opp
+M: Styring er å sette kurs og rette opp
+K: Hvordan vet en sjef om bedriften er på rett vei?
+H: Prestasjonsstyring er å sette et mål, måle hvor dere er, og rette opp når dere er på feil vei. Så begynner dere på nytt.
+E: Kafeen vil ha kortere kø. Målet er tre minutter. De måler, og svaret er fem minutter. Da setter de inn én ekstra person klokka 12. Neste uke måler de igjen.
+V: Uten mål vet ingen hva som er bra nok. Uten måling merker dere ikke feilen før det er for sent.
+N: Tenk på en tur: kart, se hvor du er, juster retningen.
+5: Du skal til lekeplassen. Du ser deg rundt. Går du feil vei, snur du.
+1: Du vil lese ferdig en bok på ti dager. Etter fem dager har du lest lite. Da leser du litt mer hver dag, eller du gir deg selv bedre tid.
+L+: Å måle hjelper bare hvis noen bruker svaret til noe. :: Måling uten handling endrer ingenting.
+L-: Når målet er satt, er styringen ferdig. :: Da gjenstår det å måle og rette opp.
+U: Først setter dere et ___.|mål|avvik|regnskap
+U: Forskjellen mellom plan og virkelighet heter et ___.|avvik|mål|budsjett
+J: Sett et mål > Mål hvor dere er > Finn forskjellen > Gjør noe med den
+Q: Hva er prestasjonsstyring? || Å sette mål, måle og rette opp underveis ~ Alle de tre delene må være med. || Å kontrollere at alle ansatte kommer tidsnok på jobb ~ Det er kontroll av én ting, ikke styring mot et mål. || Å skrive regnskap når året er over ~ Regnskapet viser det som har skjedd. Styring skjer underveis.
+Q: Hvorfor er det ikke nok å se på regnskapet? || Det viser problemer sent, og sier lite om årsaken ~ Når tallet kommer, har feilen alt skjedd. || Det er bare laget for skattemyndighetene, og ikke for ledere ~ Ledere bruker også regnskapet. Det er bare ikke nok alene. || Det inneholder ingen tall om penger ~ Regnskapet er nettopp tall om penger.
+Q: Salget ligger 10 % under målet i mars. Hva er beste første steg? || Finne ut hvorfor, og så velge tiltak ~ Samme avvik kan ha ulike årsaker. || Senke målet med 10 %, så avviket blir borte ~ Da forsvinner tallet, men ikke problemet. || Vente til året er over, for da er tallene sikre ~ Da er det for sent å rette opp.
+F: Forklar hva prestasjonsstyring er, med et eksempel fra hverdagen. || Et mål | Måling av hvor man er | Et tiltak når man er på feil vei
+O: Strategi er valget av hvor dere skal. Styring er det dere gjør for å komme dit. Et avvik er forskjellen mellom plan og virkelighet.
+D: Mål → handling → måling → avvik → tiltak → nytt mål
+T: Et godt mål sier hva, hvor mye og når. | Måling skjer underveis, ikke bare til slutt. | Avvik er informasjon, ikke bevis på at noen har gjort en dårlig jobb.
+G: Ikke alt som er viktig, kan måles lett. Ledere må også bruke samtaler og skjønn.
+X: «Styring er en sirkel: bedriften setter mål, måler, finner avvik og setter inn tiltak.»
+S: En butikk måler kundetilfredshet hver måned, men ingen ser på tallene. Hva mangler i styringen? || Tiltak som bygger på målingen ~ Sirkelen stopper etter målingen. || Flere spørsmål i undersøkelsen ~ Mer måling hjelper ikke når ingen bruker svarene. || Et regnskap som viser overskuddet ~ Det løser ikke at svarene blir liggende.
+
+# p02|Del 2: Kostnader|Faste og variable kostnader
+M: Noen kostnader følger salget, andre ikke
+K: Hva skjer med kostnadene hvis du selger dobbelt så mye?
+H: Variable kostnader øker når du lager eller selger mer. Faste kostnader er like, selv om du ikke selger noe. Prisen minus den variable kostnaden heter dekningsbidrag.
+E: En pølse selges for 40 kr. Pølse og brød koster 15 kr. Da er dekningsbidraget 25 kr. Leien av boden er 5 000 kr i uka. Du må selge 200 pølser for å dekke leien.
+V: Dekningsbidraget fra hvert salg skal først betale de faste kostnadene. Det som er igjen etter det, er overskudd.
+N: Hver pølse legger 25 kr i en krukke. Når krukka har betalt leien, begynner du å tjene.
+5: Du selger saft. Hvert glass trenger ett krus. Bordet trenger du bare ett av, uansett hvor mange glass du selger.
+1: Du selger armbånd for 30 kr. Perlene koster 10 kr per armbånd. Bordet på markedet koster 100 kr. Du tjener 20 kr per armbånd, så fem armbånd betaler bordet.
+L+: Husleie er vanligvis en fast kostnad. :: Den er like stor om du selger mye eller lite.
+L-: Faste kostnader kan aldri endre seg. :: De kan endres, for eksempel når du leier et større lokale.
+U: Pris minus variabel kostnad heter ___.|dekningsbidrag|overskudd|husleie
+U: Kostnader som øker med salget, heter ___ kostnader.|variable|faste|gamle
+J: Finn prisen > Trekk fra variabel kostnad > Da har du dekningsbidraget per vare > Del faste kostnader på det > Da vet du hvor mange du må selge
+Q: Hvilken kostnad er variabel for et bakeri? || Mel ~ Flere brød krever mer mel. || Husleien for lokalet ~ Den er lik hver måned, uansett antall brød. || Forsikringen på bygget ~ Den følger ikke hvor mye du baker.
+Q: Hvorfor faller kostnaden per brød når bakeriet baker flere? || Husleien deles på flere brød ~ De faste kostnadene er like store, men hvert brød bærer en mindre del. || Melet i hvert brød blir gratis når du kjøper mye ~ Melet koster fortsatt penger. || Alle kostnader forsvinner når salget øker ~ De variable kostnadene øker faktisk i sum.
+Q: Prisen er 100 kr, variabel kostnad er 60 kr, og faste kostnader er 80 000 kr. Hvor mange må selges for å gå i null? || 2 000 ~ 80 000 / 40 = 2 000. || 800 ~ Da har du delt på prisen. Del på dekningsbidraget, som er 40 kr. || 1 333 ~ Da har du delt på den variable kostnaden.
+F: Forklar forskjellen på faste og variable kostnader, og hva dekningsbidraget brukes til. || Variable kostnader følger antallet | Faste kostnader er like innenfor en viss grense | Dekningsbidraget dekker de faste kostnadene, resten er overskudd
+O: Nullpunkt er salget der du verken tjener eller taper. Sikkerhetsmargin er hvor mye salget kan falle før du taper penger.
+D: Nullpunkt i antall = faste kostnader / dekningsbidrag per enhet
+T: Dekningsbidrag per enhet = pris − variabel kostnad per enhet. | Overskudd = antall × dekningsbidrag per enhet − faste kostnader. | Dekningsgrad = dekningsbidrag / pris.
+G: Ofte er kostnader bare faste opp til et visst antall. Selger du mye mer, kan du trenge et nytt lokale. Da hopper kostnaden opp.
+X: «Dekningsbidraget skal først dekke de faste kostnadene. Det som er igjen, er overskudd.»
+S: Prisen er 200 kr, variabel kostnad er 120 kr, og faste kostnader er 400 000 kr. Hvor mange må selges for å tjene 80 000 kr? || 6 000 ~ (400 000 + 80 000) / 80 = 6 000. || 5 000 ~ Da går du akkurat i null. Overskuddet må legges til. || 2 400 ~ Da har du delt på prisen, ikke på dekningsbidraget.
+
+# p03|Del 2: Kostnader|Kostnader som teller i et valg
+M: Se bare på det som blir annerledes
+K: Kan det lønne seg å selge billigere enn det varen koster i snitt?
+H: I et valg teller bare det som blir annerledes. En kostnad du har uansett, skal ikke være med. Det samme gjelder penger som alt er brukt.
+E: Et trykkeri har ledig tid. En kunde vil kjøpe 1 000 plakater for 30 kr per stykk. Papir og blekk koster 20 kr. Husleien betales uansett. Da gir ordren 10 000 kr ekstra.
+V: Husleien er lik om trykkeriet sier ja eller nei. Derfor kan den ikke avgjøre valget.
+N: Spør: «Hva blir annerledes hvis jeg sier ja?»
+5: Du har alt kjøpt en billett til sirkus. Nå er du syk. Pengene er brukt uansett. Spørsmålet er bare hva som er best nå.
+1: Du betaler 300 kr i måneden for trening. Skal du trene i dag? De 300 kronene er betalt uansett. Det som teller, er tida og hvordan du har det etterpå.
+L+: Penger som alt er brukt, skal ikke påvirke valget. :: Du får dem ikke tilbake uansett hva du velger.
+L-: Husleien må alltid være med når du vurderer én ekstra ordre. :: Er husleien lik uansett, teller den ikke.
+U: Bare kostnader som blir ___ av valget, teller.|annerledes|billigere|eldre
+U: Er maskinene fulle, må du også ta med det du ___ på å si nei til annet salg.|taper|tjener|skylder
+J: En ny ordre kommer > Finn hva du får inn ekstra > Finn hva du må betale ekstra > Finn hva du må gi slipp på > Si ja hvis det er noe igjen
+Q: Hvilken kostnad teller når du vurderer én ekstra ordre og har ledig tid? || Materialene til ordren ~ De kjøpes bare hvis du sier ja. || Husleien for måneden ~ Den er lik uansett hva du svarer. || Maskinen du kjøpte i fjor ~ De pengene er brukt.
+Q: Hvorfor blir svaret ofte annerledes når det ikke er ledig tid? || Da må du si nei til noe annet du tjener på ~ Det tapte dekningsbidraget er en kostnad ved ordren. || Da slutter husleien å være en fast kostnad for bedriften ~ Husleien er fortsatt fast. || Da blir materialene gratis for den nye kunden ~ Materialene koster det samme.
+Q: Variabel kostnad er 50 kr per vare. Maskinene er fulle. Ordren tar plassen til vanlig salg med 30 kr i dekningsbidrag per vare. Hva er laveste pris du bør godta? || 80 kr ~ 50 kr i kostnad pluss 30 kr du gir slipp på. || 50 kr ~ Det holder bare når du har ledig tid. || 30 kr ~ Da dekker du ikke engang den variable kostnaden.
+F: Når kan det lønne seg å ta en ordre til lav pris? Når bør du si nei? || Ledig tid, og prisen er høyere enn de ekstra kostnadene | Faste kostnader som er like uansett, teller ikke | Si nei når du må gi slipp på noe som gir mer
+O: Særkostnad er en kostnad som oppstår på grunn av valget. Alternativkostnad er det du gir slipp på. Sunk cost er penger som er brukt og ikke kan hentes tilbake.
+D: Gevinst = ekstra inntekt − ekstra kostnad − det du gir slipp på
+T: Ledig tid: laveste pris er de ekstra kostnadene. | Fullt: legg til dekningsbidraget du taper. | Faste kostnader teller bare hvis de øker på grunn av valget.
+G: Regnestykket gjelder én ordre. Får andre kunder vite om den lave prisen, kan de kreve det samme. På lang sikt må prisene dekke alle kostnader.
+X: «Husleien er irrelevant her, fordi den er like stor enten vi tar ordren eller ikke.»
+S: Kunden tilbyr 90 kr per vare for 500 varer. Variabel kostnad er 70 kr. Ordren krever et nytt verktøy til 6 000 kr. Det er ledig tid. Hva tjener du ekstra? || 4 000 kr ~ 500 × 20 = 10 000, minus 6 000. || 10 000 kr ~ Du glemte verktøyet. Det kjøpes bare hvis du sier ja. || 39 000 kr ~ Du glemte de variable kostnadene på 70 kr per vare.
+
+# p04|Del 2: Kostnader|ABC: hvem skaper kostnaden?
+M: Fordel felles kostnader etter bruk
+K: Hvem bør betale for lageret når to varer bruker det ulikt?
+H: Noen kostnader deles av flere varer, som lager og kundeservice. ABC betyr aktivitetsbasert kalkyle. Du finner hva folk gjør, hva det koster, og lar hver vare betale for det den bruker.
+E: Lageret koster 100 000 kr og sender 1 000 pakker. Det er 100 kr per pakke. Stolene brukte 800 pakker og får 80 000 kr. Bordene brukte 200 pakker og får 20 000 kr.
+V: Deler du likt, ser noen varer billigere ut enn de er. Da kan du sette feil pris uten å vite det.
+N: Regningen på kafé: den som spiste mest, betaler mest.
+5: Tre barn deler fargeblyanter. Den som tegner mest, bruker opp mest. Da er det rett at den kjøper flest nye.
+1: To venner deler en taxi. Én går av etter to kilometer, den andre etter åtte. Det er mer rett å dele etter hvor langt dere kjørte enn å dele likt.
+L+: En vare som krever mange små pakker, kan være dyrere enn den ser ut. :: Hver pakke tar tid på lageret.
+L-: ABC gjør at de samlede kostnadene blir borte. :: Summen er den samme. Den blir bare delt på en annen måte.
+U: ABC fordeler kostnader etter hvilke ___ varene bruker.|aktiviteter|farger|eiere
+U: Det som får kostnaden til å øke, heter en ___.|kostnadsdriver|inntekt|kunde
+J: Finn aktivitetene > Finn hva hver aktivitet koster > Finn hva som driver kostnaden > Regn ut pris per gang > Gang med det varen bruker
+Q: Hva er en kostnadsdriver? || Det som får en aktivitet til å koste mer ~ For eksempel antall pakker på et lager. || Den ansatte som har ansvar for budsjettet ~ Det er en person, ikke årsaken til kostnaden. || Den dyreste varen i butikken ~ En dyr vare kan være lett å håndtere.
+Q: Hvorfor kan lik fordeling gi feil bilde? || Varene bruker fellestjenester ulikt ~ En vare med mange små ordrer krever mer arbeid. || Lik fordeling er forbudt i regnskapsloven ~ Det handler om god informasjon, ikke om forbud. || Da blir summen av kostnadene for høy ~ Summen er lik. Det er delingen som kan bli skjev.
+Q: Kundeservice koster 60 000 kr og svarer på 300 henvendelser. Vare A hadde 50 av dem. Hvor mye får A? || 10 000 kr ~ 60 000 / 300 = 200 kr, og 200 × 50 = 10 000. || 30 000 kr ~ Det er å dele likt på to varer. || 1 200 kr ~ Da delte du på 50 i stedet for å gange med antall henvendelser.
+F: Forklar ABC med et eksempel med to varer. || Finn aktiviteter og hva de koster | Finn en kostnadsdriver | Varen betaler for det den bruker
+O: Direkte kostnader hører tydelig til én vare, som treverk i et bord. Indirekte kostnader deles av flere, som lager og strøm.
+D: Sats = kostnad for aktiviteten / antall ganger driveren brukes
+T: Kostnad til varen = sats × varens bruk av driveren. | Velg en driver som virkelig henger sammen med kostnaden. | Summen til alle varene skal være lik kostnaden dere startet med.
+G: ABC krever mye data og tid. Metoden hjelper mest når felleskostnadene er store og varene er ulike.
+X: «Gammel fordeling skjulte at små ordrer krever mer arbeid. ABC viser dette.»
+S: Ordrekontoret koster 200 000 kr og tar imot 500 ordrer. Vare B selges i 1 000 stykk, fordelt på 100 ordrer. Hva blir ordrekostnaden per stykk av B? || 40 kr ~ 400 kr per ordre × 100 ordrer = 40 000 kr. Delt på 1 000 er det 40 kr. || 400 kr ~ Det er kostnaden per ordre, ikke per stykk. || 200 kr ~ Da har du gitt hele kontoret til vare B.
+
+# p05|Del 2: Kostnader|Flaskehalsen
+M: Det trangeste stedet bestemmer farten
+K: Hvilken vare bør du lage når maskinen ikke rekker alt?
+H: En flaskehals er det stedet som har minst kapasitet. Den bestemmer hvor mye dere får gjort. Da bør du lage det som tjener mest per time i flaskehalsen.
+E: Ovnen er full. En kake gir 60 kr og tar 30 minutter i ovnen. En bolleplate gir 40 kr og tar 10 minutter. På en time gir kaker 120 kr og boller 240 kr. Lag boller først.
+V: Tida i ovnen er det du har for lite av. Derfor må du spørre hva hver time gir, ikke hva hver vare gir.
+N: Flaska tømmes aldri fortere enn halsen slipper gjennom.
+5: Alle skal ned én sklie. Det hjelper ikke å løpe fort i trappa. Køen er ved sklia.
+1: Du har én time til gaming. Ett spill gir 10 poeng på fem minutter. Et annet gir 20 poeng på 20 minutter. Det første gir mest poeng på timen.
+L+: Blir flaskehalsen raskere, får dere gjort mer. :: Det er den som holder alt annet igjen.
+L-: Varen med høyest dekningsbidrag per stykk er alltid best. :: Den kan bruke så mye tid at den gir mindre per time.
+U: Det trangeste stedet heter en ___.|flaskehals|kostnadsdriver|reserve
+U: Velg varen med høyest dekningsbidrag per ___ i flaskehalsen.|time|stykk|kunde
+J: Finn flaskehalsen > Finn dekningsbidraget per vare > Del på tida i flaskehalsen > Lag det beste først, så langt kundene kjøper
+Q: Hva er en flaskehals? || Stedet som har minst kapasitet og stopper resten ~ Alt annet må vente på det. || Den dyreste maskinen i fabrikken ~ En dyr maskin kan ha god plass. || Den varen som færrest kunder vil ha ~ Det handler om etterspørsel, ikke om kapasitet.
+Q: Hvorfor hjelper det ikke å gjøre de andre maskinene raskere? || Alt må likevel gjennom det trangeste stedet ~ Da blir køen foran flaskehalsen bare lengre. || Raske maskiner lager alltid flere feil enn de som er trege ~ Det er ikke derfor. Farten bestemmes av flaskehalsen. || Da øker husleien like mye som salget ~ Husleien har ikke noe med dette å gjøre.
+Q: Vare A gir 90 kr og bruker 3 timer. Vare B gir 50 kr og bruker 1 time. Det er for få maskintimer. Hva lager du først? || B, for den gir 50 kr per time ~ A gir bare 90 / 3 = 30 kr per time. || A, for den gir 90 kr per stykk ~ Det er timene du mangler, ikke antall varer. || Like mye av begge ~ Da bruker du mange timer på varen som gir minst per time.
+F: Forklar hvorfor du bør se på dekningsbidrag per time når en maskin er full. || Tida på maskinen er det dere har for lite av | Del dekningsbidraget på tida | Varen med mest per time lages først
+O: Kapasitet er hvor mye dere kan få gjort på en viss tid. Knapp faktor er det dere har for lite av, som timer, plass eller råvarer.
+D: Dekningsbidrag per time = dekningsbidrag per vare / timer i flaskehalsen per vare
+T: Finn først hva som er knapt. | Ranger varene etter dekningsbidrag per time. | Lag så mye av den beste som kundene vil kjøpe. Bruk resten av tida på neste vare.
+G: Regelen gjelder når det bare er én knapp faktor. Er flere ting knappe på én gang, må du prøve kombinasjoner, for eksempel med Problemløser i Excel.
+X: «Maskintimer er den knappe faktoren. Derfor rangerer jeg varene etter dekningsbidrag per maskintime.»
+S: Dere har 100 timer. Vare A gir 200 kr per time, men kundene kjøper bare for 60 timer. Vare B gir 150 kr per time. Hva er mest mulig i dekningsbidrag? || 18 000 kr ~ 60 × 200 + 40 × 150 = 12 000 + 6 000. || 20 000 kr ~ Kundene vil ikke ha A for alle 100 timene. || 15 000 kr ~ Da lager du bare B, selv om A gir mer per time.
+
+# p06|Del 3: Mål og måling|Balansert målstyring
+M: Fire sider av bedriften, ikke bare penger
+K: Kan en bedrift tjene godt i dag og likevel være på vei mot trøbbel?
+H: Balansert målstyring ser på fire sider: penger, kunder, hvordan dere jobber, og hva dere lærer. Dere velger noen få mål på hver side.
+E: Et hotell lærer opp de ansatte. Da går innsjekkingen raskere. Gjestene blir mer fornøyde. Flere kommer tilbake, og hotellet tjener mer.
+V: Pengetall viser det som alt har skjedd. De andre sidene kan varsle tidligere. Misfornøyde gjester i dag kan gi mindre salg neste år.
+N: Et bord trenger fire bein. Ser du bare på ett, merker du ikke at et annet knekker.
+5: Mamma spør ikke bare om du vant kampen. Hun spør også om du hadde det gøy, om du øvde, og om dere var snille mot hverandre.
+1: Et fotballag ser på mål, men også på trening, søvn og samarbeid. Blir treningen dårlig, taper laget ofte senere.
+L+: Kundenes mening kan varsle problemer før regnskapet viser dem. :: Misfornøyde kunder kan slutte å handle.
+L-: Balansert målstyring betyr å måle så mye som mulig. :: Dere bør velge få mål som er viktige.
+U: De fire sidene er penger, kunder, arbeidsmåter og ___.|læring|husleie|skatt
+U: Målene bør komme fra bedriftens ___.|strategi|regnskap|bank
+J: Folk lærer noe nytt > Arbeidet går bedre > Kundene blir mer fornøyde > Bedriften tjener mer
+Q: Hva er de fire sidene i balansert målstyring? || Finans, kunde, interne prosesser, læring og vekst ~ Dette er de vanlige navnene. || Pris, produkt, plass og påvirkning ~ Det er fire verktøy i markedsføring. || Inntekt, kostnad, eiendeler og gjeld ~ Det er deler av regnskapet, altså bare pengesiden.
+Q: Hvorfor er det ikke nok å måle penger? || Pengetall viser resultatet etterpå, ikke årsaken ~ De andre målene kan varsle tidligere. || Pengetall er hemmelige, og derfor kan ledelsen ikke bruke dem ~ Ledelsen har tilgang til egne tall. || Penger er uten betydning for en bedrift ~ De er viktige, men forteller ikke alt.
+Q: Et treningssenter vil at flere medlemmer blir værende. Hvilket mål kan varsle tidligst at folk er på vei ut? || Hvor ofte medlemmene kommer og trener ~ Folk som slutter å møte opp, sier ofte opp senere. || Overskuddet for hele året ~ Det kommer lenge etter at medlemmene har sluttet. || Hvor mange som sa opp i fjor ~ Det forteller om dem som alt har gått.
+F: Forklar balansert målstyring, og hvordan de fire sidene kan henge sammen. || Finans, kunde, interne prosesser, læring og vekst | En kjede fra læring til penger | Noen få mål knyttet til strategien
+O: KPI er et nøkkeltall dere følger fast. Strategikart er en tegning som viser hvordan målene tenkes å påvirke hverandre. Modellen ble laget av Kaplan og Norton.
+D: Læring og vekst → interne prosesser → kunde → finans
+T: Hvert mål trenger et måltall, et nivå og en frist. | Pilene er antakelser som bør sjekkes. | Ha med tall som varsler tidlig, ikke bare tall som viser resultatet.
+G: Sammenhengen er ikke sikker. Kundene kan bli fornøyde fordi prisen er for lav, og da tjener bedriften ikke mer.
+X: «Opplæring er antatt å gi raskere innsjekking, som igjen kan gi mer fornøyde gjester. Dette må testes.»
+S: En kjede har målt i to år. Kundene er blitt mer fornøyde, men overskuddet har falt. Hva er beste tolkning? || Kjeden av årsaker må undersøkes, for eksempel kostnadene ~ Fornøyde kunder gir ikke alltid mer overskudd. || Kundemålingen må være feil, for fornøyde kunder gir alltid overskudd ~ Det er nettopp denne antakelsen som kan svikte. || Bedriften bør slutte å måle kundene ~ Tallet er nyttig, men det er ikke nok alene.
+
+# p07|Del 3: Mål og måling|Når måltallet lurer deg
+M: Folk jobber for det som blir målt
+K: Hva skjer hvis en lege bare blir målt på antall pasienter?
+H: Folk tilpasser seg det som måles. Er måltallet skjevt, kan tallet bli bedre mens arbeidet blir dårligere.
+E: Et kundesenter belønner korte samtaler. De ansatte legger på fort. Samtaletida faller, men kundene må ringe to ganger. Tallet ser bra ut. Kundene er sinte.
+V: Et tall viser bare en del av jobben. Den delen som ikke måles, blir lett glemt.
+N: Måler du bare fart, får du fart. Ikke nødvendigvis i riktig retning.
+5: Du får klistremerke for hver tegning. Da lager du mange raske streker, ikke én fin tegning.
+1: Blir dere bare målt på antall leste sider, velger noen den letteste boka. Da går tallet opp, men dere lærer ikke mer.
+L+: Et måltall kan bli bedre selv om kundene får det verre. :: Det skjer når tallet bare viser en del av jobben.
+L-: Høy bonus gjør alltid at jobben blir bedre. :: Folk kan jobbe for bonusen i stedet for målet.
+U: Måler du bare antall, kan ___ bli dårligere.|kvaliteten|farten|husleien
+U: Et godt måltall er noe de ansatte kan ___.|påvirke|glemme|gjette
+J: Ledelsen velger et tall > Folk får belønning for tallet > De gjør det som gir et bedre tall > Resten av jobben kan bli glemt
+Q: Hva er faren med ett enkelt måltall? || Det som ikke måles, kan bli glemt ~ Folk bruker tida på det som teller. || Tallet blir alltid regnet feil ~ Tallet kan være riktig og likevel gi et skjevt bilde. || Loven krever minst fire måltall i hver avdeling ~ Det finnes ingen slik regel.
+Q: Hvorfor bør en butikksjef ikke måles på renta i Norges Bank? || Hun kan ikke påvirke den ~ Da blir målingen flaks eller uflaks. || Renta er for vanskelig å finne tall på ~ Renta er offentlig. || Renta har aldri betydning for en butikk ~ Den kan påvirke salget, men sjefen styrer den ikke.
+Q: Et lager måles på antall pakker per time. Antall feilsendinger øker. Hva er beste endring? || Måle feil sammen med farten ~ Da lønner det seg ikke å slurve. || Doble bonusen for antall pakker ~ Da blir presset på fart enda større. || Slutte å måle, og håpe at feilene går over av seg selv ~ Da mister dere oversikten over begge deler.
+F: Gi et eksempel på et måltall som kan gi feil oppførsel, og foreslå noe bedre. || Et konkret måltall | Hva folk kan begynne å gjøre | Et ekstra eller bedre måltall
+O: Insentiv er noe som får folk til å velge en handling, som bonus eller ros. Styrbarhet betyr at folk blir målt på det de faktisk kan påvirke.
+D: Spør: Hva vil folk gjøre hvis bare dette tallet teller?
+T: Mål både mengde og kvalitet. | Bland tall som viser resultat med tall som varsler tidlig. | Snakk om tallene, ikke bare belønn dem.
+G: Ingen måltall er perfekte. Mange tall er heller ikke løsningen, for da vet ingen hva som er viktigst.
+X: «Målet belønner fart, men ikke kvalitet. Derfor bør bedriften også måle hvor mange som må ringe på nytt.»
+S: Selgere får bonus av salget, uansett hvilken rabatt de gir. Hva er mest sannsynlig? || Mye salg, men lavt dekningsbidrag ~ Rabatt gir bonus til selgeren, men bedriften sitter igjen med lite. || Lite salg, men høye priser ~ Selgeren har ingen grunn til å holde prisen oppe. || Høyt salg og høyere dekningsbidrag per vare ~ Rabattene trekker dekningsbidraget per vare ned.
+
+# p08|Del 4: Budsjett|Mål, prognose og budsjett
+M: Det du vil, det du tror, det du får bruke
+K: Hvorfor bør ikke ett tall være både ønske og gjetning?
+H: Et mål er det du vil skal skje. En prognose er det du tror vil skje. En tildeling er hvor mye du får bruke. I et vanlig budsjett blir alt dette ofte ett tall.
+E: Salgssjefen tror på 10 millioner. Får hun bonus for å slå budsjettet, kan hun si 8 millioner. Da er tallet lett å slå, men ledelsen har fått en dårlig gjetning.
+V: Et mål skal gi noe å strekke seg etter. En prognose skal være ærlig. Blandes de, kan folk tjene på å gjette feil.
+N: Målet er toppen. Prognosen er værmeldingen. Ingen får bonus for å melde sol.
+5: Du vil hoppe to meter. Du tror du klarer én. Begge tallene er fine, men de betyr ikke det samme.
+1: Du vil ha 5 på prøven. Du tror du får 4 slik det går nå. Forskjellen viser at du må gjøre noe mer.
+L+: En prognose kan ligge under målet. :: Da vet dere at noe må gjøres.
+L-: En god prognose er alltid lik målet. :: Prognosen skal si hva dere tror, ikke hva dere ønsker.
+U: Det du tror vil skje, heter en ___.|prognose|tildeling|bonus
+U: Det du ønsker skal skje, heter et ___.|mål|regnskap|avvik
+J: Sett et mål > Lag en ærlig prognose > Se på forskjellen > Velg tiltak > Lag en ny prognose
+Q: Hva er en prognose? || Det du tror kommer til å skje ~ Den skal være så ærlig som mulig. || Det du håper på, og får bonus for ~ Det er et mål. || Pengene avdelingen har lov til å bruke ~ Det er en tildeling.
+Q: Hvorfor kan bonus for å slå budsjettet gi dårlige gjetninger? || Det lønner seg å foreslå et lavt tall ~ Da er budsjettet lettere å slå. || Folk slutter å kunne regne når de får bonus ~ De kan regne. Det er bonusen som gir dem grunn til å gjette lavt. || Bonusen må betales før salget er ferdig ~ Tidspunktet er ikke problemet her.
+Q: Målet er 100 solgte sykler. Prognosen i mai sier 85. Hva bør ledelsen gjøre? || Beholde prognosen og finne tiltak ~ Forskjellen på 15 er nyttig informasjon. || Be om at prognosen blir skrevet om til 100 ~ Da skjuler dere problemet. || Straffe den som laget prognosen, så den blir høyere ~ Da får dere pene tall, ikke ærlige tall.
+F: Forklar forskjellen på mål, prognose og tildeling, og hvorfor de bør skilles. || Mål er ønsket | Prognose er forventet | Tildeling er hva man får bruke | Ett felles tall kan gi uærlige gjetninger
+O: Rullerende prognose betyr at dere ofte lager en ny gjetning og alltid ser like langt fram. Budsjettslakk er luft som noen legger inn for å gjøre tallet lett å nå. Beyond Budgeting er en retning som vil skille de tre oppgavene.
+D: Gap = mål − prognose
+T: Målet kan være høyt. | Prognosen skal være nøktern og oppdateres når noe endrer seg. | Penger kan deles ut underveis, ikke bare én gang i året.
+G: Mange bedrifter bruker fortsatt årsbudsjett. Det er kjent og gir oversikt. Svakheten er at det fort kan bli gammelt når verden endrer seg.
+X: «Budsjettet skal her være mål, prognose og tildeling på én gang. Disse oppgavene kan komme i konflikt.»
+S: En avdeling får et fast årsbudsjett. I desember er det 200 000 kr igjen, og ubrukte penger går tapt. Hva er mest sannsynlig? || De bruker pengene selv om behovet er lite ~ Ubrukte penger går tapt og kan gi mindre neste år. || De sparer pengene til januar ~ Det får de ikke lov til her. || De gir beskjed om at de trenger mindre neste år ~ Det kan skje, men de har lite å tjene på det.
+
+# p09|Del 4: Budsjett|Tre budsjetter som henger sammen
+M: Ett salg setter spor tre steder
+K: Hvor havner et salg som kunden ikke har betalt ennå?
+H: Resultatbudsjettet viser om dere tjener penger. Likviditetsbudsjettet viser om dere har penger på kontoen. Balansebudsjettet viser hva dere eier og skylder til slutt. Samme hendelse kan vises i alle tre.
+E: Du selger for 100 000 kr i desember. Kunden betaler i januar. Salget er med i resultatet nå. Kontoen får 0 kr i år. Balansen viser at kunden skylder deg 100 000 kr. Vi ser bort fra moms.
+V: Salg, betaling og det du eier er tre ulike spørsmål. Derfor trengs tre oversikter.
+N: Tjener vi? Kan vi betale? Hva står vi igjen med?
+5: Du solgte en tegning til bestemor. Hun betaler i morgen. Du har solgt, men sparebøssa er tom. Bestemor skylder deg penger.
+1: Du klipper plenen for 200 kr. Du får pengene neste uke. Du har tjent 200 kr, har 0 kr nå, og naboen skylder deg 200 kr.
+L+: Et salg kan være med i resultatet før pengene har kommet. :: Salget telles når varen er levert.
+L-: Et nytt lån øker overskuddet. :: Lånet gir penger på kontoen, men også like mye gjeld.
+U: Det kunden skylder deg, står i ___.|balansen|likviditetsbudsjettet|lønnen
+U: Avskrivning er med i resultatet, men ikke i ___.|likviditetsbudsjettet|balansen|regnskapet
+J: Start med salget > Lag resultatbudsjettet > Finn når pengene kommer og går > Lag likviditetsbudsjettet > Samle alt i balansen
+Q: Hvilket budsjett viser om dere kan betale lønna i mars? || Likviditetsbudsjettet ~ Det viser penger på kontoen måned for måned. || Resultatbudsjettet ~ Det viser inntekter og kostnader, ikke når pengene flytter seg. || Balansebudsjettet ~ Det viser én dag, ikke hele måneden.
+Q: Hvorfor kan overskudd og penger på konto være ulike? || Kunder kan betale senere enn de kjøper ~ Salget telles ved levering, betalingen kommer senere. || Banken trekker fra overskuddet før det føres ~ Banken endrer ikke overskuddet på den måten. || Overskudd er bare et anslag, også etter at året er ferdig ~ Det er ikke derfor tallene er ulike.
+Q: Dere kjøper en maskin for 300 000 kr og betaler straks. Den avskrives likt over 3 år. Hva skjer det første året? || Konto ned 300 000 kr, kostnad 100 000 kr ~ Betalingen skjer nå, men kostnaden deles på tre år. || Konto ned 100 000 kr, kostnad 300 000 kr ~ Det er byttet om. || Konto ned 300 000 kr, kostnad 300 000 kr ~ Maskinen skal brukes i tre år, så kostnaden deles.
+F: Forklar hvordan ett salg på kreditt vises i de tre budsjettene. || Inntekt i resultatet | Ingen innbetaling før kunden betaler | Kundefordring i balansen
+O: Kundefordring er penger kundene skylder dere. Leverandørgjeld er penger dere skylder andre for varer.
+D: Overskudd etter skatt og utbytte → egenkapital. Likviditet ut → bankinnskudd.
+T: Resultatbudsjettet gir endringen i egenkapitalen. | Likviditetsbudsjettet gir banken i balansen. | Går ikke balansen opp, er det en feil et sted.
+G: Merverdiavgift er ikke en inntekt for bedriften, men den går gjennom kontoen. Derfor er den med i likviditeten og ikke i resultatet.
+X: «Resultatet øker egenkapitalen, og likviditetsbudsjettet gir bankinnskuddet. Derfor må balansen gå opp.»
+S: Overskuddet er 50 000 kr, etter 30 000 kr i avskrivning. Kundene skylder 20 000 kr mer enn før. Alt annet er likt. Hvor mye øker kontoen? || 60 000 kr ~ 50 000 + 30 000 − 20 000. || 40 000 kr ~ Begge fortegnene er byttet om. Avskrivningen legges til, og det kundene skylder, trekkes fra. || 100 000 kr ~ Det kundene skylder, har ikke kommet inn. Trekk det fra.
+
+# p10|Del 4: Budsjett|Avvik og fleksibelt budsjett
+M: Sammenlign med det dere faktisk laget
+K: Er det dårlig at kostnadene ble høyere enn planlagt?
+H: Har dere laget mer enn planlagt, skal kostnadene være høyere. Et fleksibelt budsjett regner ut hva kostnadene burde vært for det antallet dere faktisk laget. Da blir sammenligningen rettferdig.
+E: Planen var 100 kaker til 20 kr. Det er 2 000 kr. Dere laget 120 og brukte 2 340 kr. Kostnaden burde vært 120 × 20 = 2 400 kr. Dere brukte altså 60 kr mindre enn dere burde.
+V: Sammenligner du med den gamle planen, ser flere kaker ut som sløsing. Det er de ikke.
+N: Flere gjester gir større matregning. Spør hva maten kostet per gjest.
+5: Du skulle dekke til to, men det kom fire. Da er det riktig at du brukte flere tallerkener.
+1: Du planla 10 kilometer på sykkel, men syklet 15. Da er det rett at du brukte lengre tid. Det som teller, er tida per kilometer.
+L+: Et avvik kan være bra. :: Det er bra når kostnaden ble lavere enn den burde vært.
+L-: Alle kostnader i et fleksibelt budsjett endres med antallet. :: Faste kostnader holdes like.
+U: Et fleksibelt budsjett bruker det ___ antallet.|faktiske|planlagte|høyeste
+U: Betalte dere mer per kilo enn planlagt, har dere et ___.|prisavvik|mengdeavvik|nullpunkt
+J: Finn hvor mange dere laget > Regn ut hva det burde kostet > Sammenlign med det dere brukte > Del avviket i pris og mengde > Finn årsaken
+Q: Hva er et fleksibelt budsjett? || Et budsjett regnet om til det faktiske antallet ~ Da sammenligner du likt med likt. || Et budsjett som alle kan endre når de vil ~ Det følger en fast regel: bare antallet endres. || Et budsjett uten faste kostnader ~ De faste kostnadene er med, men holdes like.
+Q: Hvorfor deler man avviket i pris og mengde? || Årsakene og tiltakene er ulike ~ Dyre råvarer og sløsing må løses på hver sin måte. || Summen blir lavere når avviket deles i to ~ Summen er den samme. || Regnskapet må ha to avvik for å bli godkjent ~ Dette er til styring, ikke et krav for å få regnskapet godkjent.
+Q: Planen var 2 kg til 30 kr per kilo for hver vare. Dere laget 100 varer og brukte 210 kg til 28 kr. Hva burde råvarene kostet for 100 varer? || 6 000 kr ~ 100 × 2 × 30 = 6 000. || 5 880 kr ~ Det er det dere faktisk betalte: 210 × 28. || 6 300 kr ~ Det er 210 × 30. Da bruker du faktisk mengde, ikke planlagt.
+F: Forklar hvorfor man bruker et fleksibelt budsjett når antallet ble et annet enn planlagt. || Variable kostnader skal følge antallet | Faste kostnader holdes like | Da viser avviket hvor godt dere brukte pengene
+O: Standardkostnad er det en vare burde koste. Et gunstig avvik gir bedre resultat enn planlagt. Et ugunstig avvik gir dårligere.
+D: Prisavvik = (planlagt pris − faktisk pris) × faktisk mengde
+T: Mengdeavvik = (planlagt mengde for faktisk antall − faktisk mengde) × planlagt pris. | Pluss er gunstig, minus er ugunstig. | Prisavvik + mengdeavvik = hele avviket for råvaren.
+G: Et gunstig avvik kan skjule et problem. Billige råvarer kan gi mer svinn. Se derfor på pris og mengde sammen.
+X: «Avviket er gunstig på pris, men ugunstig på mengde. Billigere råvarer kan ha gitt mer svinn.»
+S: Planen er 2 kg til 30 kr per vare. Dere laget 100 varer og brukte 210 kg til 28 kr. Hva er avvikene? || Pris +420 kr, mengde −300 kr ~ (30 − 28) × 210 = 420, og (200 − 210) × 30 = −300. || Pris −420 kr, mengde +300 kr ~ Fortegnene er byttet om. Lavere pris er gunstig. || Pris +400 kr, mengde −280 kr ~ Her er feil mengde og pris ganget inn. Prisavvik bruker faktisk mengde, mengdeavvik bruker planlagt pris.

@@ -26,7 +26,7 @@ if os.environ.get('TEST'):
     s=s.replace('const boot=d=>','Object.assign(window,{lagKo,GEN,regnUt,SIDE,sporsmal,nar,exRiktig,krav,S,ga,A,tegn,lagre,kortl,alleV,sjanse,besteSteg,forKort,fagl,lagDeler,gjettFag,temaSvar});\nconst boot=d=>')
 ut=os.environ.get('UT') or sys.exit('Sett UT til mappen appen skal bygges i');shutil.rmtree(ut,ignore_errors=True);os.makedirs(ut)
 open(ut+'/index.html','w').write(s)
-shutil.copytree('fast/lib',ut+'/lib');shutil.copytree('fast/f',ut+'/f');shutil.copy('nytt.json',ut+'/nytt.json');shutil.copy('test/grunnlag.json',ut+'/grunnlag.json')
+shutil.copytree('fast/lib',ut+'/lib');shutil.copytree('fast/f',ut+'/f');shutil.copy('nytt.json',ut+'/nytt.json');shutil.copy('startsett.json',ut+'/startsett.json');shutil.copy('test/grunnlag.json',ut+'/grunnlag.json')
 open(ut+'/manifest.webmanifest','w').write(json.dumps(dict(name='Topptur',short_name='Topptur',lang='nb',start_url='./',scope='./',display='standalone',background_color='#ffffff',theme_color='#ffffff',icons=[dict(src=f'f/ikon{n}.png',sizes=f'{n}x{n}',type='image/png') for n in(192,512)])))
 P=sorted((json.load(open(f)) for f in glob.glob('pakker/*.json')),key=lambda x:x['nr']);assert len({x['nr'] for x in P})==len(P),'to pakker med samme nr'
 json.dump({'pakker':P},open(ut+'/stoff.json','w'),ensure_ascii=False,separators=(',',':'))
